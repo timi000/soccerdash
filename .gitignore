@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# OS / editors
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Large or re-downloadable raw data
+data/raw/football_data/
+data/raw/club_financials/pdfs/
+data/raw/club_financials/ocr_cache/
+data/cache/
+*.pdf
+*.log
+
+# Office / BI scratch files
+~$*
+*.twbr
+*.xlsx
+data/raw/engsoccerdata/
+data/raw/ucl_2026_27/
+data/raw/ucl_uefa_reports/uefa_feed/

@@ -1,0 +1,810 @@
+club,club_country,season,metric,value_eur,source
+Aston Villa,England,2024,ucl_total,83685000,uefa_report
+Manchester United,England,2003,ucl_total,27440000,uefa_csv
+Manchester United,England,2004,ucl_total,16688000,uefa_csv
+Manchester United,England,2005,ucl_total,13914000,uefa_csv
+Manchester United,England,2006,ucl_total,31849000,uefa_csv
+Manchester United,England,2007,ucl_total,42879000,uefa_csv
+Manchester United,England,2008,ucl_total,38281000,uefa_csv
+Manchester United,England,2009,ucl_total,46425000,uefa_report
+Manchester United,England,2010,ucl_total,55468000,uefa_report
+Manchester United,England,2011,ucl_total,36949000,uefa_report
+Manchester United,England,2012,ucl_total,36536000,uefa_report
+Manchester United,England,2013,ucl_total,47132000,uefa_report
+Manchester United,England,2015,ucl_total,38130000,uefa_report
+Manchester United,England,2017,ucl_total,40347000,uefa_report
+Manchester United,England,2018,ucl_total,93469000,uefa_report
+Manchester United,England,2020,ucl_total,61942000,uefa_report
+Manchester United,England,2021,ucl_total,78348000,uefa_report
+Manchester United,England,2023,ucl_total,60748000,uefa_report
+Manchester City,England,2011,ucl_total,27858000,uefa_report
+Manchester City,England,2012,ucl_total,29569000,uefa_report
+Manchester City,England,2013,ucl_total,37265000,uefa_report
+Manchester City,England,2014,ucl_total,45852000,uefa_report
+Manchester City,England,2015,ucl_total,83853000,uefa_report
+Manchester City,England,2016,ucl_total,50204000,uefa_report
+Manchester City,England,2017,ucl_total,63821000,uefa_report
+Manchester City,England,2018,ucl_total,93254000,uefa_report
+Manchester City,England,2019,ucl_total,94748000,uefa_report
+Manchester City,England,2020,ucl_total,119081000,uefa_report
+Manchester City,England,2021,ucl_total,108743000,uefa_report
+Manchester City,England,2022,ucl_total,134936000,uefa_report
+Manchester City,England,2023,ucl_total,110446000,uefa_report
+Manchester City,England,2024,ucl_total,76215000,uefa_report
+Arsenal,England,2003,ucl_total,27933000,uefa_csv
+Arsenal,England,2004,ucl_total,23959000,uefa_csv
+Arsenal,England,2005,ucl_total,34852000,uefa_csv
+Arsenal,England,2006,ucl_total,19457000,uefa_csv
+Arsenal,England,2007,ucl_total,23205000,uefa_csv
+Arsenal,England,2008,ucl_total,26751000,uefa_csv
+Arsenal,England,2009,ucl_total,33789000,uefa_report
+Arsenal,England,2010,ucl_total,31262000,uefa_report
+Arsenal,England,2011,ucl_total,29639000,uefa_report
+Arsenal,England,2012,ucl_total,32290000,uefa_report
+Arsenal,England,2013,ucl_total,28668000,uefa_report
+Arsenal,England,2014,ucl_total,34281000,uefa_report
+Arsenal,England,2015,ucl_total,53423000,uefa_report
+Arsenal,England,2016,ucl_total,64573000,uefa_report
+Arsenal,England,2023,ucl_total,94035000,uefa_report
+Arsenal,England,2024,ucl_total,116998000,uefa_report
+Newcastle United,England,2023,ucl_total,34409000,uefa_report
+Liverpool,England,2004,ucl_total,31108000,uefa_csv
+Liverpool,England,2005,ucl_total,17796000,uefa_csv
+Liverpool,England,2006,ucl_total,32462000,uefa_csv
+Liverpool,England,2007,ucl_total,26815000,uefa_csv
+Liverpool,England,2008,ucl_total,23170000,uefa_csv
+Liverpool,England,2009,ucl_total,29358000,uefa_report
+Liverpool,England,2014,ucl_total,33597000,uefa_report
+Liverpool,England,2017,ucl_total,81283000,uefa_report
+Liverpool,England,2018,ucl_total,111099000,uefa_report
+Liverpool,England,2019,ucl_total,79575000,uefa_report
+Liverpool,England,2020,ucl_total,88062000,uefa_report
+Liverpool,England,2021,ucl_total,119957000,uefa_report
+Liverpool,England,2022,ucl_total,84265000,uefa_report
+Liverpool,England,2024,ucl_total,98134000,uefa_report
+Leicester City,England,2016,ucl_total,81681000,uefa_report
+Chelsea,England,2003,ucl_total,28436000,uefa_csv
+Chelsea,England,2004,ucl_total,28595000,uefa_csv
+Chelsea,England,2005,ucl_total,24802000,uefa_csv
+Chelsea,England,2006,ucl_total,35033000,uefa_csv
+Chelsea,England,2007,ucl_total,36375000,uefa_csv
+Chelsea,England,2008,ucl_total,30914000,uefa_csv
+Chelsea,England,2009,ucl_total,32623000,uefa_report
+Chelsea,England,2010,ucl_total,46422000,uefa_report
+Chelsea,England,2011,ucl_total,62947000,uefa_report
+Chelsea,England,2012,ucl_total,31625000,uefa_report
+Chelsea,England,2013,ucl_total,45678000,uefa_report
+Chelsea,England,2014,ucl_total,39230000,uefa_report
+Chelsea,England,2015,ucl_total,69174000,uefa_report
+Chelsea,England,2017,ucl_total,65156000,uefa_report
+Chelsea,England,2019,ucl_total,78569000,uefa_report
+Chelsea,England,2020,ucl_total,119779000,uefa_report
+Chelsea,England,2021,ucl_total,91880000,uefa_report
+Chelsea,England,2022,ucl_total,95894000,uefa_report
+Tottenham Hotspur,England,2010,ucl_total,32462000,uefa_report
+Tottenham Hotspur,England,2016,ucl_total,43280000,uefa_report
+Tottenham Hotspur,England,2017,ucl_total,61307000,uefa_report
+Tottenham Hotspur,England,2018,ucl_total,101622000,uefa_report
+Tottenham Hotspur,England,2019,ucl_total,63700000,uefa_report
+Tottenham Hotspur,England,2022,ucl_total,65674000,uefa_report
+Atletico Madrid,Spain,2008,ucl_total,16301000,uefa_csv
+Atletico Madrid,Spain,2009,ucl_total,15369000,uefa_report
+Atletico Madrid,Spain,2013,ucl_total,52687000,uefa_report
+Atletico Madrid,Spain,2014,ucl_total,43723000,uefa_report
+Atletico Madrid,Spain,2015,ucl_total,69665000,uefa_report
+Atletico Madrid,Spain,2016,ucl_total,60615000,uefa_report
+Atletico Madrid,Spain,2017,ucl_total,31730000,uefa_report
+Atletico Madrid,Spain,2018,ucl_total,85650000,uefa_report
+Atletico Madrid,Spain,2019,ucl_total,91454000,uefa_report
+Atletico Madrid,Spain,2020,ucl_total,75060000,uefa_report
+Atletico Madrid,Spain,2021,ucl_total,89593000,uefa_report
+Atletico Madrid,Spain,2022,ucl_total,61778000,uefa_report
+Atletico Madrid,Spain,2023,ucl_total,92959000,uefa_report
+Atletico Madrid,Spain,2024,ucl_total,84918000,uefa_report
+Real Madrid,Spain,2003,ucl_total,19219000,uefa_csv
+Real Madrid,Spain,2004,ucl_total,14018000,uefa_csv
+Real Madrid,Spain,2005,ucl_total,15787000,uefa_csv
+Real Madrid,Spain,2006,ucl_total,21243000,uefa_csv
+Real Madrid,Spain,2007,ucl_total,21092000,uefa_csv
+Real Madrid,Spain,2008,ucl_total,20225000,uefa_csv
+Real Madrid,Spain,2009,ucl_total,27208000,uefa_report
+Real Madrid,Spain,2010,ucl_total,40965000,uefa_report
+Real Madrid,Spain,2011,ucl_total,40365000,uefa_report
+Real Madrid,Spain,2012,ucl_total,49778000,uefa_report
+Real Madrid,Spain,2013,ucl_total,60441000,uefa_report
+Real Madrid,Spain,2014,ucl_total,52545000,uefa_report
+Real Madrid,Spain,2015,ucl_total,80067000,uefa_report
+Real Madrid,Spain,2016,ucl_total,81051000,uefa_report
+Real Madrid,Spain,2017,ucl_total,88654000,uefa_report
+Real Madrid,Spain,2018,ucl_total,85034000,uefa_report
+Real Madrid,Spain,2019,ucl_total,80848000,uefa_report
+Real Madrid,Spain,2020,ucl_total,109939000,uefa_report
+Real Madrid,Spain,2021,ucl_total,133709000,uefa_report
+Real Madrid,Spain,2022,ucl_total,118834000,uefa_report
+Real Madrid,Spain,2023,ucl_total,138795000,uefa_report
+Real Madrid,Spain,2024,ucl_total,101829000,uefa_report
+Real Sociedad,Spain,2003,ucl_total,14381000,uefa_csv
+Real Sociedad,Spain,2013,ucl_total,18184000,uefa_report
+Real Sociedad,Spain,2023,ucl_total,50097000,uefa_report
+Athletic Bilbao,Spain,2014,ucl_total,21361000,uefa_report
+FC Barcelona,Spain,2004,ucl_total,16393000,uefa_csv
+FC Barcelona,Spain,2005,ucl_total,31473000,uefa_csv
+FC Barcelona,Spain,2006,ucl_total,22952000,uefa_csv
+FC Barcelona,Spain,2007,ucl_total,27500000,uefa_csv
+FC Barcelona,Spain,2008,ucl_total,30968000,uefa_csv
+FC Barcelona,Spain,2009,ucl_total,39522000,uefa_report
+FC Barcelona,Spain,2010,ucl_total,53205000,uefa_report
+FC Barcelona,Spain,2011,ucl_total,42588000,uefa_report
+FC Barcelona,Spain,2012,ucl_total,46764000,uefa_report
+FC Barcelona,Spain,2013,ucl_total,44185000,uefa_report
+FC Barcelona,Spain,2014,ucl_total,61027000,uefa_report
+FC Barcelona,Spain,2015,ucl_total,56552000,uefa_report
+FC Barcelona,Spain,2016,ucl_total,59847000,uefa_report
+FC Barcelona,Spain,2017,ucl_total,57439000,uefa_report
+FC Barcelona,Spain,2018,ucl_total,117730000,uefa_report
+FC Barcelona,Spain,2019,ucl_total,100251000,uefa_report
+FC Barcelona,Spain,2020,ucl_total,84881000,uefa_report
+FC Barcelona,Spain,2021,ucl_total,64652000,uefa_report
+FC Barcelona,Spain,2022,ucl_total,69861000,uefa_report
+FC Barcelona,Spain,2023,ucl_total,98394000,uefa_report
+FC Barcelona,Spain,2024,ucl_total,116562000,uefa_report
+Valencia CF,Spain,2004,ucl_total,14929000,uefa_csv
+Valencia CF,Spain,2006,ucl_total,22794000,uefa_csv
+Valencia CF,Spain,2007,ucl_total,12300000,uefa_csv
+Valencia CF,Spain,2010,ucl_total,25083000,uefa_report
+Valencia CF,Spain,2011,ucl_total,19770000,uefa_report
+Valencia CF,Spain,2012,ucl_total,30833000,uefa_report
+Valencia CF,Spain,2015,ucl_total,26992000,uefa_report
+Valencia CF,Spain,2018,ucl_total,47849000,uefa_report
+Valencia CF,Spain,2019,ucl_total,60798000,uefa_report
+Real Betis,Spain,2005,ucl_total,10212000,uefa_csv
+Sevilla FC,Spain,2007,ucl_total,17327000,uefa_csv
+Sevilla FC,Spain,2009,ucl_total,24720000,uefa_report
+Sevilla FC,Spain,2015,ucl_total,21184000,uefa_report
+Sevilla FC,Spain,2016,ucl_total,32880000,uefa_report
+Sevilla FC,Spain,2017,ucl_total,48431000,uefa_report
+Sevilla FC,Spain,2020,ucl_total,67574000,uefa_report
+Sevilla FC,Spain,2021,ucl_total,51953000,uefa_report
+Sevilla FC,Spain,2022,ucl_total,54671000,uefa_report
+Sevilla FC,Spain,2023,ucl_total,50771000,uefa_report
+Celta Vigo,Spain,2003,ucl_total,12005000,uefa_csv
+Deportivo La Coruna,Spain,2003,ucl_total,18192000,uefa_csv
+Deportivo La Coruna,Spain,2004,ucl_total,10215000,uefa_csv
+Villarreal CF,Spain,2005,ucl_total,19577000,uefa_csv
+Villarreal CF,Spain,2008,ucl_total,21603000,uefa_csv
+Villarreal CF,Spain,2011,ucl_total,14608000,uefa_report
+Villarreal CF,Spain,2016,ucl_total,10830000,uefa_report
+Villarreal CF,Spain,2021,ucl_total,78055000,uefa_report
+Malaga CF,Spain,2012,ucl_total,32994000,uefa_report
+Girona,Spain,2024,ucl_total,29927000,uefa_report
+Juventus,Italy,2003,ucl_total,14911000,uefa_csv
+Juventus,Italy,2004,ucl_total,15360000,uefa_csv
+Juventus,Italy,2005,ucl_total,18898000,uefa_csv
+Juventus,Italy,2008,ucl_total,22103000,uefa_csv
+Juventus,Italy,2009,ucl_total,21818000,uefa_report
+Juventus,Italy,2012,ucl_total,67114000,uefa_report
+Juventus,Italy,2013,ucl_total,45361000,uefa_report
+Juventus,Italy,2014,ucl_total,89100000,uefa_report
+Juventus,Italy,2015,ucl_total,76256000,uefa_report
+Juventus,Italy,2016,ucl_total,110434000,uefa_report
+Juventus,Italy,2017,ucl_total,80057000,uefa_report
+Juventus,Italy,2018,ucl_total,95577000,uefa_report
+Juventus,Italy,2019,ucl_total,84090000,uefa_report
+Juventus,Italy,2020,ucl_total,82897000,uefa_report
+Juventus,Italy,2021,ucl_total,77356000,uefa_report
+Juventus,Italy,2022,ucl_total,56385000,uefa_report
+Juventus,Italy,2024,ucl_total,66423000,uefa_report
+SSC Napoli,Italy,2011,ucl_total,29128000,uefa_report
+SSC Napoli,Italy,2013,ucl_total,40626000,uefa_report
+SSC Napoli,Italy,2016,ucl_total,66009000,uefa_report
+SSC Napoli,Italy,2017,ucl_total,38967000,uefa_report
+SSC Napoli,Italy,2018,ucl_total,49878000,uefa_report
+SSC Napoli,Italy,2019,ucl_total,63704000,uefa_report
+SSC Napoli,Italy,2022,ucl_total,77511000,uefa_report
+SSC Napoli,Italy,2023,ucl_total,70162000,uefa_report
+Lazio Roma,Italy,2003,ucl_total,9480000,uefa_csv
+Lazio Roma,Italy,2007,ucl_total,16469000,uefa_csv
+Lazio Roma,Italy,2015,ucl_total,13810000,uefa_report
+Lazio Roma,Italy,2020,ucl_total,53536000,uefa_report
+Lazio Roma,Italy,2023,ucl_total,61544000,uefa_report
+Bologna FC,Italy,2024,ucl_total,35264000,uefa_report
+Inter,Italy,2003,ucl_total,11105000,uefa_csv
+Inter,Italy,2004,ucl_total,15198000,uefa_csv
+Inter,Italy,2005,ucl_total,15017000,uefa_csv
+Inter,Italy,2006,ucl_total,29973000,uefa_csv
+Inter,Italy,2007,ucl_total,26683000,uefa_csv
+Inter,Italy,2008,ucl_total,28286000,uefa_csv
+Inter,Italy,2009,ucl_total,49237000,uefa_report
+Inter,Italy,2010,ucl_total,39603000,uefa_report
+Inter,Italy,2011,ucl_total,33155000,uefa_report
+Inter,Italy,2018,ucl_total,48267000,uefa_report
+Inter,Italy,2019,ucl_total,44505000,uefa_report
+Inter,Italy,2020,ucl_total,49303000,uefa_report
+Inter,Italy,2021,ucl_total,62652000,uefa_report
+Inter,Italy,2022,ucl_total,101289000,uefa_report
+Inter,Italy,2023,ucl_total,66298000,uefa_report
+Inter,Italy,2024,ucl_total,136625000,uefa_report
+AC Milan,Italy,2003,ucl_total,17502000,uefa_csv
+AC Milan,Italy,2004,ucl_total,26576000,uefa_csv
+AC Milan,Italy,2005,ucl_total,20439000,uefa_csv
+AC Milan,Italy,2006,ucl_total,39934000,uefa_csv
+AC Milan,Italy,2007,ucl_total,26383000,uefa_csv
+AC Milan,Italy,2009,ucl_total,24116000,uefa_report
+AC Milan,Italy,2010,ucl_total,26891000,uefa_report
+AC Milan,Italy,2011,ucl_total,41866000,uefa_report
+AC Milan,Italy,2012,ucl_total,52770000,uefa_report
+AC Milan,Italy,2013,ucl_total,39577000,uefa_report
+AC Milan,Italy,2021,ucl_total,45283000,uefa_report
+AC Milan,Italy,2022,ucl_total,85806000,uefa_report
+AC Milan,Italy,2023,ucl_total,48554000,uefa_report
+AC Milan,Italy,2024,ucl_total,61371000,uefa_report
+AS Roma,Italy,2004,ucl_total,10904000,uefa_csv
+AS Roma,Italy,2006,ucl_total,31458000,uefa_csv
+AS Roma,Italy,2007,ucl_total,28949000,uefa_csv
+AS Roma,Italy,2008,ucl_total,26053000,uefa_csv
+AS Roma,Italy,2010,ucl_total,31371000,uefa_report
+AS Roma,Italy,2014,ucl_total,45918000,uefa_report
+AS Roma,Italy,2015,ucl_total,68461000,uefa_report
+AS Roma,Italy,2016,ucl_total,13612000,uefa_report
+AS Roma,Italy,2017,ucl_total,83802000,uefa_report
+AS Roma,Italy,2018,ucl_total,57672000,uefa_report
+ACF Fiorentina,Italy,2008,ucl_total,16815000,uefa_csv
+ACF Fiorentina,Italy,2009,ucl_total,22743000,uefa_report
+Atalanta,Italy,2019,ucl_total,56540000,uefa_report
+Atalanta,Italy,2020,ucl_total,50685000,uefa_report
+Atalanta,Italy,2021,ucl_total,32967000,uefa_report
+Atalanta,Italy,2024,ucl_total,67082000,uefa_report
+Udinese Calcio,Italy,2005,ucl_total,9281000,uefa_csv
+Werder Bremen,Germany,2004,ucl_total,17495000,uefa_csv
+Werder Bremen,Germany,2005,ucl_total,15316000,uefa_csv
+Werder Bremen,Germany,2006,ucl_total,18685000,uefa_csv
+Werder Bremen,Germany,2007,ucl_total,15397000,uefa_csv
+Werder Bremen,Germany,2008,ucl_total,22272000,uefa_csv
+Werder Bremen,Germany,2010,ucl_total,18201000,uefa_report
+Borussia Dortmund,Germany,2011,ucl_total,26635000,uefa_report
+Borussia Dortmund,Germany,2012,ucl_total,55657000,uefa_report
+Borussia Dortmund,Germany,2013,ucl_total,36555000,uefa_report
+Borussia Dortmund,Germany,2014,ucl_total,33497000,uefa_report
+Borussia Dortmund,Germany,2016,ucl_total,52825000,uefa_report
+Borussia Dortmund,Germany,2017,ucl_total,27339000,uefa_report
+Borussia Dortmund,Germany,2018,ucl_total,65804000,uefa_report
+Borussia Dortmund,Germany,2019,ucl_total,65294000,uefa_report
+Borussia Dortmund,Germany,2020,ucl_total,78864000,uefa_report
+Borussia Dortmund,Germany,2021,ucl_total,62006000,uefa_report
+Borussia Dortmund,Germany,2022,ucl_total,73541000,uefa_report
+Borussia Dortmund,Germany,2023,ucl_total,120748000,uefa_report
+Borussia Dortmund,Germany,2024,ucl_total,102162000,uefa_report
+FC Schalke 04,Germany,2005,ucl_total,14817000,uefa_csv
+FC Schalke 04,Germany,2007,ucl_total,26872000,uefa_csv
+FC Schalke 04,Germany,2010,ucl_total,41447000,uefa_report
+FC Schalke 04,Germany,2012,ucl_total,28753000,uefa_report
+FC Schalke 04,Germany,2013,ucl_total,24971000,uefa_report
+FC Schalke 04,Germany,2014,ucl_total,28916000,uefa_report
+FC Schalke 04,Germany,2018,ucl_total,64938000,uefa_report
+VfB Stuttgart,Germany,2003,ucl_total,17981000,uefa_csv
+VfB Stuttgart,Germany,2007,ucl_total,19449000,uefa_csv
+VfB Stuttgart,Germany,2009,ucl_total,23690000,uefa_report
+VfB Stuttgart,Germany,2024,ucl_total,42981000,uefa_report
+Hamburger SV,Germany,2006,ucl_total,14491000,uefa_csv
+Bor. Monchengladbach,Germany,2015,ucl_total,27164000,uefa_report
+Bor. Monchengladbach,Germany,2016,ucl_total,26603000,uefa_report
+Bor. Monchengladbach,Germany,2020,ucl_total,43860000,uefa_report
+Bayern Munchen,Germany,2003,ucl_total,19034000,uefa_csv
+Bayern Munchen,Germany,2004,ucl_total,18793000,uefa_csv
+Bayern Munchen,Germany,2005,ucl_total,19953000,uefa_csv
+Bayern Munchen,Germany,2006,ucl_total,29046000,uefa_csv
+Bayern Munchen,Germany,2008,ucl_total,34566000,uefa_csv
+Bayern Munchen,Germany,2009,ucl_total,45338000,uefa_report
+Bayern Munchen,Germany,2010,ucl_total,33951000,uefa_report
+Bayern Munchen,Germany,2011,ucl_total,43829000,uefa_report
+Bayern Munchen,Germany,2012,ucl_total,56567000,uefa_report
+Bayern Munchen,Germany,2013,ucl_total,46967000,uefa_report
+Bayern Munchen,Germany,2014,ucl_total,49865000,uefa_report
+Bayern Munchen,Germany,2015,ucl_total,64391000,uefa_report
+Bayern Munchen,Germany,2016,ucl_total,54762000,uefa_report
+Bayern Munchen,Germany,2017,ucl_total,70494000,uefa_report
+Bayern Munchen,Germany,2018,ucl_total,82868000,uefa_report
+Bayern Munchen,Germany,2019,ucl_total,125468000,uefa_report
+Bayern Munchen,Germany,2020,ucl_total,92898000,uefa_report
+Bayern Munchen,Germany,2021,ucl_total,109606000,uefa_report
+Bayern Munchen,Germany,2022,ucl_total,108157000,uefa_report
+Bayern Munchen,Germany,2023,ucl_total,120404000,uefa_report
+Bayern Munchen,Germany,2024,ucl_total,105865000,uefa_report
+Eintracht Frankfurt,Germany,2022,ucl_total,51475000,uefa_report
+VfL Wolfsburg,Germany,2009,ucl_total,26445000,uefa_report
+VfL Wolfsburg,Germany,2015,ucl_total,50292000,uefa_report
+VfL Wolfsburg,Germany,2021,ucl_total,35848000,uefa_report
+Bayer Leverkusen,Germany,2004,ucl_total,13808000,uefa_csv
+Bayer Leverkusen,Germany,2011,ucl_total,29594000,uefa_report
+Bayer Leverkusen,Germany,2013,ucl_total,27723000,uefa_report
+Bayer Leverkusen,Germany,2014,ucl_total,26522000,uefa_report
+Bayer Leverkusen,Germany,2015,ucl_total,26675000,uefa_report
+Bayer Leverkusen,Germany,2016,ucl_total,38593000,uefa_report
+Bayer Leverkusen,Germany,2019,ucl_total,38587000,uefa_report
+Bayer Leverkusen,Germany,2022,ucl_total,47654000,uefa_report
+Bayer Leverkusen,Germany,2024,ucl_total,87106000,uefa_report
+1. FC Union Berlin,Germany,2023,ucl_total,28158000,uefa_report
+1899 Hoffenheim,Germany,2017,ucl_total,9255000,uefa_report
+1899 Hoffenheim,Germany,2018,ucl_total,28030000,uefa_report
+RasenBallsport Leipzig,Germany,2017,ucl_total,34519000,uefa_report
+RasenBallsport Leipzig,Germany,2019,ucl_total,68675000,uefa_report
+RasenBallsport Leipzig,Germany,2020,ucl_total,51536000,uefa_report
+RasenBallsport Leipzig,Germany,2021,ucl_total,44535000,uefa_report
+RasenBallsport Leipzig,Germany,2022,ucl_total,57521000,uefa_report
+RasenBallsport Leipzig,Germany,2023,ucl_total,66277000,uefa_report
+RasenBallsport Leipzig,Germany,2024,ucl_total,58756000,uefa_report
+Olympique Marseille,France,2003,ucl_total,9658000,uefa_csv
+Olympique Marseille,France,2007,ucl_total,20680000,uefa_csv
+Olympique Marseille,France,2008,ucl_total,14328000,uefa_csv
+Olympique Marseille,France,2009,ucl_total,17268000,uefa_report
+Olympique Marseille,France,2010,ucl_total,26156000,uefa_report
+Olympique Marseille,France,2011,ucl_total,28374000,uefa_report
+Olympique Marseille,France,2013,ucl_total,34118000,uefa_report
+Olympique Marseille,France,2020,ucl_total,47079000,uefa_report
+Olympique Marseille,France,2022,ucl_total,51512000,uefa_report
+Olympique Marseille,France,2023,ucl_total,6304000,uefa_report
+OGC Nice,France,2017,ucl_total,10244000,uefa_report
+Stade Rennes,France,2020,ucl_total,32399000,uefa_report
+RC Lens,France,2023,ucl_total,48369000,uefa_report
+Lille OSC,France,2005,ucl_total,16035000,uefa_csv
+Lille OSC,France,2006,ucl_total,18209000,uefa_csv
+Lille OSC,France,2011,ucl_total,20671000,uefa_report
+Lille OSC,France,2012,ucl_total,22654000,uefa_report
+Lille OSC,France,2019,ucl_total,36388000,uefa_report
+Lille OSC,France,2021,ucl_total,67198000,uefa_report
+Lille OSC,France,2024,ucl_total,78716000,uefa_report
+Olympique Lyon,France,2003,ucl_total,19215000,uefa_csv
+Olympique Lyon,France,2004,ucl_total,20841000,uefa_csv
+Olympique Lyon,France,2005,ucl_total,25333000,uefa_csv
+Olympique Lyon,France,2006,ucl_total,22884000,uefa_csv
+Olympique Lyon,France,2007,ucl_total,27290000,uefa_csv
+Olympique Lyon,France,2008,ucl_total,23647000,uefa_csv
+Olympique Lyon,France,2009,ucl_total,29368000,uefa_report
+Olympique Lyon,France,2010,ucl_total,23623000,uefa_report
+Olympique Lyon,France,2011,ucl_total,20331000,uefa_report
+Olympique Lyon,France,2015,ucl_total,41878000,uefa_report
+Olympique Lyon,France,2016,ucl_total,38613000,uefa_report
+Olympique Lyon,France,2018,ucl_total,69637000,uefa_report
+Olympique Lyon,France,2019,ucl_total,91213000,uefa_report
+Girondins Bordeaux,France,2006,ucl_total,16302000,uefa_csv
+Girondins Bordeaux,France,2008,ucl_total,17336000,uefa_csv
+Girondins Bordeaux,France,2009,ucl_total,30106000,uefa_report
+AS Monaco,France,2003,ucl_total,25880000,uefa_csv
+AS Monaco,France,2004,ucl_total,14086000,uefa_csv
+AS Monaco,France,2014,ucl_total,52395000,uefa_report
+AS Monaco,France,2015,ucl_total,10178000,uefa_report
+AS Monaco,France,2016,ucl_total,64685000,uefa_report
+AS Monaco,France,2017,ucl_total,46574000,uefa_report
+AS Monaco,France,2018,ucl_total,41025000,uefa_report
+AS Monaco,France,2021,ucl_total,11219000,uefa_report
+AS Monaco,France,2022,ucl_total,6327000,uefa_report
+AS Monaco,France,2024,ucl_total,59768000,uefa_report
+Paris Saint-Germain,France,2004,ucl_total,12744000,uefa_csv
+Paris Saint-Germain,France,2012,ucl_total,45923000,uefa_report
+Paris Saint-Germain,France,2013,ucl_total,57278000,uefa_report
+Paris Saint-Germain,France,2014,ucl_total,56157000,uefa_report
+Paris Saint-Germain,France,2015,ucl_total,70803000,uefa_report
+Paris Saint-Germain,France,2016,ucl_total,55313000,uefa_report
+Paris Saint-Germain,France,2017,ucl_total,62058000,uefa_report
+Paris Saint-Germain,France,2018,ucl_total,85795000,uefa_report
+Paris Saint-Germain,France,2019,ucl_total,126806000,uefa_report
+Paris Saint-Germain,France,2020,ucl_total,109937000,uefa_report
+Paris Saint-Germain,France,2021,ucl_total,92153000,uefa_report
+Paris Saint-Germain,France,2022,ucl_total,101361000,uefa_report
+Paris Saint-Germain,France,2023,ucl_total,122444000,uefa_report
+Paris Saint-Germain,France,2024,ucl_total,144415000,uefa_report
+Stade Brest,France,2024,ucl_total,51827000,uefa_report
+AJ Auxerre,France,2010,ucl_total,14306000,uefa_report
+Montpellier HSC,France,2012,ucl_total,33242000,uefa_report
+AFC Ajax,Netherlands,2003,ucl_total,8493000,uefa_csv
+AFC Ajax,Netherlands,2004,ucl_total,8096000,uefa_csv
+AFC Ajax,Netherlands,2005,ucl_total,10896000,uefa_csv
+AFC Ajax,Netherlands,2010,ucl_total,12855000,uefa_report
+AFC Ajax,Netherlands,2011,ucl_total,18069000,uefa_report
+AFC Ajax,Netherlands,2012,ucl_total,20446000,uefa_report
+AFC Ajax,Netherlands,2013,ucl_total,22320000,uefa_report
+AFC Ajax,Netherlands,2014,ucl_total,22279000,uefa_report
+AFC Ajax,Netherlands,2016,ucl_total,3943000,uefa_report
+AFC Ajax,Netherlands,2018,ucl_total,78549000,uefa_report
+AFC Ajax,Netherlands,2019,ucl_total,46331000,uefa_report
+AFC Ajax,Netherlands,2020,ucl_total,42071000,uefa_report
+AFC Ajax,Netherlands,2021,ucl_total,65482000,uefa_report
+AFC Ajax,Netherlands,2022,ucl_total,45630000,uefa_report
+PSV Eindhoven,Netherlands,2003,ucl_total,9251000,uefa_csv
+PSV Eindhoven,Netherlands,2004,ucl_total,15935000,uefa_csv
+PSV Eindhoven,Netherlands,2005,ucl_total,11168000,uefa_csv
+PSV Eindhoven,Netherlands,2006,ucl_total,31982000,uefa_csv
+PSV Eindhoven,Netherlands,2007,ucl_total,27104000,uefa_csv
+PSV Eindhoven,Netherlands,2008,ucl_total,25556000,uefa_csv
+PSV Eindhoven,Netherlands,2015,ucl_total,34247000,uefa_report
+PSV Eindhoven,Netherlands,2016,ucl_total,22986000,uefa_report
+PSV Eindhoven,Netherlands,2018,ucl_total,28900000,uefa_report
+PSV Eindhoven,Netherlands,2019,ucl_total,198000,uefa_report
+PSV Eindhoven,Netherlands,2021,ucl_total,5195000,uefa_report
+PSV Eindhoven,Netherlands,2022,ucl_total,5259000,uefa_report
+PSV Eindhoven,Netherlands,2023,ucl_total,50517000,uefa_report
+PSV Eindhoven,Netherlands,2024,ucl_total,65280000,uefa_report
+FC Twente,Netherlands,2010,ucl_total,14006000,uefa_report
+Feyenoord,Netherlands,2017,ucl_total,25045000,uefa_report
+Feyenoord,Netherlands,2023,ucl_total,36799000,uefa_report
+Feyenoord,Netherlands,2024,ucl_total,64814000,uefa_report
+AZ Alkmaar,Netherlands,2009,ucl_total,16579000,uefa_report
+AZ Alkmaar,Netherlands,2020,ucl_total,195000,uefa_report
+Sp Lisbon,Portugal,2006,ucl_total,7784000,uefa_csv
+Sp Lisbon,Portugal,2007,ucl_total,8109000,uefa_csv
+Sp Lisbon,Portugal,2008,ucl_total,11611000,uefa_csv
+Sp Lisbon,Portugal,2014,ucl_total,14518000,uefa_report
+Sp Lisbon,Portugal,2015,ucl_total,3954000,uefa_report
+Sp Lisbon,Portugal,2016,ucl_total,18180000,uefa_report
+Sp Lisbon,Portugal,2017,ucl_total,21795000,uefa_report
+Sp Lisbon,Portugal,2021,ucl_total,46328000,uefa_report
+Sp Lisbon,Portugal,2022,ucl_total,36107000,uefa_report
+Sp Lisbon,Portugal,2024,ucl_total,48983000,uefa_report
+Benfica,Portugal,2005,ucl_total,9513000,uefa_csv
+Benfica,Portugal,2006,ucl_total,7811000,uefa_csv
+Benfica,Portugal,2007,ucl_total,7830000,uefa_csv
+Benfica,Portugal,2010,ucl_total,12340000,uefa_report
+Benfica,Portugal,2011,ucl_total,20751000,uefa_report
+Benfica,Portugal,2012,ucl_total,14269000,uefa_report
+Benfica,Portugal,2013,ucl_total,16186000,uefa_report
+Benfica,Portugal,2014,ucl_total,14547000,uefa_report
+Benfica,Portugal,2015,ucl_total,36155000,uefa_report
+Benfica,Portugal,2016,ucl_total,28540000,uefa_report
+Benfica,Portugal,2017,ucl_total,17451000,uefa_report
+Benfica,Portugal,2018,ucl_total,50345000,uefa_report
+Benfica,Portugal,2019,ucl_total,50908000,uefa_report
+Benfica,Portugal,2020,ucl_total,278000,uefa_report
+Benfica,Portugal,2021,ucl_total,65761000,uefa_report
+Benfica,Portugal,2022,ucl_total,73900000,uefa_report
+Benfica,Portugal,2023,ucl_total,44759000,uefa_report
+Benfica,Portugal,2024,ucl_total,71434000,uefa_report
+Porto,Portugal,2003,ucl_total,19358000,uefa_csv
+Porto,Portugal,2004,ucl_total,8268000,uefa_csv
+Porto,Portugal,2005,ucl_total,5329000,uefa_csv
+Porto,Portugal,2006,ucl_total,11549000,uefa_csv
+Porto,Portugal,2007,ucl_total,11581000,uefa_csv
+Porto,Portugal,2008,ucl_total,14492000,uefa_csv
+Porto,Portugal,2009,ucl_total,19004000,uefa_report
+Porto,Portugal,2011,ucl_total,13017000,uefa_report
+Porto,Portugal,2012,ucl_total,20311000,uefa_report
+Porto,Portugal,2013,ucl_total,14969000,uefa_report
+Porto,Portugal,2014,ucl_total,25263000,uefa_report
+Porto,Portugal,2015,ucl_total,22240000,uefa_report
+Porto,Portugal,2016,ucl_total,30730000,uefa_report
+Porto,Portugal,2017,ucl_total,29411000,uefa_report
+Porto,Portugal,2018,ucl_total,80616000,uefa_report
+Porto,Portugal,2019,ucl_total,192000,uefa_report
+Porto,Portugal,2020,ucl_total,74054000,uefa_report
+Porto,Portugal,2021,ucl_total,44496000,uefa_report
+Porto,Portugal,2022,ucl_total,62649000,uefa_report
+Porto,Portugal,2023,ucl_total,65061000,uefa_report
+Sp Braga,Portugal,2010,ucl_total,12349000,uefa_report
+Sp Braga,Portugal,2012,ucl_total,11490000,uefa_report
+Sp Braga,Portugal,2023,ucl_total,33001000,uefa_report
+Fenerbahce,Turkey,2004,ucl_total,8536000,uefa_csv
+Fenerbahce,Turkey,2005,ucl_total,8346000,uefa_csv
+Fenerbahce,Turkey,2007,ucl_total,17342000,uefa_csv
+Fenerbahce,Turkey,2008,ucl_total,14234000,uefa_csv
+Fenerbahce,Turkey,2018,ucl_total,197000,uefa_report
+Bursaspor,Turkey,2010,ucl_total,20904000,uefa_report
+Besiktas,Turkey,2003,ucl_total,6257000,uefa_csv
+Besiktas,Turkey,2007,ucl_total,9999000,uefa_csv
+Besiktas,Turkey,2009,ucl_total,21494000,uefa_report
+Besiktas,Turkey,2016,ucl_total,33795000,uefa_report
+Besiktas,Turkey,2017,ucl_total,43272000,uefa_report
+Besiktas,Turkey,2020,ucl_total,231000,uefa_report
+Besiktas,Turkey,2021,ucl_total,26920000,uefa_report
+Galatasaray,Turkey,2003,ucl_total,6076000,uefa_csv
+Galatasaray,Turkey,2006,ucl_total,14108000,uefa_csv
+Galatasaray,Turkey,2012,ucl_total,25469000,uefa_report
+Galatasaray,Turkey,2013,ucl_total,22183000,uefa_report
+Galatasaray,Turkey,2014,ucl_total,18594000,uefa_report
+Galatasaray,Turkey,2015,ucl_total,32489000,uefa_report
+Galatasaray,Turkey,2018,ucl_total,30744000,uefa_report
+Galatasaray,Turkey,2019,ucl_total,30071000,uefa_report
+Galatasaray,Turkey,2021,ucl_total,150000,uefa_report
+Galatasaray,Turkey,2023,ucl_total,31085000,uefa_report
+Galatasaray,Turkey,2024,ucl_total,4290000,uefa_report
+Trabzonspor,Turkey,2011,ucl_total,23587000,uefa_report
+Trabzonspor,Turkey,2022,ucl_total,5046000,uefa_report
+Buyuksehyr,Turkey,2017,ucl_total,4687000,uefa_report
+Buyuksehyr,Turkey,2019,ucl_total,321000,uefa_report
+Buyuksehyr,Turkey,2020,ucl_total,22737000,uefa_report
+Olympiacos Piraeus,Greece,2003,ucl_total,6405000,uefa_csv
+Olympiacos Piraeus,Greece,2004,ucl_total,7573000,uefa_csv
+Olympiacos Piraeus,Greece,2005,ucl_total,7398000,uefa_csv
+Olympiacos Piraeus,Greece,2006,ucl_total,10974000,uefa_csv
+Olympiacos Piraeus,Greece,2007,ucl_total,19092000,uefa_csv
+Olympiacos Piraeus,Greece,2009,ucl_total,28101000,uefa_report
+Olympiacos Piraeus,Greece,2011,ucl_total,25671000,uefa_report
+Olympiacos Piraeus,Greece,2012,ucl_total,23888000,uefa_report
+Olympiacos Piraeus,Greece,2013,ucl_total,28850000,uefa_report
+Olympiacos Piraeus,Greece,2014,ucl_total,26253000,uefa_report
+Olympiacos Piraeus,Greece,2015,ucl_total,32958000,uefa_report
+Olympiacos Piraeus,Greece,2017,ucl_total,31072000,uefa_report
+Olympiacos Piraeus,Greece,2019,ucl_total,33909000,uefa_report
+Olympiacos Piraeus,Greece,2020,ucl_total,34927000,uefa_report
+Zenit St. Petersburg,Russia,2008,ucl_total,8138000,uefa_csv
+Zenit St. Petersburg,Russia,2011,ucl_total,18895000,uefa_report
+Zenit St. Petersburg,Russia,2012,ucl_total,17648000,uefa_report
+Zenit St. Petersburg,Russia,2013,ucl_total,20394000,uefa_report
+Zenit St. Petersburg,Russia,2014,ucl_total,17029000,uefa_report
+Zenit St. Petersburg,Russia,2015,ucl_total,30678000,uefa_report
+Zenit St. Petersburg,Russia,2019,ucl_total,40392000,uefa_report
+Zenit St. Petersburg,Russia,2020,ucl_total,34372000,uefa_report
+Zenit St. Petersburg,Russia,2021,ucl_total,41123000,uefa_report
+Club Brugge KV,Belgium,2003,ucl_total,5710000,uefa_csv
+Club Brugge KV,Belgium,2005,ucl_total,6009000,uefa_csv
+Club Brugge KV,Belgium,2015,ucl_total,3368000,uefa_report
+Club Brugge KV,Belgium,2016,ucl_total,17047000,uefa_report
+Club Brugge KV,Belgium,2018,ucl_total,31381000,uefa_report
+Club Brugge KV,Belgium,2019,ucl_total,27853000,uefa_report
+Club Brugge KV,Belgium,2020,ucl_total,34294000,uefa_report
+Club Brugge KV,Belgium,2021,ucl_total,30356000,uefa_report
+Club Brugge KV,Belgium,2022,ucl_total,44083000,uefa_report
+Club Brugge KV,Belgium,2024,ucl_total,60868000,uefa_report
+Standard Liège,Belgium,2009,ucl_total,11753000,uefa_report
+Standard Liège,Belgium,2018,ucl_total,191000,uefa_report
+Steaua Bucharest,Romania,2006,ucl_total,8421000,uefa_csv
+Steaua Bucharest,Romania,2007,ucl_total,7840000,uefa_csv
+Steaua Bucharest,Romania,2008,ucl_total,6880000,uefa_csv
+Steaua Bucharest,Romania,2013,ucl_total,16003000,uefa_report
+Steaua Bucharest,Romania,2016,ucl_total,3000000,uefa_report
+Steaua Bucharest,Romania,2017,ucl_total,3000000,uefa_report
+Ludogorets Razgrad,Bulgaria,2014,ucl_total,12535000,uefa_report
+Ludogorets Razgrad,Bulgaria,2016,ucl_total,18752000,uefa_report
+Ludogorets Razgrad,Bulgaria,2021,ucl_total,4983000,uefa_report
+Panathinaikos,Greece,2003,ucl_total,5961000,uefa_csv
+Panathinaikos,Greece,2004,ucl_total,7891000,uefa_csv
+Panathinaikos,Greece,2005,ucl_total,7111000,uefa_csv
+Panathinaikos,Greece,2008,ucl_total,18500000,uefa_csv
+Panathinaikos,Greece,2010,ucl_total,23323000,uefa_report
+Panathinaikos,Greece,2023,ucl_total,5054000,uefa_report
+HNK Rijeka,Croatia,2017,ucl_total,3000000,uefa_report
+PAOK Thessaloniki,Greece,2018,ucl_total,5300000,uefa_report
+PAOK Thessaloniki,Greece,2019,ucl_total,287000,uefa_report
+PAOK Thessaloniki,Greece,2020,ucl_total,5087000,uefa_report
+Spartak Moscow,Russia,2006,ucl_total,7222000,uefa_csv
+Spartak Moscow,Russia,2010,ucl_total,14299000,uefa_report
+Spartak Moscow,Russia,2012,ucl_total,14479000,uefa_report
+Spartak Moscow,Russia,2017,ucl_total,19908000,uefa_report
+Spartak Moscow,Russia,2018,ucl_total,168000,uefa_report
+Spartak Moscow,Russia,2021,ucl_total,283000,uefa_report
+KRC Genk,Belgium,2011,ucl_total,11797000,uefa_report
+KRC Genk,Belgium,2019,ucl_total,25134000,uefa_report
+KRC Genk,Belgium,2021,ucl_total,197000,uefa_report
+KRC Genk,Belgium,2023,ucl_total,202000,uefa_report
+Hapoel Tel Aviv,Israel,2010,ucl_total,10537000,uefa_report
+Celtic FC,Scotland,2003,ucl_total,7400000,uefa_csv
+Celtic FC,Scotland,2004,ucl_total,10843000,uefa_csv
+Celtic FC,Scotland,2006,ucl_total,15812000,uefa_csv
+Celtic FC,Scotland,2007,ucl_total,13018000,uefa_csv
+Celtic FC,Scotland,2008,ucl_total,12768000,uefa_csv
+Celtic FC,Scotland,2012,ucl_total,24325000,uefa_report
+Celtic FC,Scotland,2013,ucl_total,18490000,uefa_report
+Celtic FC,Scotland,2015,ucl_total,3000000,uefa_report
+Celtic FC,Scotland,2016,ucl_total,31740000,uefa_report
+Celtic FC,Scotland,2017,ucl_total,32476000,uefa_report
+Celtic FC,Scotland,2022,ucl_total,30527000,uefa_report
+Celtic FC,Scotland,2023,ucl_total,36462000,uefa_report
+Celtic FC,Scotland,2024,ucl_total,46224000,uefa_report
+APOEL Nicosia,Cyprus,2009,ucl_total,10215000,uefa_report
+APOEL Nicosia,Cyprus,2011,ucl_total,18971000,uefa_report
+APOEL Nicosia,Cyprus,2014,ucl_total,11608000,uefa_report
+APOEL Nicosia,Cyprus,2015,ucl_total,3000000,uefa_report
+APOEL Nicosia,Cyprus,2016,ucl_total,3000000,uefa_report
+APOEL Nicosia,Cyprus,2017,ucl_total,17699000,uefa_report
+APOEL Nicosia,Cyprus,2019,ucl_total,4832000,uefa_report
+AEK Athens,Greece,2003,ucl_total,5538000,uefa_csv
+AEK Athens,Greece,2006,ucl_total,11429000,uefa_csv
+AEK Athens,Greece,2018,ucl_total,18963000,uefa_report
+AEK Athens,Greece,2023,ucl_total,5054000,uefa_report
+Rubin Kazan,Russia,2009,ucl_total,13475000,uefa_report
+Rubin Kazan,Russia,2010,ucl_total,14333000,uefa_report
+Maccabi Tel Aviv,Israel,2004,ucl_total,4970000,uefa_csv
+Maccabi Tel Aviv,Israel,2015,ucl_total,16683000,uefa_report
+Maccabi Tel Aviv,Israel,2020,ucl_total,4803000,uefa_report
+Bröndby IF,Denmark,2021,ucl_total,4983000,uefa_report
+FK Partizan Belgrade,Serbia,2003,ucl_total,4334000,uefa_csv
+FK Partizan Belgrade,Serbia,2010,ucl_total,8875000,uefa_report
+FK Partizan Belgrade,Serbia,2015,ucl_total,3000000,uefa_report
+FC Midtjylland,Denmark,2020,ucl_total,20594000,uefa_report
+FC Midtjylland,Denmark,2022,ucl_total,1309000,uefa_report
+FC Midtjylland,Denmark,2024,ucl_total,4290000,uefa_report
+Dynamo Kyiv,Ukraine,2003,ucl_total,4880000,uefa_csv
+Dynamo Kyiv,Ukraine,2004,ucl_total,5057000,uefa_csv
+Dynamo Kyiv,Ukraine,2006,ucl_total,6446000,uefa_csv
+Dynamo Kyiv,Ukraine,2007,ucl_total,5931000,uefa_csv
+Dynamo Kyiv,Ukraine,2008,ucl_total,7689000,uefa_csv
+Dynamo Kyiv,Ukraine,2009,ucl_total,12565000,uefa_report
+Dynamo Kyiv,Ukraine,2012,ucl_total,11802000,uefa_report
+Dynamo Kyiv,Ukraine,2015,ucl_total,26642000,uefa_report
+Dynamo Kyiv,Ukraine,2016,ucl_total,18682000,uefa_report
+Dynamo Kyiv,Ukraine,2018,ucl_total,5049000,uefa_report
+Dynamo Kyiv,Ukraine,2019,ucl_total,46000,uefa_report
+Dynamo Kyiv,Ukraine,2020,ucl_total,34518000,uefa_report
+Dynamo Kyiv,Ukraine,2021,ucl_total,31817000,uefa_report
+Dynamo Kyiv,Ukraine,2022,ucl_total,5111000,uefa_report
+Dynamo Kyiv,Ukraine,2024,ucl_total,4290000,uefa_report
+FC Basel 1893,Switzerland,2008,ucl_total,8464000,uefa_csv
+FC Basel 1893,Switzerland,2010,ucl_total,11465000,uefa_report
+FC Basel 1893,Switzerland,2011,ucl_total,16605000,uefa_report
+FC Basel 1893,Switzerland,2013,ucl_total,13986000,uefa_report
+FC Basel 1893,Switzerland,2014,ucl_total,17855000,uefa_report
+FC Basel 1893,Switzerland,2015,ucl_total,3000000,uefa_report
+FC Basel 1893,Switzerland,2016,ucl_total,16268000,uefa_report
+FC Basel 1893,Switzerland,2017,ucl_total,28780000,uefa_report
+FC Basel 1893,Switzerland,2018,ucl_total,253000,uefa_report
+Debreceni VSC,Hungary,2009,ucl_total,9183000,uefa_report
+RSC Anderlecht,Belgium,2003,ucl_total,5596000,uefa_csv
+RSC Anderlecht,Belgium,2004,ucl_total,6024000,uefa_csv
+RSC Anderlecht,Belgium,2005,ucl_total,5405000,uefa_csv
+RSC Anderlecht,Belgium,2006,ucl_total,11506000,uefa_csv
+RSC Anderlecht,Belgium,2012,ucl_total,14188000,uefa_report
+RSC Anderlecht,Belgium,2013,ucl_total,12888000,uefa_report
+RSC Anderlecht,Belgium,2014,ucl_total,15629000,uefa_report
+RSC Anderlecht,Belgium,2017,ucl_total,19057000,uefa_report
+FC Krasnodar,Russia,2019,ucl_total,5011000,uefa_report
+FC Krasnodar,Russia,2020,ucl_total,26105000,uefa_report
+FC Astana,Kazakhstan,2015,ucl_total,17292000,uefa_report
+FC Astana,Kazakhstan,2017,ucl_total,3000000,uefa_report
+FC Nordsjælland,Denmark,2012,ucl_total,20964000,uefa_report
+MSK Zilina,Slovakia,2010,ucl_total,7729000,uefa_report
+Legia Warszawa,Poland,2016,ucl_total,27228000,uefa_report
+Union Saint-Gilloise,Belgium,2022,ucl_total,202000,uefa_report
+Omonia Nicosia,Cyprus,2020,ucl_total,4803000,uefa_report
+FC Zürich,Switzerland,2009,ucl_total,10461000,uefa_report
+KAA Gent,Belgium,2015,ucl_total,27943000,uefa_report
+KAA Gent,Belgium,2020,ucl_total,4984000,uefa_report
+FC Copenhagen,Denmark,2006,ucl_total,12272000,uefa_csv
+FC Copenhagen,Denmark,2010,ucl_total,22155000,uefa_report
+FC Copenhagen,Denmark,2013,ucl_total,22623000,uefa_report
+FC Copenhagen,Denmark,2016,ucl_total,34098000,uefa_report
+FC Copenhagen,Denmark,2017,ucl_total,3000000,uefa_report
+FC Copenhagen,Denmark,2022,ucl_total,38413000,uefa_report
+FC Copenhagen,Denmark,2023,ucl_total,58084000,uefa_report
+Maccabi Haifa,Israel,2009,ucl_total,8741000,uefa_report
+Maccabi Haifa,Israel,2022,ucl_total,22383000,uefa_report
+Maccabi Haifa,Israel,2023,ucl_total,5054000,uefa_report
+Red Bull Salzburg,Austria,2016,ucl_total,3000000,uefa_report
+Red Bull Salzburg,Austria,2018,ucl_total,5000000,uefa_report
+Red Bull Salzburg,Austria,2019,ucl_total,34898000,uefa_report
+Red Bull Salzburg,Austria,2020,ucl_total,33930000,uefa_report
+Red Bull Salzburg,Austria,2021,ucl_total,51471000,uefa_report
+Red Bull Salzburg,Austria,2022,ucl_total,39397000,uefa_report
+Red Bull Salzburg,Austria,2023,ucl_total,42164000,uefa_report
+Red Bull Salzburg,Austria,2024,ucl_total,42545000,uefa_report
+BSC Young Boys,Switzerland,2016,ucl_total,3197000,uefa_report
+BSC Young Boys,Switzerland,2017,ucl_total,3197000,uefa_report
+BSC Young Boys,Switzerland,2018,ucl_total,26842000,uefa_report
+BSC Young Boys,Switzerland,2019,ucl_total,4832000,uefa_report
+BSC Young Boys,Switzerland,2021,ucl_total,29821000,uefa_report
+BSC Young Boys,Switzerland,2023,ucl_total,30097000,uefa_report
+BSC Young Boys,Switzerland,2024,ucl_total,30199000,uefa_report
+Qarabağ FK,Azerbaijan,2017,ucl_total,16819000,uefa_report
+Qarabağ FK,Azerbaijan,2022,ucl_total,5046000,uefa_report
+Qarabağ FK,Azerbaijan,2024,ucl_total,4290000,uefa_report
+Lokomotiv Moscow,Russia,2003,ucl_total,7284000,uefa_csv
+Lokomotiv Moscow,Russia,2018,ucl_total,23365000,uefa_report
+Lokomotiv Moscow,Russia,2019,ucl_total,24797000,uefa_report
+Lokomotiv Moscow,Russia,2020,ucl_total,26424000,uefa_report
+Raków Częstochowa,Poland,2023,ucl_total,5054000,uefa_report
+GNK Dinamo Zagreb,Croatia,2011,ucl_total,8619000,uefa_report
+GNK Dinamo Zagreb,Croatia,2012,ucl_total,10790000,uefa_report
+GNK Dinamo Zagreb,Croatia,2015,ucl_total,18237000,uefa_report
+GNK Dinamo Zagreb,Croatia,2016,ucl_total,16982000,uefa_report
+GNK Dinamo Zagreb,Croatia,2018,ucl_total,5000000,uefa_report
+GNK Dinamo Zagreb,Croatia,2019,ucl_total,27684000,uefa_report
+GNK Dinamo Zagreb,Croatia,2021,ucl_total,4983000,uefa_report
+GNK Dinamo Zagreb,Croatia,2022,ucl_total,28027000,uefa_report
+GNK Dinamo Zagreb,Croatia,2024,ucl_total,39710000,uefa_report
+Rapid Vienna,Austria,2005,ucl_total,5110000,uefa_csv
+Rapid Vienna,Austria,2015,ucl_total,3000000,uefa_report
+Rapid Vienna,Austria,2020,ucl_total,195000,uefa_report
+Rapid Vienna,Austria,2021,ucl_total,435000,uefa_report
+Slovan Bratislava,Slovakia,2024,ucl_total,21872000,uefa_report
+Aalborg BK,Denmark,2008,ucl_total,12210000,uefa_csv
+Ferencvárosi TC,Hungary,2020,ucl_total,18450000,uefa_report
+Ferencvárosi TC,Hungary,2021,ucl_total,4983000,uefa_report
+AC Sparta Praha,Czech Republic,2003,ucl_total,6232000,uefa_csv
+AC Sparta Praha,Czech Republic,2004,ucl_total,4010000,uefa_csv
+AC Sparta Praha,Czech Republic,2005,ucl_total,4350000,uefa_csv
+AC Sparta Praha,Czech Republic,2024,ucl_total,28513000,uefa_report
+Anorthosis Famagusta,Cyprus,2008,ucl_total,7552000,uefa_csv
+FC Rostov,Russia,2016,ucl_total,20448000,uefa_report
+SK Sturm Graz,Austria,2022,ucl_total,440000,uefa_report
+SK Sturm Graz,Austria,2023,ucl_total,439000,uefa_report
+SK Sturm Graz,Austria,2024,ucl_total,28028000,uefa_report
+Rangers FC,Scotland,2003,ucl_total,7559000,uefa_csv
+Rangers FC,Scotland,2005,ucl_total,12833000,uefa_csv
+Rangers FC,Scotland,2007,ucl_total,9735000,uefa_csv
+Rangers FC,Scotland,2009,ucl_total,17450000,uefa_report
+Rangers FC,Scotland,2010,ucl_total,19316000,uefa_report
+Rangers FC,Scotland,2022,ucl_total,21413000,uefa_report
+Rangers FC,Scotland,2023,ucl_total,5753000,uefa_report
+Royal Antwerp FC,Belgium,2023,ucl_total,21858000,uefa_report
+SK Slavia Prague,Czech Republic,2007,ucl_total,7398000,uefa_csv
+SK Slavia Prague,Czech Republic,2017,ucl_total,3000000,uefa_report
+SK Slavia Prague,Czech Republic,2018,ucl_total,82000,uefa_report
+SK Slavia Prague,Czech Republic,2019,ucl_total,18274000,uefa_report
+SK Slavia Prague,Czech Republic,2020,ucl_total,4803000,uefa_report
+SK Slavia Prague,Czech Republic,2024,ucl_total,4290000,uefa_report
+CSKA Moscow,Russia,2004,ucl_total,5870000,uefa_csv
+CSKA Moscow,Russia,2006,ucl_total,7887000,uefa_csv
+CSKA Moscow,Russia,2007,ucl_total,7110000,uefa_csv
+CSKA Moscow,Russia,2009,ucl_total,21252000,uefa_report
+CSKA Moscow,Russia,2011,ucl_total,17975000,uefa_report
+CSKA Moscow,Russia,2013,ucl_total,15985000,uefa_report
+CSKA Moscow,Russia,2014,ucl_total,18213000,uefa_report
+CSKA Moscow,Russia,2015,ucl_total,19211000,uefa_report
+CSKA Moscow,Russia,2016,ucl_total,17899000,uefa_report
+CSKA Moscow,Russia,2017,ucl_total,23025000,uefa_report
+CSKA Moscow,Russia,2018,ucl_total,37094000,uefa_report
+Hapoel Beer Sheva,Israel,2016,ucl_total,3000000,uefa_report
+Hapoel Beer Sheva,Israel,2017,ucl_total,3000000,uefa_report
+FK Bodø/Glimt,Norway,2022,ucl_total,5046000,uefa_report
+FK Bodø/Glimt,Norway,2024,ucl_total,4290000,uefa_report
+CFR Cluj,Romania,2008,ucl_total,7605000,uefa_csv
+CFR Cluj,Romania,2010,ucl_total,19198000,uefa_report
+CFR Cluj,Romania,2012,ucl_total,17782000,uefa_report
+CFR Cluj,Romania,2019,ucl_total,4832000,uefa_report
+Levski Sofia,Bulgaria,2006,ucl_total,5567000,uefa_csv
+Shakhtar Donetsk,Ukraine,2004,ucl_total,4553000,uefa_csv
+Shakhtar Donetsk,Ukraine,2006,ucl_total,7393000,uefa_csv
+Shakhtar Donetsk,Ukraine,2007,ucl_total,7080000,uefa_csv
+Shakhtar Donetsk,Ukraine,2008,ucl_total,7740000,uefa_csv
+Shakhtar Donetsk,Ukraine,2010,ucl_total,22200000,uefa_report
+Shakhtar Donetsk,Ukraine,2011,ucl_total,11005000,uefa_report
+Shakhtar Donetsk,Ukraine,2012,ucl_total,17458000,uefa_report
+Shakhtar Donetsk,Ukraine,2013,ucl_total,14792000,uefa_report
+Shakhtar Donetsk,Ukraine,2014,ucl_total,20046000,uefa_report
+Shakhtar Donetsk,Ukraine,2015,ucl_total,17623000,uefa_report
+Shakhtar Donetsk,Ukraine,2017,ucl_total,29437000,uefa_report
+Shakhtar Donetsk,Ukraine,2018,ucl_total,46643000,uefa_report
+Shakhtar Donetsk,Ukraine,2019,ucl_total,43120000,uefa_report
+Shakhtar Donetsk,Ukraine,2020,ucl_total,42485000,uefa_report
+Shakhtar Donetsk,Ukraine,2021,ucl_total,37222000,uefa_report
+Shakhtar Donetsk,Ukraine,2022,ucl_total,42897000,uefa_report
+Shakhtar Donetsk,Ukraine,2023,ucl_total,47061000,uefa_report
+Shakhtar Donetsk,Ukraine,2024,ucl_total,41305000,uefa_report
+FC Viktoria Plzen,Czech Republic,2011,ucl_total,10729000,uefa_report
+FC Viktoria Plzen,Czech Republic,2013,ucl_total,11716000,uefa_report
+FC Viktoria Plzen,Czech Republic,2016,ucl_total,3000000,uefa_report
+FC Viktoria Plzen,Czech Republic,2018,ucl_total,30500000,uefa_report
+FC Viktoria Plzen,Czech Republic,2019,ucl_total,81000,uefa_report
+FC Viktoria Plzen,Czech Republic,2022,ucl_total,20229000,uefa_report
+FK TSC Backa Topola,Serbia,2023,ucl_total,187000,uefa_report
+Malmö FF,Sweden,2014,ucl_total,17005000,uefa_report
+Malmö FF,Sweden,2015,ucl_total,20509000,uefa_report
+Malmö FF,Sweden,2021,ucl_total,36404000,uefa_report
+Malmö FF,Sweden,2024,ucl_total,4290000,uefa_report
+Rosenborg,Norway,2004,ucl_total,6379000,uefa_csv
+Rosenborg,Norway,2005,ucl_total,6702000,uefa_csv
+Rosenborg,Norway,2007,ucl_total,10766000,uefa_csv
+Thun,Switzerland,2005,ucl_total,5786000,uefa_csv
+Artmedia Bratislava,Slovakia,2005,ucl_total,4827000,uefa_csv
+Bate Borisov,Belarus,2008,ucl_total,6342000,uefa_csv
+Bate Borisov,Belarus,2011,ucl_total,8697000,uefa_report
+Bate Borisov,Belarus,2012,ucl_total,11192000,uefa_report
+Bate Borisov,Belarus,2014,ucl_total,10865000,uefa_report
+Bate Borisov,Belarus,2015,ucl_total,18081000,uefa_report
+Bate Borisov,Belarus,2018,ucl_total,5000000,uefa_report
+Unirea Urziceni,Romania,2009,ucl_total,18031000,uefa_report
+Oţelul Galaţi,Romania,2011,ucl_total,19305000,uefa_report
+Maribor,Slovenia,2014,ucl_total,11675000,uefa_report
+Maribor,Slovenia,2017,ucl_total,18444000,uefa_report
+Crvena zvezda,Serbia,2018,ucl_total,22334000,uefa_report
+Crvena zvezda,Serbia,2019,ucl_total,20778000,uefa_report
+Crvena zvezda,Serbia,2022,ucl_total,5046000,uefa_report
+Crvena zvezda,Serbia,2023,ucl_total,26477000,uefa_report
+Crvena zvezda,Serbia,2024,ucl_total,32024000,uefa_report
+Molde FK,Norway,2020,ucl_total,4803000,uefa_report
+LASK,Austria,2019,ucl_total,5030000,uefa_report
+Molde Fotballklubb,Norway,2023,ucl_total,5054000,uefa_report
+Servette FC,Switzerland,2023,ucl_total,375000,uefa_report
+FC Sheriff,Moldova,2021,ucl_total,23673000,uefa_report
+FK Austria Wien,Austria,2013,ucl_total,13449000,uefa_report
+Dundalk FC,Ireland,2016,ucl_total,3000000,uefa_report
+Rosenborg BK,Norway,2019,ucl_total,4832000,uefa_report
+Vidi FC,Hungary,2018,ucl_total,5000000,uefa_report
+KS Skënderbeu,Albania,2015,ucl_total,3000000,uefa_report
