@@ -18,7 +18,7 @@ st.markdown(
   for what a club can earn by league-phase position and stage reached in today's format.
 - **🔮 UCL 2026-27 predictions**: the real league-phase table so far and 10,000 simulations of the rest of the
   competition: chances of the top 8, the play-off, each knockout round and the title, plus expected prize money.
-- **📈 Points after matchday N**: the best starts in history after any matchday (e.g. MD 14), back to 1888-89 in
+- **📈 Performance after matchday**: the best starts in history after any matchday (e.g. MD 14), back to 1888-89 in
   England and the late 1920s in Spain and Italy, with an optional 2-points-for-a-win view.
 - **💸 Transfer spending**: fees paid and received per club in 15 leagues since 1992-93.
 - **💶 La Liga finances**: profit margin, debt ratio, EBITDA/Debt, EBITDA/Interest, wages/revenue and the

@@ -3,7 +3,7 @@ import plotly.express as px
 import streamlit as st
 from utils import data_gap, load, page_header
 
-page_header("📈 Points after matchday N", "Who has had the best start in history? Cumulative points after any matchday")
+page_header("📈 Performance after matchday", "Who has had the best start in history? Cumulative points after any matchday")
 
 pts = load("points_by_matchday.csv").copy()
 matches = load("matches.csv")

@@ -42,8 +42,25 @@ elif view == "Received":
     col, title = "income_eur", f"Top earners from sales {scope}, {period} (fees received)"
 else:
     col = "net_spend_eur"
-    title = f"Biggest net spenders {scope}, {period} (net spend = paid − received)"
-top = agg.sort_values(col, ascending=False).head(n_top).reset_index()
+    title = f"Biggest net spenders and net sellers {scope}, {period} (net spend = paid − received)"
+def clubs_in_spent_or_received(frame: pd.DataFrame, n: int) -> pd.DataFrame:
+    """Clubs shown in the Spent ranking or the Received ranking, ordered by net spend."""
+    spent_idx = frame.sort_values("expenditure_eur", ascending=False).head(n).index
+    received_idx = frame.sort_values("income_eur", ascending=False).head(n).index
+    shown = spent_idx.union(received_idx)
+    return frame.loc[shown].sort_values("net_spend_eur", ascending=False)
+
+
+if view == "Net" and all_leagues:
+    # Top 30 spenders and top 30 receivers within each league, then every club in either list.
+    parts = []
+    for _, g in agg.groupby(level="competition"):
+        parts.append(clubs_in_spent_or_received(g, 30))
+    top = pd.concat(parts).sort_values(col, ascending=False).reset_index()
+elif view == "Net":
+    top = clubs_in_spent_or_received(agg, n_top).reset_index()
+else:
+    top = agg.sort_values(col, ascending=False).head(n_top).reset_index()
 top["label"] = top.club + " (" + top.competition + ")" if all_leagues else top.club
 plot = top.iloc[::-1]
 text = plot[col].map(fmt)
@@ -65,13 +82,21 @@ else:
     fig = px.bar(plot, x=col, y="label", orientation="h", text=text, title=title, labels={col: "EUR", "label": ""})
     fig.update_traces(marker_color="#1f77b4" if view == "Spent" else "#ff7f0e")
 fig.update_yaxes(categoryorder="array", categoryarray=top.label.tolist()[::-1])
-fig.update_layout(height=850 if all_leagues else 650)
+if view == "Net" and all_leagues:
+    fig.update_layout(height=max(850, 22 * len(top) + 160))
+else:
+    fig.update_layout(height=850 if all_leagues else 650)
 if all_leagues:
     st.caption("A club that played in more than one league in the selected seasons (promotion or relegation) is listed "
                "once per league, counting only the seasons it spent in that league.")
 if view == "Net":
-    st.caption("**Net spend = fees paid − fees received.** A positive bar (red) is a net spender; a negative bar "
-               "(green) is a net seller. The chart lists the clubs with the highest net spend.")
+    if all_leagues:
+        st.caption("**Net spend = fees paid − fees received.** A positive bar (red) is a net spender; a negative bar "
+                   "(green) is a net seller. For each league, the chart includes every club in that league's top 30 "
+                   "by fees paid or top 30 by fees received.")
+    else:
+        st.caption("**Net spend = fees paid − fees received.** A positive bar (red) is a net spender; a negative bar "
+                   "(green) is a net seller. The chart includes every club shown in Spent or Received.")
 st.plotly_chart(fig, use_container_width=True)
 
 per = lt.groupby(["season_label", "competition"] if all_leagues else ["season_label"])[["expenditure_eur", "income_eur"]].sum().reset_index()

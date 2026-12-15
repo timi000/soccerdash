@@ -3,7 +3,7 @@
 A football data project with a **Streamlit dashboard** that answers these questions:
 
 1. **🏆 Champions League money**: how much has each club earned from the UEFA Champions League, and what is a run in today's competition worth by league-phase position and stage reached?
-2. **📈 Points after matchday N**: which teams have had the best starts in history, e.g. the most points after matchday 14?
+2. **📈 Performance after matchday**: which teams have had the best starts in history, e.g. the most points after matchday 14?
 3. **🔮 UCL 2026-27 predictions**: from the real league-phase results so far, how likely is each of the 36 clubs to make the top 8, the play-off, each knockout round and the title, and what prize money should it expect?
 4. **💸 Transfer spending**: fees paid and received per club and league since 1992-93.
 5. **💶 La Liga club finances**: which clubs have the best net profit margin, debt ratio, EBITDA/Debt, EBITDA/Interest, wages/revenue and revenue mix (TV, matchday, commercial)?

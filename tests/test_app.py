@@ -7,7 +7,7 @@ from streamlit.testing.v1 import AppTest
 APP = Path(__file__).resolve().parents[1] / "app"
 
 
-@pytest.mark.parametrize("page", ["home.py", "ucl_money.py", "ucl_predictions.py", "points_after_matchday.py", "laliga_finances.py", "transfers.py", "tv_rights.py"])
+@pytest.mark.parametrize("page", ["home.py", "ucl_money.py", "ucl_predictions.py", "points_after_matchday.py", "laliga_finances.py", "transfers.py", "tv_rights.py", "match.py"])
 def test_page_runs(page):
     at = AppTest.from_file(str(APP / page), default_timeout=60).run()
     assert not at.exception, at.exception

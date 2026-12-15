@@ -29,6 +29,7 @@ TEAM_NAMES = {  # football-data short names -> readable names (La Liga)
     "Alaves": "Alavés", "Cadiz": "Cádiz", "Almeria": "Almería", "Malaga": "Málaga",
     "Leganes": "Leganés", "Logrones": "Logroñés", "Merida": "Mérida", "Cordoba": "Córdoba",
     "Las Palmas": "Las Palmas", "Valladolid": "Real Valladolid", "Oviedo": "Real Oviedo",
+    "Villareal": "Villarreal",  # football-data misspelling in 1998-99
 }
 
 
@@ -166,6 +167,8 @@ def merge_history(recent: pd.DataFrame, hist: pd.DataFrame) -> pd.DataFrame:
     old = hist[[(lg, s) not in have for lg, s in zip(hist.league, hist.season)]].assign(source="engsoccerdata")
     out = pd.concat([old, recent], ignore_index=True)
     out["date"] = pd.to_datetime(out["date"])
+    for c in ("home", "away"):
+        out[c] = out[c].replace(TEAM_NAMES)
     return out.sort_values(["league", "season", "date"]).reset_index(drop=True)
 
 
