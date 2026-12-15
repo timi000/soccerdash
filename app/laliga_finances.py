@@ -7,6 +7,9 @@ from soccer_story.finances import RATIOS
 page_header("💶 La Liga club finances", "Ratios from the clubs' published annual accounts (seasons end 30 June)")
 
 fin = load("laliga_finances.csv")
+# Revenue / financial debt. Blank when financial debt is missing or zero, never filled with liabilities.
+_debt = fin["financial_debt"].where(fin["financial_debt"] != 0)
+fin["revenue_to_financial_debt"] = fin["revenue"] / _debt
 BASIS_REVENUE = "Revenue"
 BASIS_GROSS = "Gross revenue incl. player sales"
 basis = st.radio("Revenue basis", [BASIS_REVENUE, BASIS_GROSS], horizontal=True, key="revenue_basis",
@@ -20,7 +23,44 @@ seasons = sorted(fin.season.unique(), reverse=True)
 season = c1.selectbox("Season", seasons, index=seasons.index("2024-25") if "2024-25" in seasons else 0)
 divs = sorted(fin.division.unique())
 div = c2.multiselect("Division that season", divs, default=[x for x in divs if x == "Primera"] or divs)
-metric = c3.selectbox("Rank by", list(RATIOS), format_func=lambda k: RATIOS[k][0])
+# Rank by: the existing ratios, then every Club over time metric that is not already one of them.
+# option id -> (label, column, format, sort).  format: pct, x, eur (€k).
+# sort: "ratio" keeps the ratio's higher-is-better rule; "desc" = largest first (euro amounts).
+RANK_OPTIONS = {}  # filled below, once the revenue basis is known
+TIME_METRICS_BASE = {  # same list and order as Club over time (label: (column, format))
+    "Revenue (€k)": ("revenue", "eur"),
+    "Gross revenue incl. player sales (€k)": ("gross_revenue", "eur"),
+    "Wages / staff costs (€k)": ("wages", "eur"),
+    "Wages / Revenue": ("wages_to_revenue", "pct"),
+    "Wages / Gross revenue incl. player sales": ("wages_to_gross", "pct"),
+    "Player-trading result (€k)": ("player_trading_result", "eur"),
+    "Matchday revenue (€k)": ("matchday_rev", "eur"),
+    "Matchday share": ("matchday_share", "pct"),
+    "Competitions (incl. UEFA) revenue (€k)": ("competitions_rev", "eur"),
+    "Competitions (incl. UEFA) share": ("competitions_share", "pct"),
+    "TV revenue (€k)": ("tv_rev", "eur"),
+    "TV share": ("tv_share", "pct"),
+    "Commercial revenue (€k)": ("commercial_rev", "eur"),
+    "Commercial share": ("commercial_share", "pct"),
+    "EBITDA (€k)": ("ebitda", "eur"),
+    "Operating profit (€k)": ("operating_profit", "eur"),
+    "Net profit (€k)": ("net_profit", "eur"),
+    "Net profit margin": ("net_profit_margin", "pct"),
+    "Total assets (€k)": ("total_assets", "eur"),
+    "Total liabilities (€k)": ("total_liabilities", "eur"),
+    "Debt ratio (liabilities / assets)": ("debt_ratio", "pct"),
+    "Financial debt (€k)": ("financial_debt", "eur"),
+    "Revenue / Financial debt": ("revenue_to_financial_debt", "x"),
+    "Financial debt, or total liabilities where not disclosed (€k)": ("debt_or_liabilities", "eur"),
+    "Cash & equivalents (€k)": ("cash", "eur"),
+    "Net debt (financial debt − cash) (€k)": ("net_debt", "eur"),
+    "Borrowings incl. transfer debts (€k)": ("borrowings", "eur"),
+    "EBITDA / Debt": ("ebitda_to_debt", "x"),
+    "Finance costs (€k)": ("finance_costs", "eur"),
+    "EBITDA / Interest": ("ebitda_to_interest", "x"),
+    "Depreciation & amortisation (€k)": ("d_and_a", "eur"),
+}
+TIME_METRICS_BASE = {k: v for k, v in TIME_METRICS_BASE.items() if v[0] in fin.columns}
 d = fin[(fin.season == season) & (fin.division.isin(div))].copy()
 
 GROSS_MAP = {  # revenue-based ratio -> its gross-revenue version
@@ -33,29 +73,53 @@ GROSS_MAP = {  # revenue-based ratio -> its gross-revenue version
     "commercial_share": "commercial_share_gross",
 }
 
+for k, (lab, _f, _hb) in RATIOS.items():
+    RANK_OPTIONS[k] = (lab, k, "pct" if k not in ("ebitda_to_debt", "ebitda_to_interest") else "x", "ratio")
+_rank_cols = set(RATIOS)  # a gross-basis variant (e.g. wages_to_gross) is its own Club over time metric on the revenue basis
+for lab, (col, fmt) in TIME_METRICS_BASE.items():
+    if col in _rank_cols:
+        continue  # already a Rank by ratio (possibly under its gross-basis column)
+    if col in GROSS_MAP.values() and gross:
+        continue  # e.g. Wages / Gross: on the gross basis the Wages / Revenue option already uses it
+    RANK_OPTIONS["time:" + col] = (lab, col, fmt, "ratio" if col in GROSS_MAP.values() else "desc")
+metric = c3.selectbox("Rank by", list(RANK_OPTIONS), format_func=lambda k: RANK_OPTIONS[k][0], key="rank_by")
+if metric not in RANK_OPTIONS:  # e.g. Wages / Gross chosen, then the basis switched to gross
+    metric = next(iter(RANK_OPTIONS))
+
 if d.empty:
     data_gap("no club accounts for this selection.")
     st.stop()
 
-label, formula, higher_better = RATIOS[metric]
-mkey = metric
+is_ratio = metric in RATIOS
+_, mkey, mfmt, msort = RANK_OPTIONS[metric]
+if is_ratio:
+    label, formula, higher_better = RATIOS[metric]
+else:
+    label, formula, higher_better = RANK_OPTIONS[metric][0], None, False if msort == "ratio" else None
 if gross and metric in GROSS_MAP:
     mkey = GROSS_MAP[metric]
     label = label.replace("/ Revenue", "/ Gross revenue incl. player sales")
     formula = formula.replace("/ revenue", "/ gross revenue incl. player sales")
-pct = metric not in ("ebitda_to_debt", "ebitda_to_interest")
+pct = mfmt == "pct"
 r = d.dropna(subset=[mkey]).sort_values(mkey, ascending=not (higher_better is not False))
-fig = px.bar(r, x=mkey, y="club", orientation="h", text=r[mkey].map(lambda v: f"{v:.0%}" if pct else f"{v:.2f}x"),
+def _rank_text(v):
+    return f"{v:.0%}" if mfmt == "pct" else (f"{v:.2f}x" if mfmt == "x" else f"{v:,.0f} €k")
+fig = px.bar(r, x=mkey, y="club", orientation="h", text=r[mkey].map(_rank_text),
              color="extraction", color_discrete_map={"text": "#1f77b4", "ocr": "#ff7f0e"},
-             title=f"{label} ({formula}), {season}", labels={mkey: label, "club": "", "extraction": "Source"})
+             title=f"{label} ({formula}), {season}" if formula else f"{label}, {season}",
+             labels={mkey: label, "club": "", "extraction": "Source"})
 fig.update_yaxes(categoryorder="array", categoryarray=r.club.tolist()[::-1])
 if pct:
     fig.update_xaxes(tickformat=".0%")
+elif mfmt == "eur":
+    fig.update_xaxes(tickformat=",.0f", ticksuffix=" €k")
 st.plotly_chart(fig, use_container_width=True)
 missing = sorted(set(d.club) - set(r.club))
 st.caption(f"Revenue basis: {basis}." + (" Gross basis = revenue + player-trading result, gains only (net disposal losses are not deducted)." if gross else ""))
 if missing:
     st.caption(f"Not shown (figure not available): {', '.join(missing)}")
+if mkey in ("tv_rev", "tv_share", "tv_share_gross") and "FC Barcelona" in set(d.club):
+    st.caption("FC Barcelona books UEFA Champions League income inside TV rights. The accounts do not show that UEFA amount separately, so it stays in Barcelona's TV figure.")
 
 gaps = fin[fin.competitions_rev.isna()] if "competitions_rev" in fin else fin
 if len(gaps):
@@ -116,44 +180,15 @@ st.caption("Matchday = ticketing + season tickets/members (+ stadium/VIP where r
            "ingresos por competiciones: UEFA and other competition money, cups, friendlies. "
            "Other = revenue minus TV, matchday, competitions and commercial. UEFA money that a club books under "
            "broadcasting (Villarreal's 'Competiciones Europeas (market pool)') is moved into Competitions (incl. UEFA). "
+           "FC Barcelona books UEFA Champions League income inside TV rights; the accounts do not show that UEFA amount "
+           "separately, so it stays in TV and is not moved. "
            "Clubs missing a part of the split are left out."
            + (f" Scaled to 100% of revenue (their split adds up to slightly more than accounting revenue): "
               f"{', '.join(mix_scaled)}." if mix_scaled else ""))
 
 st.subheader("Club over time")
-TIME_METRICS = {  # label: (column, format)  format: eur (€k), pct, x
-    "Revenue (€k)": ("revenue", "eur"),
-    "Gross revenue incl. player sales (€k)": ("gross_revenue", "eur"),
-    "Wages / staff costs (€k)": ("wages", "eur"),
-    "Wages / Revenue": ("wages_to_revenue", "pct"),
-    "Wages / Gross revenue incl. player sales": ("wages_to_gross", "pct"),
-    "Player-trading result (€k)": ("player_trading_result", "eur"),
-    "Matchday revenue (€k)": ("matchday_rev", "eur"),
-    "Matchday share": ("matchday_share", "pct"),
-    "Competitions (incl. UEFA) revenue (€k)": ("competitions_rev", "eur"),
-    "Competitions (incl. UEFA) share": ("competitions_share", "pct"),
-    "TV revenue (€k)": ("tv_rev", "eur"),
-    "TV share": ("tv_share", "pct"),
-    "Commercial revenue (€k)": ("commercial_rev", "eur"),
-    "Commercial share": ("commercial_share", "pct"),
-    "EBITDA (€k)": ("ebitda", "eur"),
-    "Operating profit (€k)": ("operating_profit", "eur"),
-    "Net profit (€k)": ("net_profit", "eur"),
-    "Net profit margin": ("net_profit_margin", "pct"),
-    "Total assets (€k)": ("total_assets", "eur"),
-    "Total liabilities (€k)": ("total_liabilities", "eur"),
-    "Debt ratio (liabilities / assets)": ("debt_ratio", "pct"),
-    "Financial debt (€k)": ("financial_debt", "eur"),
-    "Financial debt, or total liabilities where not disclosed (€k)": ("debt_or_liabilities", "eur"),
-    "Cash & equivalents (€k)": ("cash", "eur"),
-    "Net debt (financial debt − cash) (€k)": ("net_debt", "eur"),
-    "Borrowings incl. transfer debts (€k)": ("borrowings", "eur"),
-    "EBITDA / Debt": ("ebitda_to_debt", "x"),
-    "Finance costs (€k)": ("finance_costs", "eur"),
-    "EBITDA / Interest": ("ebitda_to_interest", "x"),
-    "Depreciation & amortisation (€k)": ("d_and_a", "eur"),
-}
-TIME_METRICS = {k: v for k, v in TIME_METRICS.items() if v[0] in fin.columns}
+TIME_METRICS = dict(TIME_METRICS_BASE)  # label: (column, format)  format: eur (€k), pct, x
+
 if gross:  # revenue-based ratios follow the basis toggle
     TIME_GROSS = {"Wages / Revenue": ("Wages / Gross revenue incl. player sales", "wages_to_gross"),
                   "Net profit margin": ("Net profit margin (gross basis)", "net_profit_margin_gross"),
@@ -211,6 +246,10 @@ else:
                "excluding transfer, staff and trade payables. Net debt = financial debt − cash. "
                "Blank where the accounts' split could not be established (Espanyol 2022-23 on, Real Zaragoza) "
                "or no balance sheet is available (FC Barcelona 2017-18).")
+    if club == "FC Barcelona":
+        st.info("FC Barcelona books UEFA Champions League income inside TV rights (ingresos por retransmisiones y "
+                "derechos televisivos). The accounts do not disclose that UEFA amount separately, so it has not been "
+                "moved out of TV into Competitions (incl. UEFA). Barcelona's competitions figure is only amistosos y otros.")
     if club == "Villarreal CF":
         st.info("Villarreal 2024-25: wages (€114.1m) exceed revenue (€95.4m), so wages/revenue is 119.5%, yet the club "
                 "made a net profit of €13.7m. Both figures match the P&L (p. 10). The profit comes from player sales: "
@@ -234,6 +273,7 @@ with st.expander("Definitions"):
 - **Matchday**: ticketing + members/season tickets (*abonados y socios*, *taquilla*; + stadium/VIP/events where reported). Competition money is no longer included.
 - **Competitions (incl. UEFA)**: *ingresos por competiciones* (UEFA and other competition distributions, domestic cups, friendlies). Most clubs do not show UEFA on its own line, so it stays inside this ratio. FC Barcelona books ticketing and hospitality inside its competitions line; for Barça those stay in matchday.
 - **Other** (revenue mix) = revenue − TV − matchday − competitions − commercial.
+- **FC Barcelona**: UEFA Champions League income is booked inside TV rights. Unlike Villarreal, the accounts do not show that UEFA amount separately, so it stays in TV and is not moved to Competitions (incl. UEFA). Barcelona's competitions figure is only *amistosos y otros*.
 - **Villarreal**: the UEFA market pool booked under *retransmisión* (€1.6m in 2024-25, €20.4m in 2023-24) is moved to Competitions (incl. UEFA). In 2017-18 and 2018-19 its UEFA income was booked under competitions, so nothing is moved. Its split comes from the LaLiga-format note, which adds up to a bit more than accounting turnover, so in the revenue-mix chart its parts are scaled down proportionally to 100% of revenue.
 - **TV**: *ingresos por retransmisión*. **Commercial**: *comercialización + publicidad / marketing*.
 - **EBITDA** = operating result + depreciation & amortisation (includes player-trading profits booked in operating result).
@@ -246,5 +286,6 @@ with st.expander("Definitions"):
 - **Gross revenue incl. player sales** = revenue + player-trading result, **gains only**: if the net player-trading result is a loss, nothing is added and the loss is not deducted. Three club-seasons have a net player-trading loss (FC Barcelona 2020-21, Espanyol 2022-23, Real Zaragoza 2021-22); on the gross basis they show revenue only.
 - **Revenue basis** toggle: switches the denominator of wages/revenue, net profit margin, EBITDA/revenue and the revenue-mix shares (the mix then adds a "Player sales (gains)" slice), and the same ratios in Club over time. EBITDA/Debt and EBITDA/Interest do not divide by revenue, so they do not change. Player-sale profits are not part of revenue, so a club can have wages above revenue and still be profitable.
 - **Debt ratio** = total liabilities / total assets (above 100% means negative equity).
+- **Revenue / Financial debt** = revenue / financial debt. Blank where financial debt is not disclosed or is zero (division by zero). Total liabilities are not used as a substitute.
 - **Interest** = *gastos financieros*.
 """)

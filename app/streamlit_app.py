@@ -14,5 +14,6 @@ pages = [
     st.Page("points_after_matchday.py", title="Points after matchday N", icon="📈", url_path="points_after_matchday"),
     st.Page("transfers.py", title="Transfer spending", icon="💸", url_path="transfers"),
     st.Page("laliga_finances.py", title="La Liga finances", icon="💶", url_path="laliga_finances"),
+    st.Page("tv_rights.py", title="TV rights over time", icon="📺", url_path="tv_rights"),
 ]
 st.navigation(pages).run()

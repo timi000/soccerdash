@@ -1,0 +1,1847 @@
+club_id,club_country,club,country,season,value_eur,source
+1,England,Bolton Wanderers,England,2008,41000000,user_csv
+1,England,Bolton Wanderers,England,2009,43188000,user_csv
+1,England,Bolton Wanderers,England,2010,50578340,user_csv
+1,England,Bolton Wanderers,England,2011,47900920,user_csv
+3,England,Everton,England,2008,50600000,user_csv
+3,England,Everton,England,2009,50587780,user_csv
+3,England,Everton,England,2010,58528000,user_csv
+3,England,Everton,England,2011,57702000,user_csv
+3,England,Everton,England,2012,61088600,user_csv
+3,England,Everton,England,2013,102000000,user_csv
+3,England,Everton,England,2014,100000000,user_csv
+3,England,Everton,England,2015,108000000,user_csv
+3,England,Everton,England,2016,149400000,user_csv
+3,England,Everton,England,2017,151051800,user_csv
+3,England,Everton,England,2018,140100000,user_csv
+3,England,Everton,England,2019,136445760,user_csv
+3,England,Everton,England,2020,140528025,premierleague
+3,England,Everton,England,2021,130350310,premierleague
+3,England,Everton,England,2022,127699115,premierleague
+3,England,Everton,England,2023,144373200,premierleague
+3,England,Everton,England,2024,147416220,premierleague
+6,England,Burnley,England,2009,40000820,user_csv
+6,England,Burnley,England,2014,80000000,user_csv
+6,England,Burnley,England,2016,123600000,user_csv
+6,England,Burnley,England,2017,141330960,user_csv
+6,England,Burnley,England,2018,116000000,user_csv
+6,England,Burnley,England,2019,135511200,user_csv
+6,England,Burnley,England,2020,110714782,premierleague
+6,England,Burnley,England,2021,115599160,premierleague
+6,England,Burnley,England,2023,118642170,premierleague
+7,England,Stoke City,England,2008,41000000,user_csv
+7,England,Stoke City,England,2009,46020000,user_csv
+7,England,Stoke City,England,2010,51471600,user_csv
+7,England,Stoke City,England,2011,51459800,user_csv
+7,England,Stoke City,England,2012,52587880,user_csv
+7,England,Stoke City,England,2013,91000000,user_csv
+7,England,Stoke City,England,2014,97000000,user_csv
+7,England,Stoke City,England,2015,103400000,user_csv
+7,England,Stoke City,England,2016,125700000,user_csv
+7,England,Stoke City,England,2017,116651260,user_csv
+8,England,West Bromwich Albion,England,2008,34900000,user_csv
+8,England,West Bromwich Albion,England,2010,53258120,user_csv
+8,England,West Bromwich Albion,England,2011,55029300,user_csv
+8,England,West Bromwich Albion,England,2012,57045920,user_csv
+8,England,West Bromwich Albion,England,2013,79000000,user_csv
+8,England,West Bromwich Albion,England,2014,90000000,user_csv
+8,England,West Bromwich Albion,England,2015,95300000,user_csv
+8,England,West Bromwich Albion,England,2016,137700000,user_csv
+8,England,West Bromwich Albion,England,2017,111705880,user_csv
+8,England,West Bromwich Albion,England,2020,105830709,premierleague
+9,England,Wolverhampton Wanderers,England,2009,42244000,user_csv
+9,England,Wolverhampton Wanderers,England,2010,47899740,user_csv
+9,England,Wolverhampton Wanderers,England,2011,46119120,user_csv
+9,England,Wolverhampton Wanderers,England,2018,138500000,user_csv
+9,England,Wolverhampton Wanderers,England,2019,149737280,user_csv
+9,England,Wolverhampton Wanderers,England,2020,126353229,premierleague
+9,England,Wolverhampton Wanderers,England,2021,138989611,premierleague
+9,England,Wolverhampton Wanderers,England,2022,132374111,premierleague
+9,England,Wolverhampton Wanderers,England,2023,141811740,premierleague
+9,England,Wolverhampton Wanderers,England,2024,137064960,premierleague
+10,England,Aston Villa,England,2008,50300000,user_csv
+10,England,Aston Villa,England,2009,54190305,user_csv
+10,England,Aston Villa,England,2010,57893160,user_csv
+10,England,Aston Villa,England,2011,49678000,user_csv
+10,England,Aston Villa,England,2012,53061060,user_csv
+10,England,Aston Villa,England,2013,87000000,user_csv
+10,England,Aston Villa,England,2014,84000000,user_csv
+10,England,Aston Villa,England,2015,86600000,user_csv
+10,England,Aston Villa,England,2019,110174240,user_csv
+10,England,Aston Villa,England,2020,133194070,premierleague
+10,England,Aston Villa,England,2021,133230077,premierleague
+10,England,Aston Villa,England,2022,159637590,premierleague
+10,England,Aston Villa,England,2023,179535060,premierleague
+10,England,Aston Villa,England,2024,180135720,premierleague
+11,England,Blackburn Rovers,England,2008,39200000,user_csv
+11,England,Blackburn Rovers,England,2009,48698600,user_csv
+11,England,Blackburn Rovers,England,2010,49686260,user_csv
+11,England,Blackburn Rovers,England,2011,47574060,user_csv
+13,England,Sunderland,England,2008,38900000,user_csv
+13,England,Sunderland,England,2009,44132000,user_csv
+13,England,Sunderland,England,2010,54720140,user_csv
+13,England,Sunderland,England,2011,52355420,user_csv
+13,England,Sunderland,England,2012,51276900,user_csv
+13,England,Sunderland,England,2013,86000000,user_csv
+13,England,Sunderland,England,2014,86000000,user_csv
+13,England,Sunderland,England,2015,93400000,user_csv
+13,England,Sunderland,England,2016,112700000,user_csv
+15,England,Manchester United,England,2008,58200000,user_csv
+15,England,Manchester United,England,2009,62535280,user_csv
+15,England,Manchester United,England,2010,71306220,user_csv
+15,England,Manchester United,England,2011,71183500,user_csv
+15,England,Manchester United,England,2012,71759340,user_csv
+15,England,Manchester United,England,2013,107000000,user_csv
+15,England,Manchester United,England,2014,121000000,user_csv
+15,England,Manchester United,England,2015,125400000,user_csv
+15,England,Manchester United,England,2016,162000000,user_csv
+15,England,Manchester United,England,2017,176725060,user_csv
+15,England,Manchester United,England,2018,155900000,user_csv
+15,England,Manchester United,England,2019,172582080,user_csv
+15,England,Manchester United,England,2020,163977850,premierleague
+15,England,Manchester United,England,2021,160577656,premierleague
+15,England,Manchester United,England,2022,182634906,premierleague
+15,England,Manchester United,England,2023,172316400,premierleague
+15,England,Manchester United,England,2024,152651340,premierleague
+16,England,Nottingham Forest,England,2022,125492699,premierleague
+16,England,Nottingham Forest,England,2023,134010930,premierleague
+16,England,Nottingham Forest,England,2024,172045080,premierleague
+18,England,Birmingham City,England,2009,48501540,user_csv
+18,England,Birmingham City,England,2010,47006480,user_csv
+24,England,Manchester City,England,2008,45300000,user_csv
+24,England,Manchester City,England,2009,58559860,user_csv
+24,England,Manchester City,England,2010,65530120,user_csv
+24,England,Manchester City,England,2011,71510360,user_csv
+24,England,Manchester City,England,2012,68605200,user_csv
+24,England,Manchester City,England,2013,116000000,user_csv
+24,England,Manchester City,England,2014,124000000,user_csv
+24,England,Manchester City,England,2015,126100000,user_csv
+24,England,Manchester City,England,2016,168700000,user_csv
+24,England,Manchester City,England,2017,176336840,user_csv
+24,England,Manchester City,England,2018,165500000,user_csv
+24,England,Manchester City,England,2019,174762720,user_csv
+24,England,Manchester City,England,2020,165441502,premierleague
+24,England,Manchester City,England,2021,172723482,premierleague
+24,England,Manchester City,England,2022,191722733,premierleague
+24,England,Manchester City,England,2023,195253110,premierleague
+24,England,Manchester City,England,2024,187512480,premierleague
+26,England,Sheffield United,England,2019,140910880,user_csv
+26,England,Sheffield United,England,2020,103388673,premierleague
+26,England,Sheffield United,England,2023,118176450,premierleague
+29,England,Arsenal,England,2008,52500000,user_csv
+29,England,Arsenal,England,2009,61020160,user_csv
+29,England,Arsenal,England,2010,66346680,user_csv
+29,England,Arsenal,England,2011,66343140,user_csv
+29,England,Arsenal,England,2012,67389800,user_csv
+29,England,Arsenal,England,2013,111500000,user_csv
+29,England,Arsenal,England,2014,121000000,user_csv
+29,England,Arsenal,England,2015,131200000,user_csv
+29,England,Arsenal,England,2016,161100000,user_csv
+29,England,Arsenal,England,2017,167609560,user_csv
+29,England,Arsenal,England,2018,155500000,user_csv
+29,England,Arsenal,England,2019,147245120,user_csv
+29,England,Arsenal,England,2020,145412097,premierleague
+29,England,Arsenal,England,2021,163996102,premierleague
+29,England,Arsenal,England,2022,187178819,premierleague
+29,England,Arsenal,England,2023,194787390,premierleague
+29,England,Arsenal,England,2024,194651280,premierleague
+30,England,Newcastle United,England,2008,36700000,user_csv
+30,England,Newcastle United,England,2010,55784500,user_csv
+30,England,Newcastle United,England,2011,63997300,user_csv
+30,England,Newcastle United,England,2012,53298240,user_csv
+30,England,Newcastle United,England,2013,93000000,user_csv
+30,England,Newcastle United,England,2014,97000000,user_csv
+30,England,Newcastle United,England,2015,94700000,user_csv
+30,England,Newcastle United,England,2017,145161240,user_csv
+30,England,Newcastle United,England,2018,130500000,user_csv
+30,England,Newcastle United,England,2019,130838400,user_csv
+30,England,Newcastle United,England,2020,129773650,premierleague
+30,England,Newcastle United,England,2021,141506856,premierleague
+30,England,Newcastle United,England,2022,178090993,premierleague
+30,England,Newcastle United,England,2023,170569950,premierleague
+30,England,Newcastle United,England,2024,181206540,premierleague
+33,England,Liverpool,England,2008,56800000,user_csv
+33,England,Liverpool,England,2009,56670680,user_csv
+33,England,Liverpool,England,2010,65131280,user_csv
+33,England,Liverpool,England,2011,64144800,user_csv
+33,England,Liverpool,England,2012,64714740,user_csv
+33,England,Liverpool,England,2013,117000000,user_csv
+33,England,Liverpool,England,2014,116000000,user_csv
+33,England,Liverpool,England,2015,117700000,user_csv
+33,England,Liverpool,England,2016,167500000,user_csv
+33,England,Liverpool,England,2017,172166720,user_csv
+33,England,Liverpool,England,2018,167100000,user_csv
+33,England,Liverpool,England,2019,181304640,user_csv
+33,England,Liverpool,England,2020,162514197,premierleague
+33,England,Liverpool,England,2021,171283598,premierleague
+33,England,Liverpool,England,2022,176440077,premierleague
+33,England,Liverpool,England,2023,189548040,premierleague
+33,England,Liverpool,England,2024,198696600,premierleague
+35,England,Leicester City,England,2014,88000000,user_csv
+35,England,Leicester City,England,2015,121200000,user_csv
+35,England,Leicester City,England,2016,138600000,user_csv
+35,England,Leicester City,England,2017,139440600,user_csv
+35,England,Leicester City,England,2018,134200000,user_csv
+35,England,Leicester City,England,2019,153060160,user_csv
+35,England,Leicester City,England,2020,150781438,premierleague
+35,England,Leicester City,England,2021,143847942,premierleague
+35,England,Leicester City,England,2022,120262204,premierleague
+35,England,Leicester City,England,2024,129688200,premierleague
+39,England,Blackpool,England,2010,46114400,user_csv
+40,England,Luton Town,England,2023,124812960,premierleague
+44,England,Middlesbrough,England,2008,35100000,user_csv
+44,England,Middlesbrough,England,2016,118000000,user_csv
+52,England,Hull City,England,2008,37500000,user_csv
+52,England,Hull City,England,2009,38468000,user_csv
+52,England,Hull City,England,2013,80500000,user_csv
+52,England,Hull City,England,2014,82000000,user_csv
+52,England,Hull City,England,2016,117000000,user_csv
+54,England,Chelsea,England,2008,53900000,user_csv
+54,England,Chelsea,England,2009,62338220,user_csv
+54,England,Chelsea,England,2010,68133200,user_csv
+54,England,Chelsea,England,2011,64234480,user_csv
+54,England,Chelsea,England,2012,64894100,user_csv
+54,England,Chelsea,England,2013,113000000,user_csv
+54,England,Chelsea,England,2014,124000000,user_csv
+54,England,Chelsea,England,2015,113500000,user_csv
+54,England,Chelsea,England,2016,173000000,user_csv
+54,England,Chelsea,England,2017,167221340,user_csv
+54,England,Chelsea,England,2018,159900000,user_csv
+54,England,Chelsea,England,2019,167078560,user_csv
+54,England,Chelsea,England,2020,161050545,premierleague
+54,England,Chelsea,England,2021,163908024,premierleague
+54,England,Chelsea,England,2022,147525682,premierleague
+54,England,Chelsea,England,2023,175809300,premierleague
+54,England,Chelsea,England,2024,185370840,premierleague
+55,England,Fulham,England,2008,48000000,user_csv
+55,England,Fulham,England,2009,45076000,user_csv
+55,England,Fulham,England,2010,56290720,user_csv
+55,England,Fulham,England,2011,55920200,user_csv
+55,England,Fulham,England,2012,53477600,user_csv
+55,England,Fulham,England,2013,76000000,user_csv
+55,England,Fulham,England,2018,109900000,user_csv
+55,England,Fulham,England,2020,112186281,premierleague
+55,England,Fulham,England,2022,147934516,premierleague
+55,England,Fulham,England,2023,140181720,premierleague
+55,England,Fulham,England,2024,151818480,premierleague
+58,England,Tottenham Hotspur,England,2008,45700000,user_csv
+58,England,Tottenham Hotspur,England,2009,58362800,user_csv
+58,England,Tottenham Hotspur,England,2010,62604900,user_csv
+58,England,Tottenham Hotspur,England,2011,67708400,user_csv
+58,England,Tottenham Hotspur,England,2012,65933680,user_csv
+58,England,Tottenham Hotspur,England,2013,107500000,user_csv
+58,England,Tottenham Hotspur,England,2014,111000000,user_csv
+58,England,Tottenham Hotspur,England,2015,123800000,user_csv
+58,England,Tottenham Hotspur,England,2016,167700000,user_csv
+58,England,Tottenham Hotspur,England,2017,170446280,user_csv
+58,England,Tottenham Hotspur,England,2018,159000000,user_csv
+58,England,Tottenham Hotspur,England,2019,158252160,user_csv
+58,England,Tottenham Hotspur,England,2020,148832517,premierleague
+58,England,Tottenham Hotspur,England,2021,164446704,premierleague
+58,England,Tottenham Hotspur,England,2022,163772670,premierleague
+58,England,Tottenham Hotspur,England,2023,182096520,premierleague
+58,England,Tottenham Hotspur,England,2024,142657020,premierleague
+59,England,Huddersfield Town,England,2017,120821380,user_csv
+59,England,Huddersfield Town,England,2018,103900000,user_csv
+63,England,West Ham United,England,2008,45300000,user_csv
+63,England,West Ham United,England,2009,40946000,user_csv
+63,England,West Ham United,England,2010,47500900,user_csv
+63,England,West Ham United,England,2012,57520280,user_csv
+63,England,West Ham United,England,2013,88500000,user_csv
+63,England,West Ham United,England,2014,95000000,user_csv
+63,England,West Ham United,England,2015,111500000,user_csv
+63,England,West Ham United,England,2016,135300000,user_csv
+63,England,West Ham United,England,2017,136990920,user_csv
+63,England,West Ham United,England,2018,133300000,user_csv
+63,England,West Ham United,England,2019,121077440,user_csv
+63,England,West Ham United,England,2020,148339402,premierleague
+63,England,West Ham United,England,2021,153202081,premierleague
+63,England,West Ham United,England,2022,137473524,premierleague
+63,England,West Ham United,England,2023,162070560,premierleague
+63,England,West Ham United,England,2024,146345400,premierleague
+64,England,Leeds United,England,2020,142970061,premierleague
+64,England,Leeds United,England,2021,127921145,premierleague
+64,England,Leeds United,England,2022,117646956,premierleague
+65,England,Cardiff City,England,2013,74500000,user_csv
+65,England,Cardiff City,England,2018,110800000,user_csv
+67,England,Brentford,England,2021,131702115,premierleague
+67,England,Brentford,England,2022,148621098,premierleague
+67,England,Brentford,England,2023,135175230,premierleague
+67,England,Brentford,England,2024,155863800,premierleague
+69,England,Southampton,England,2012,51694620,user_csv
+69,England,Southampton,England,2013,92000000,user_csv
+69,England,Southampton,England,2014,103000000,user_csv
+69,England,Southampton,England,2015,110200000,user_csv
+69,England,Southampton,England,2016,144000000,user_csv
+69,England,Southampton,England,2017,126542020,user_csv
+69,England,Southampton,England,2018,112600000,user_csv
+69,England,Southampton,England,2019,124504160,user_csv
+69,England,Southampton,England,2020,118534006,premierleague
+69,England,Southampton,England,2021,122886657,premierleague
+69,England,Southampton,England,2022,108281379,premierleague
+69,England,Southampton,England,2024,120526740,premierleague
+72,England,Crystal Palace,England,2013,88000000,user_csv
+72,England,Crystal Palace,England,2014,96000000,user_csv
+72,England,Crystal Palace,England,2015,93700000,user_csv
+72,England,Crystal Palace,England,2016,132200000,user_csv
+72,England,Crystal Palace,England,2017,134882260,user_csv
+72,England,Crystal Palace,England,2018,123800000,user_csv
+72,England,Crystal Palace,England,2019,120039040,user_csv
+72,England,Crystal Palace,England,2020,120976042,premierleague
+72,England,Crystal Palace,England,2021,134131280,premierleague
+72,England,Crystal Palace,England,2022,142426270,premierleague
+72,England,Crystal Palace,England,2023,152989020,premierleague
+72,England,Crystal Palace,England,2024,152532360,premierleague
+76,England,Reading,England,2012,47234220,user_csv
+78,England,Norwich City,England,2011,53808000,user_csv
+78,England,Norwich City,England,2012,54369680,user_csv
+78,England,Norwich City,England,2013,77500000,user_csv
+78,England,Norwich City,England,2015,87300000,user_csv
+78,England,Norwich City,England,2019,98024960,user_csv
+78,England,Norwich City,England,2021,110740830,premierleague
+79,England,Portsmouth,England,2008,40100000,user_csv
+79,England,Portsmouth,England,2009,37524000,user_csv
+80,England,Swansea City,England,2011,54138400,user_csv
+80,England,Swansea City,England,2012,56153840,user_csv
+80,England,Swansea City,England,2013,89000000,user_csv
+80,England,Swansea City,England,2014,100000000,user_csv
+80,England,Swansea City,England,2015,98600000,user_csv
+80,England,Swansea City,England,2016,119300000,user_csv
+80,England,Swansea City,England,2017,116264220,user_csv
+81,England,Queens Park Rangers,England,2011,51049160,user_csv
+81,England,Queens Park Rangers,England,2012,46907360,user_csv
+81,England,Queens Park Rangers,England,2014,79000000,user_csv
+82,England,Watford,England,2015,96900000,user_csv
+82,England,Watford,England,2016,124600000,user_csv
+82,England,Watford,England,2017,125379720,user_csv
+82,England,Watford,England,2018,123500000,user_csv
+82,England,Watford,England,2019,104670720,user_csv
+82,England,Watford,England,2021,113169995,premierleague
+84,England,Brighton & Hove Albion,England,2017,127100160,user_csv
+84,England,Brighton & Hove Albion,England,2018,114200000,user_csv
+84,England,Brighton & Hove Albion,England,2019,114535520,user_csv
+84,England,Brighton & Hove Albion,England,2020,117070353,premierleague
+84,England,Brighton & Hove Albion,England,2021,140429495,premierleague
+84,England,Brighton & Hove Albion,England,2022,161288505,premierleague
+84,England,Brighton & Hove Albion,England,2023,149728980,premierleague
+84,England,Brighton & Hove Albion,England,2024,163240560,premierleague
+103,England,AFC Bournemouth,England,2015,92100000,user_csv
+103,England,AFC Bournemouth,England,2016,137600000,user_csv
+103,England,AFC Bournemouth,England,2017,131270280,user_csv
+103,England,AFC Bournemouth,England,2018,116900000,user_csv
+103,England,AFC Bournemouth,England,2019,101347840,user_csv
+103,England,AFC Bournemouth,England,2022,124250618,premierleague
+103,England,AFC Bournemouth,England,2023,143558190,premierleague
+103,England,AFC Bournemouth,England,2024,161217900,premierleague
+113,England,Ipswich Town,England,2024,122787360,premierleague
+123,England,Wigan Athletic,England,2008,41800000,user_csv
+123,England,Wigan Athletic,England,2009,41318880,user_csv
+123,England,Wigan Athletic,England,2010,48793000,user_csv
+123,England,Wigan Athletic,England,2011,50573620,user_csv
+123,England,Wigan Athletic,England,2012,48126300,user_csv
+149,Spain,Atletico Madrid,Spain,2008,42000000,user_csv
+149,Spain,Atletico Madrid,Spain,2009,42000000,user_csv
+149,Spain,Atletico Madrid,Spain,2010,42000000,user_csv
+149,Spain,Atletico Madrid,Spain,2011,42000000,user_csv
+149,Spain,Atletico Madrid,Spain,2012,42000000,user_csv
+149,Spain,Atletico Madrid,Spain,2013,42000000,user_csv
+149,Spain,Atletico Madrid,Spain,2014,48000000,user_csv
+149,Spain,Atletico Madrid,Spain,2015,69100000,user_csv
+149,Spain,Atletico Madrid,Spain,2016,99200000,user_csv
+149,Spain,Atletico Madrid,Spain,2017,110600000,laliga
+149,Spain,Atletico Madrid,Spain,2018,119200000,laliga
+149,Spain,Atletico Madrid,Spain,2019,124200000,user_csv
+149,Spain,Atletico Madrid,Spain,2020,130100000,laliga
+149,Spain,Atletico Madrid,Spain,2021,130380000,laliga
+149,Spain,Atletico Madrid,Spain,2022,120430000,laliga
+149,Spain,Atletico Madrid,Spain,2023,120100000,laliga
+149,Spain,Atletico Madrid,Spain,2024,111070000,laliga
+150,Spain,Espanyol Barcelona,Spain,2008,13700000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2009,13700000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2010,13700000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2011,13700000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2012,28000000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2013,28000000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2014,23000000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2015,35600000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2016,48900000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2017,52400000,laliga
+150,Spain,Espanyol Barcelona,Spain,2018,58300000,laliga
+150,Spain,Espanyol Barcelona,Spain,2019,59300000,user_csv
+150,Spain,Espanyol Barcelona,Spain,2020,10400000,laliga
+150,Spain,Espanyol Barcelona,Spain,2021,54570000,laliga
+150,Spain,Espanyol Barcelona,Spain,2022,51240000,laliga
+150,Spain,Espanyol Barcelona,Spain,2023,10440000,laliga
+150,Spain,Espanyol Barcelona,Spain,2024,44590000,laliga
+152,Spain,Real Madrid,Spain,2008,140000000,user_csv
+152,Spain,Real Madrid,Spain,2009,140000000,user_csv
+152,Spain,Real Madrid,Spain,2010,140000000,user_csv
+152,Spain,Real Madrid,Spain,2011,140000000,user_csv
+152,Spain,Real Madrid,Spain,2012,140000000,user_csv
+152,Spain,Real Madrid,Spain,2013,140000000,user_csv
+152,Spain,Real Madrid,Spain,2014,162000000,user_csv
+152,Spain,Real Madrid,Spain,2015,140000000,user_csv
+152,Spain,Real Madrid,Spain,2016,146200000,user_csv
+152,Spain,Real Madrid,Spain,2017,148000000,laliga
+152,Spain,Real Madrid,Spain,2018,155300000,laliga
+152,Spain,Real Madrid,Spain,2019,156200000,user_csv
+152,Spain,Real Madrid,Spain,2020,163000000,laliga
+152,Spain,Real Madrid,Spain,2021,160590000,laliga
+152,Spain,Real Madrid,Spain,2022,155790000,laliga
+152,Spain,Real Madrid,Spain,2023,151040000,laliga
+152,Spain,Real Madrid,Spain,2024,146690000,laliga
+154,Spain,Real Sociedad,Spain,2010,12000000,user_csv
+154,Spain,Real Sociedad,Spain,2011,13700000,user_csv
+154,Spain,Real Sociedad,Spain,2012,25000000,user_csv
+154,Spain,Real Sociedad,Spain,2013,25000000,user_csv
+154,Spain,Real Sociedad,Spain,2014,25000000,user_csv
+154,Spain,Real Sociedad,Spain,2015,38600000,user_csv
+154,Spain,Real Sociedad,Spain,2016,53500000,user_csv
+154,Spain,Real Sociedad,Spain,2017,61500000,laliga
+154,Spain,Real Sociedad,Spain,2018,59100000,laliga
+154,Spain,Real Sociedad,Spain,2019,58200000,user_csv
+154,Spain,Real Sociedad,Spain,2020,66400000,laliga
+154,Spain,Real Sociedad,Spain,2021,69470000,laliga
+154,Spain,Real Sociedad,Spain,2022,65910000,laliga
+154,Spain,Real Sociedad,Spain,2023,72040000,laliga
+154,Spain,Real Sociedad,Spain,2024,69620000,laliga
+155,Spain,Athletic Bilbao,Spain,2008,17000000,user_csv
+155,Spain,Athletic Bilbao,Spain,2009,17000000,user_csv
+155,Spain,Athletic Bilbao,Spain,2010,17000000,user_csv
+155,Spain,Athletic Bilbao,Spain,2011,17000000,user_csv
+155,Spain,Athletic Bilbao,Spain,2012,32000000,user_csv
+155,Spain,Athletic Bilbao,Spain,2013,32000000,user_csv
+155,Spain,Athletic Bilbao,Spain,2014,32000000,user_csv
+155,Spain,Athletic Bilbao,Spain,2015,47900000,user_csv
+155,Spain,Athletic Bilbao,Spain,2016,71000000,user_csv
+155,Spain,Athletic Bilbao,Spain,2017,73200000,laliga
+155,Spain,Athletic Bilbao,Spain,2018,74800000,laliga
+155,Spain,Athletic Bilbao,Spain,2019,72800000,user_csv
+155,Spain,Athletic Bilbao,Spain,2020,72200000,laliga
+155,Spain,Athletic Bilbao,Spain,2021,66130000,laliga
+155,Spain,Athletic Bilbao,Spain,2022,64310000,laliga
+155,Spain,Athletic Bilbao,Spain,2023,63900000,laliga
+155,Spain,Athletic Bilbao,Spain,2024,67120000,laliga
+156,Spain,Racing Santander,Spain,2008,12500000,user_csv
+156,Spain,Racing Santander,Spain,2009,12500000,user_csv
+156,Spain,Racing Santander,Spain,2010,12500000,user_csv
+156,Spain,Racing Santander,Spain,2011,12000000,user_csv
+156,Spain,Racing Santander,Spain,2022,5780000,laliga
+156,Spain,Racing Santander,Spain,2023,6410000,laliga
+156,Spain,Racing Santander,Spain,2024,6740000,laliga
+157,Spain,FC Barcelona,Spain,2008,140000000,user_csv
+157,Spain,FC Barcelona,Spain,2009,140000000,user_csv
+157,Spain,FC Barcelona,Spain,2010,140000000,user_csv
+157,Spain,FC Barcelona,Spain,2011,140000000,user_csv
+157,Spain,FC Barcelona,Spain,2012,140000000,user_csv
+157,Spain,FC Barcelona,Spain,2013,140000000,user_csv
+157,Spain,FC Barcelona,Spain,2014,163000000,user_csv
+157,Spain,FC Barcelona,Spain,2015,140000000,user_csv
+157,Spain,FC Barcelona,Spain,2016,140100000,user_csv
+157,Spain,FC Barcelona,Spain,2017,154000000,laliga
+157,Spain,FC Barcelona,Spain,2018,166500000,laliga
+157,Spain,FC Barcelona,Spain,2019,165000000,user_csv
+157,Spain,FC Barcelona,Spain,2020,165600000,laliga
+157,Spain,FC Barcelona,Spain,2021,159880000,laliga
+157,Spain,FC Barcelona,Spain,2022,155100000,laliga
+157,Spain,FC Barcelona,Spain,2023,153820000,laliga
+157,Spain,FC Barcelona,Spain,2024,145320000,laliga
+158,Spain,CD Alaves,Spain,2016,39300000,user_csv
+158,Spain,CD Alaves,Spain,2017,46100000,laliga
+158,Spain,CD Alaves,Spain,2018,49900000,laliga
+158,Spain,CD Alaves,Spain,2019,49600000,user_csv
+158,Spain,CD Alaves,Spain,2020,51100000,laliga
+158,Spain,CD Alaves,Spain,2021,49670000,laliga
+158,Spain,CD Alaves,Spain,2022,9170000,laliga
+158,Spain,CD Alaves,Spain,2023,44510000,laliga
+158,Spain,CD Alaves,Spain,2024,44630000,laliga
+159,Spain,Valencia CF,Spain,2008,42000000,user_csv
+159,Spain,Valencia CF,Spain,2009,42000000,user_csv
+159,Spain,Valencia CF,Spain,2010,42000000,user_csv
+159,Spain,Valencia CF,Spain,2011,42000000,user_csv
+159,Spain,Valencia CF,Spain,2012,48000000,user_csv
+159,Spain,Valencia CF,Spain,2013,48000000,user_csv
+159,Spain,Valencia CF,Spain,2014,48000000,user_csv
+159,Spain,Valencia CF,Spain,2015,53800000,user_csv
+159,Spain,Valencia CF,Spain,2016,67400000,user_csv
+159,Spain,Valencia CF,Spain,2017,65700000,laliga
+159,Spain,Valencia CF,Spain,2018,78700000,laliga
+159,Spain,Valencia CF,Spain,2019,82200000,user_csv
+159,Spain,Valencia CF,Spain,2020,73300000,laliga
+159,Spain,Valencia CF,Spain,2021,69890000,laliga
+159,Spain,Valencia CF,Spain,2022,67650000,laliga
+159,Spain,Valencia CF,Spain,2023,60340000,laliga
+159,Spain,Valencia CF,Spain,2024,53940000,laliga
+160,Spain,Real Betis,Spain,2008,18000000,user_csv
+160,Spain,Real Betis,Spain,2011,12000000,user_csv
+160,Spain,Real Betis,Spain,2012,30000000,user_csv
+160,Spain,Real Betis,Spain,2013,30000000,user_csv
+160,Spain,Real Betis,Spain,2015,33900000,user_csv
+160,Spain,Real Betis,Spain,2016,49200000,user_csv
+160,Spain,Real Betis,Spain,2017,52900000,laliga
+160,Spain,Real Betis,Spain,2018,62300000,laliga
+160,Spain,Real Betis,Spain,2019,59800000,user_csv
+160,Spain,Real Betis,Spain,2020,59500000,laliga
+160,Spain,Real Betis,Spain,2021,65510000,laliga
+160,Spain,Real Betis,Spain,2022,70930000,laliga
+160,Spain,Real Betis,Spain,2023,68230000,laliga
+160,Spain,Real Betis,Spain,2024,66400000,laliga
+161,Spain,Real Oviedo,Spain,2017,6700000,laliga
+161,Spain,Real Oviedo,Spain,2018,7200000,laliga
+161,Spain,Real Oviedo,Spain,2020,6800000,laliga
+161,Spain,Real Oviedo,Spain,2021,6920000,laliga
+161,Spain,Real Oviedo,Spain,2022,7530000,laliga
+161,Spain,Real Oviedo,Spain,2023,7330000,laliga
+161,Spain,Real Oviedo,Spain,2024,7370000,laliga
+162,Spain,Sevilla FC,Spain,2008,24000000,user_csv
+162,Spain,Sevilla FC,Spain,2009,24000000,user_csv
+162,Spain,Sevilla FC,Spain,2010,24000000,user_csv
+162,Spain,Sevilla FC,Spain,2011,24000000,user_csv
+162,Spain,Sevilla FC,Spain,2012,32000000,user_csv
+162,Spain,Sevilla FC,Spain,2013,32000000,user_csv
+162,Spain,Sevilla FC,Spain,2014,33000000,user_csv
+162,Spain,Sevilla FC,Spain,2015,48400000,user_csv
+162,Spain,Sevilla FC,Spain,2016,65900000,user_csv
+162,Spain,Sevilla FC,Spain,2017,74000000,laliga
+162,Spain,Sevilla FC,Spain,2018,80100000,laliga
+162,Spain,Sevilla FC,Spain,2019,78900000,user_csv
+162,Spain,Sevilla FC,Spain,2020,84200000,laliga
+162,Spain,Sevilla FC,Spain,2021,87620000,laliga
+162,Spain,Sevilla FC,Spain,2022,83310000,laliga
+162,Spain,Sevilla FC,Spain,2023,73850000,laliga
+162,Spain,Sevilla FC,Spain,2024,65670000,laliga
+163,Spain,CA Osasuna,Spain,2008,13000000,user_csv
+163,Spain,CA Osasuna,Spain,2009,13000000,user_csv
+163,Spain,CA Osasuna,Spain,2010,13000000,user_csv
+163,Spain,CA Osasuna,Spain,2011,13000000,user_csv
+163,Spain,CA Osasuna,Spain,2012,22000000,user_csv
+163,Spain,CA Osasuna,Spain,2013,22000000,user_csv
+163,Spain,CA Osasuna,Spain,2016,43000000,user_csv
+163,Spain,CA Osasuna,Spain,2017,9200000,laliga
+163,Spain,CA Osasuna,Spain,2018,7500000,laliga
+163,Spain,CA Osasuna,Spain,2019,47100000,user_csv
+163,Spain,CA Osasuna,Spain,2020,49700000,laliga
+163,Spain,CA Osasuna,Spain,2021,50860000,laliga
+163,Spain,CA Osasuna,Spain,2022,49650000,laliga
+163,Spain,CA Osasuna,Spain,2023,51930000,laliga
+163,Spain,CA Osasuna,Spain,2024,49380000,laliga
+164,Spain,Hercules CF,Spain,2010,12000000,user_csv
+165,Spain,Real Zaragoza,Spain,2009,14000000,user_csv
+165,Spain,Real Zaragoza,Spain,2010,14000000,user_csv
+165,Spain,Real Zaragoza,Spain,2011,13000000,user_csv
+165,Spain,Real Zaragoza,Spain,2012,18000000,user_csv
+165,Spain,Real Zaragoza,Spain,2017,7600000,laliga
+165,Spain,Real Zaragoza,Spain,2018,8800000,laliga
+165,Spain,Real Zaragoza,Spain,2020,9400000,laliga
+165,Spain,Real Zaragoza,Spain,2021,7620000,laliga
+165,Spain,Real Zaragoza,Spain,2022,7820000,laliga
+165,Spain,Real Zaragoza,Spain,2023,7470000,laliga
+165,Spain,Real Zaragoza,Spain,2024,6660000,laliga
+166,Spain,Celta Vigo,Spain,2012,22000000,user_csv
+166,Spain,Celta Vigo,Spain,2013,22000000,user_csv
+166,Spain,Celta Vigo,Spain,2014,21000000,user_csv
+166,Spain,Celta Vigo,Spain,2015,33000000,user_csv
+166,Spain,Celta Vigo,Spain,2016,51400000,user_csv
+166,Spain,Celta Vigo,Spain,2017,52900000,laliga
+166,Spain,Celta Vigo,Spain,2018,55700000,laliga
+166,Spain,Celta Vigo,Spain,2019,53300000,user_csv
+166,Spain,Celta Vigo,Spain,2020,53300000,laliga
+166,Spain,Celta Vigo,Spain,2021,53190000,laliga
+166,Spain,Celta Vigo,Spain,2022,51170000,laliga
+166,Spain,Celta Vigo,Spain,2023,49170000,laliga
+166,Spain,Celta Vigo,Spain,2024,47000000,laliga
+168,Spain,Granada CF,Spain,2011,12000000,user_csv
+168,Spain,Granada CF,Spain,2012,18000000,user_csv
+168,Spain,Granada CF,Spain,2013,18000000,user_csv
+168,Spain,Granada CF,Spain,2014,18000000,user_csv
+168,Spain,Granada CF,Spain,2015,31000000,user_csv
+168,Spain,Granada CF,Spain,2016,44600000,user_csv
+168,Spain,Granada CF,Spain,2017,8800000,laliga
+168,Spain,Granada CF,Spain,2018,7400000,laliga
+168,Spain,Granada CF,Spain,2019,47100000,user_csv
+168,Spain,Granada CF,Spain,2020,52500000,laliga
+168,Spain,Granada CF,Spain,2021,51900000,laliga
+168,Spain,Granada CF,Spain,2022,9760000,laliga
+168,Spain,Granada CF,Spain,2023,46780000,laliga
+168,Spain,Granada CF,Spain,2024,8370000,laliga
+169,Spain,Deportivo La Coruna,Spain,2008,14000000,user_csv
+169,Spain,Deportivo La Coruna,Spain,2009,14000000,user_csv
+169,Spain,Deportivo La Coruna,Spain,2010,14000000,user_csv
+169,Spain,Deportivo La Coruna,Spain,2012,18000000,user_csv
+169,Spain,Deportivo La Coruna,Spain,2014,19000000,user_csv
+169,Spain,Deportivo La Coruna,Spain,2015,31700000,user_csv
+169,Spain,Deportivo La Coruna,Spain,2016,44000000,user_csv
+169,Spain,Deportivo La Coruna,Spain,2017,46000000,laliga
+169,Spain,Deportivo La Coruna,Spain,2018,10300000,laliga
+169,Spain,Deportivo La Coruna,Spain,2024,6070000,laliga
+170,Spain,CD Castellon,Spain,2020,6100000,laliga
+170,Spain,CD Castellon,Spain,2024,5460000,laliga
+171,Spain,CE Sabadell,Spain,2020,5800000,laliga
+172,Spain,Sporting Gijon,Spain,2008,12000000,user_csv
+172,Spain,Sporting Gijon,Spain,2009,12000000,user_csv
+172,Spain,Sporting Gijon,Spain,2010,12000000,user_csv
+172,Spain,Sporting Gijon,Spain,2011,12000000,user_csv
+172,Spain,Sporting Gijon,Spain,2015,29800000,user_csv
+172,Spain,Sporting Gijon,Spain,2016,41700000,user_csv
+172,Spain,Sporting Gijon,Spain,2017,9700000,laliga
+172,Spain,Sporting Gijon,Spain,2018,8400000,laliga
+172,Spain,Sporting Gijon,Spain,2020,7600000,laliga
+172,Spain,Sporting Gijon,Spain,2021,8320000,laliga
+172,Spain,Sporting Gijon,Spain,2022,7070000,laliga
+172,Spain,Sporting Gijon,Spain,2023,6920000,laliga
+172,Spain,Sporting Gijon,Spain,2024,7860000,laliga
+174,Spain,Gimnastic,Spain,2017,5600000,laliga
+174,Spain,Gimnastic,Spain,2018,5900000,laliga
+175,Spain,Real Valladolid,Spain,2008,12800000,user_csv
+175,Spain,Real Valladolid,Spain,2009,12800000,user_csv
+175,Spain,Real Valladolid,Spain,2012,18000000,user_csv
+175,Spain,Real Valladolid,Spain,2013,18000000,user_csv
+175,Spain,Real Valladolid,Spain,2017,7100000,laliga
+175,Spain,Real Valladolid,Spain,2018,47600000,laliga
+175,Spain,Real Valladolid,Spain,2019,47100000,user_csv
+175,Spain,Real Valladolid,Spain,2020,48500000,laliga
+175,Spain,Real Valladolid,Spain,2021,9780000,laliga
+175,Spain,Real Valladolid,Spain,2022,46490000,laliga
+175,Spain,Real Valladolid,Spain,2023,9800000,laliga
+175,Spain,Real Valladolid,Spain,2024,42650000,laliga
+179,Spain,UD Las Palmas,Spain,2015,27700000,user_csv
+179,Spain,UD Las Palmas,Spain,2016,44000000,user_csv
+179,Spain,UD Las Palmas,Spain,2017,46800000,laliga
+179,Spain,UD Las Palmas,Spain,2018,10500000,laliga
+179,Spain,UD Las Palmas,Spain,2020,8000000,laliga
+179,Spain,UD Las Palmas,Spain,2021,8160000,laliga
+179,Spain,UD Las Palmas,Spain,2022,8780000,laliga
+179,Spain,UD Las Palmas,Spain,2023,43900000,laliga
+179,Spain,UD Las Palmas,Spain,2024,41720000,laliga
+183,Spain,Elche CF,Spain,2013,18000000,user_csv
+183,Spain,Elche CF,Spain,2014,18000000,user_csv
+183,Spain,Elche CF,Spain,2018,6400000,laliga
+183,Spain,Elche CF,Spain,2020,47300000,laliga
+183,Spain,Elche CF,Spain,2021,45890000,laliga
+183,Spain,Elche CF,Spain,2022,45300000,laliga
+183,Spain,Elche CF,Spain,2023,8750000,laliga
+183,Spain,Elche CF,Spain,2024,6210000,laliga
+184,Spain,RCD Mallorca,Spain,2008,13700000,user_csv
+184,Spain,RCD Mallorca,Spain,2009,13700000,user_csv
+184,Spain,RCD Mallorca,Spain,2010,13700000,user_csv
+184,Spain,RCD Mallorca,Spain,2011,13700000,user_csv
+184,Spain,RCD Mallorca,Spain,2012,18000000,user_csv
+184,Spain,RCD Mallorca,Spain,2018,6100000,laliga
+184,Spain,RCD Mallorca,Spain,2019,43600000,user_csv
+184,Spain,RCD Mallorca,Spain,2020,9500000,laliga
+184,Spain,RCD Mallorca,Spain,2021,45890000,laliga
+184,Spain,RCD Mallorca,Spain,2022,45040000,laliga
+184,Spain,RCD Mallorca,Spain,2023,47260000,laliga
+184,Spain,RCD Mallorca,Spain,2024,45070000,laliga
+185,Spain,CD Tenerife,Spain,2009,12000000,user_csv
+185,Spain,CD Tenerife,Spain,2017,7600000,laliga
+185,Spain,CD Tenerife,Spain,2018,6600000,laliga
+185,Spain,CD Tenerife,Spain,2020,6900000,laliga
+185,Spain,CD Tenerife,Spain,2021,6980000,laliga
+185,Spain,CD Tenerife,Spain,2022,7470000,laliga
+185,Spain,CD Tenerife,Spain,2023,6720000,laliga
+185,Spain,CD Tenerife,Spain,2024,6130000,laliga
+186,Spain,Cordoba CF,Spain,2014,17000000,user_csv
+186,Spain,Cordoba CF,Spain,2017,6800000,laliga
+186,Spain,Cordoba CF,Spain,2018,6600000,laliga
+186,Spain,Cordoba CF,Spain,2024,5510000,laliga
+188,Spain,Levante UD,Spain,2010,12000000,user_csv
+188,Spain,Levante UD,Spain,2011,12000000,user_csv
+188,Spain,Levante UD,Spain,2012,22000000,user_csv
+188,Spain,Levante UD,Spain,2013,22000000,user_csv
+188,Spain,Levante UD,Spain,2014,20000000,user_csv
+188,Spain,Levante UD,Spain,2015,33800000,user_csv
+188,Spain,Levante UD,Spain,2017,45100000,laliga
+188,Spain,Levante UD,Spain,2018,49500000,laliga
+188,Spain,Levante UD,Spain,2019,48100000,user_csv
+188,Spain,Levante UD,Spain,2020,50300000,laliga
+188,Spain,Levante UD,Spain,2021,49450000,laliga
+188,Spain,Levante UD,Spain,2022,9220000,laliga
+188,Spain,Levante UD,Spain,2023,7960000,laliga
+188,Spain,Levante UD,Spain,2024,6400000,laliga
+189,Spain,Burgos CF,Spain,2021,5870000,laliga
+189,Spain,Burgos CF,Spain,2022,6250000,laliga
+189,Spain,Burgos CF,Spain,2023,6110000,laliga
+189,Spain,Burgos CF,Spain,2024,6110000,laliga
+191,Spain,Cadiz CF,Spain,2017,7600000,laliga
+191,Spain,Cadiz CF,Spain,2018,7300000,laliga
+191,Spain,Cadiz CF,Spain,2020,47300000,laliga
+191,Spain,Cadiz CF,Spain,2021,47550000,laliga
+191,Spain,Cadiz CF,Spain,2022,45640000,laliga
+191,Spain,Cadiz CF,Spain,2023,46010000,laliga
+191,Spain,Cadiz CF,Spain,2024,9060000,laliga
+192,Spain,Rayo Vallecano,Spain,2011,12000000,user_csv
+192,Spain,Rayo Vallecano,Spain,2012,18000000,user_csv
+192,Spain,Rayo Vallecano,Spain,2013,18000000,user_csv
+192,Spain,Rayo Vallecano,Spain,2014,16000000,user_csv
+192,Spain,Rayo Vallecano,Spain,2015,32600000,user_csv
+192,Spain,Rayo Vallecano,Spain,2017,6800000,laliga
+192,Spain,Rayo Vallecano,Spain,2018,47400000,laliga
+192,Spain,Rayo Vallecano,Spain,2020,7400000,laliga
+192,Spain,Rayo Vallecano,Spain,2021,45890000,laliga
+192,Spain,Rayo Vallecano,Spain,2022,45970000,laliga
+192,Spain,Rayo Vallecano,Spain,2023,46240000,laliga
+192,Spain,Rayo Vallecano,Spain,2024,43840000,laliga
+193,Spain,Recreativo Huelva,Spain,2008,12000000,user_csv
+197,Spain,Albacete,Spain,2017,5400000,laliga
+197,Spain,Albacete,Spain,2018,6100000,laliga
+197,Spain,Albacete,Spain,2020,6200000,laliga
+197,Spain,Albacete,Spain,2022,5640000,laliga
+197,Spain,Albacete,Spain,2023,7050000,laliga
+197,Spain,Albacete,Spain,2024,5790000,laliga
+201,Spain,Villarreal CF,Spain,2008,25000000,user_csv
+201,Spain,Villarreal CF,Spain,2009,25000000,user_csv
+201,Spain,Villarreal CF,Spain,2010,25000000,user_csv
+201,Spain,Villarreal CF,Spain,2011,29000000,user_csv
+201,Spain,Villarreal CF,Spain,2013,32000000,user_csv
+201,Spain,Villarreal CF,Spain,2014,32000000,user_csv
+201,Spain,Villarreal CF,Spain,2015,41700000,user_csv
+201,Spain,Villarreal CF,Spain,2016,60900000,user_csv
+201,Spain,Villarreal CF,Spain,2017,65500000,laliga
+201,Spain,Villarreal CF,Spain,2018,74300000,laliga
+201,Spain,Villarreal CF,Spain,2019,67600000,user_csv
+201,Spain,Villarreal CF,Spain,2020,73300000,laliga
+201,Spain,Villarreal CF,Spain,2021,67940000,laliga
+201,Spain,Villarreal CF,Spain,2022,63350000,laliga
+201,Spain,Villarreal CF,Spain,2023,64470000,laliga
+201,Spain,Villarreal CF,Spain,2024,59360000,laliga
+202,Spain,CD Numancia,Spain,2008,12000000,user_csv
+202,Spain,CD Numancia,Spain,2017,5600000,laliga
+202,Spain,CD Numancia,Spain,2018,7300000,laliga
+203,Spain,Malaga CF,Spain,2008,12000000,user_csv
+203,Spain,Malaga CF,Spain,2009,12000000,user_csv
+203,Spain,Malaga CF,Spain,2010,12000000,user_csv
+203,Spain,Malaga CF,Spain,2011,12000000,user_csv
+203,Spain,Malaga CF,Spain,2012,25000000,user_csv
+203,Spain,Malaga CF,Spain,2013,25000000,user_csv
+203,Spain,Malaga CF,Spain,2014,24000000,user_csv
+203,Spain,Malaga CF,Spain,2015,39000000,user_csv
+203,Spain,Malaga CF,Spain,2016,55600000,user_csv
+203,Spain,Malaga CF,Spain,2017,53500000,laliga
+203,Spain,Malaga CF,Spain,2018,9900000,laliga
+203,Spain,Malaga CF,Spain,2020,7200000,laliga
+203,Spain,Malaga CF,Spain,2021,7440000,laliga
+203,Spain,Malaga CF,Spain,2022,6650000,laliga
+203,Spain,Malaga CF,Spain,2024,5690000,laliga
+204,Spain,Getafe CF,Spain,2008,18000000,user_csv
+204,Spain,Getafe CF,Spain,2009,18000000,user_csv
+204,Spain,Getafe CF,Spain,2010,18000000,user_csv
+204,Spain,Getafe CF,Spain,2011,18000000,user_csv
+204,Spain,Getafe CF,Spain,2012,25000000,user_csv
+204,Spain,Getafe CF,Spain,2013,25000000,user_csv
+204,Spain,Getafe CF,Spain,2014,21000000,user_csv
+204,Spain,Getafe CF,Spain,2015,32000000,user_csv
+204,Spain,Getafe CF,Spain,2017,44500000,laliga
+204,Spain,Getafe CF,Spain,2018,50500000,laliga
+204,Spain,Getafe CF,Spain,2019,58800000,user_csv
+204,Spain,Getafe CF,Spain,2020,58500000,laliga
+204,Spain,Getafe CF,Spain,2021,54580000,laliga
+204,Spain,Getafe CF,Spain,2022,53380000,laliga
+204,Spain,Getafe CF,Spain,2023,50700000,laliga
+204,Spain,Getafe CF,Spain,2024,46680000,laliga
+205,Spain,UD Almeria,Spain,2008,12500000,user_csv
+205,Spain,UD Almeria,Spain,2009,12500000,user_csv
+205,Spain,UD Almeria,Spain,2010,12500000,user_csv
+205,Spain,UD Almeria,Spain,2013,18000000,user_csv
+205,Spain,UD Almeria,Spain,2014,17000000,user_csv
+205,Spain,UD Almeria,Spain,2017,6100000,laliga
+205,Spain,UD Almeria,Spain,2018,6300000,laliga
+205,Spain,UD Almeria,Spain,2020,8000000,laliga
+205,Spain,UD Almeria,Spain,2021,8250000,laliga
+205,Spain,UD Almeria,Spain,2022,45090000,laliga
+205,Spain,UD Almeria,Spain,2023,43400000,laliga
+205,Spain,UD Almeria,Spain,2024,8550000,laliga
+206,Spain,Xerez CD,Spain,2009,12000000,user_csv
+207,Spain,SD Eibar,Spain,2014,13000000,user_csv
+207,Spain,SD Eibar,Spain,2015,28300000,user_csv
+207,Spain,SD Eibar,Spain,2016,41700000,user_csv
+207,Spain,SD Eibar,Spain,2017,46300000,laliga
+207,Spain,SD Eibar,Spain,2018,50800000,laliga
+207,Spain,SD Eibar,Spain,2019,50900000,user_csv
+207,Spain,SD Eibar,Spain,2020,51800000,laliga
+207,Spain,SD Eibar,Spain,2021,8900000,laliga
+207,Spain,SD Eibar,Spain,2022,8030000,laliga
+207,Spain,SD Eibar,Spain,2023,7330000,laliga
+207,Spain,SD Eibar,Spain,2024,7310000,laliga
+208,Spain,CD Leganes,Spain,2016,39300000,user_csv
+208,Spain,CD Leganes,Spain,2017,43300000,laliga
+208,Spain,CD Leganes,Spain,2018,47600000,laliga
+208,Spain,CD Leganes,Spain,2019,47700000,user_csv
+208,Spain,CD Leganes,Spain,2020,9800000,laliga
+208,Spain,CD Leganes,Spain,2021,8430000,laliga
+208,Spain,CD Leganes,Spain,2022,6210000,laliga
+208,Spain,CD Leganes,Spain,2023,6090000,laliga
+208,Spain,CD Leganes,Spain,2024,41000000,laliga
+209,Spain,Girona,Spain,2017,43300000,laliga
+209,Spain,Girona,Spain,2018,48600000,laliga
+209,Spain,Girona,Spain,2020,7800000,laliga
+209,Spain,Girona,Spain,2021,7980000,laliga
+209,Spain,Girona,Spain,2022,46850000,laliga
+209,Spain,Girona,Spain,2023,50740000,laliga
+209,Spain,Girona,Spain,2024,57140000,laliga
+210,Spain,SD Huesca,Spain,2017,6700000,laliga
+210,Spain,SD Huesca,Spain,2018,44200000,laliga
+210,Spain,SD Huesca,Spain,2020,46800000,laliga
+210,Spain,SD Huesca,Spain,2021,9580000,laliga
+210,Spain,SD Huesca,Spain,2022,6170000,laliga
+210,Spain,SD Huesca,Spain,2023,5970000,laliga
+210,Spain,SD Huesca,Spain,2024,5640000,laliga
+211,Italy,Juventus,Italy,2008,88000000,user_csv
+211,Italy,Juventus,Italy,2009,88000000,user_csv
+211,Italy,Juventus,Italy,2010,75100000,user_csv
+211,Italy,Juventus,Italy,2011,83800000,user_csv
+211,Italy,Juventus,Italy,2012,93300000,user_csv
+211,Italy,Juventus,Italy,2013,94000000,user_csv
+211,Italy,Juventus,Italy,2014,94000000,user_csv
+211,Italy,Juventus,Italy,2015,103100000,user_csv
+211,Italy,Juventus,Italy,2016,81000000,user_csv
+211,Italy,Juventus,Italy,2017,107300000,user_csv
+211,Italy,Juventus,Italy,2018,85300000,user_csv
+211,Italy,Juventus,Italy,2019,99400000,user_csv
+211,Italy,Juventus,Italy,2020,62700000,calcioefinanza
+211,Italy,Juventus,Italy,2021,77950000,calcioefinanza
+211,Italy,Juventus,Italy,2022,78850000,calcioefinanza
+211,Italy,Juventus,Italy,2023,86700000,calcioefinanza
+211,Italy,Juventus,Italy,2024,67500000,calcioefinanza
+212,Italy,SSC Napoli,Italy,2008,42000000,user_csv
+212,Italy,SSC Napoli,Italy,2009,42000000,user_csv
+212,Italy,SSC Napoli,Italy,2010,50500000,user_csv
+212,Italy,SSC Napoli,Italy,2011,52600000,user_csv
+212,Italy,SSC Napoli,Italy,2012,60400000,user_csv
+212,Italy,SSC Napoli,Italy,2013,59800000,user_csv
+212,Italy,SSC Napoli,Italy,2014,59000000,user_csv
+212,Italy,SSC Napoli,Italy,2015,69600000,user_csv
+212,Italy,SSC Napoli,Italy,2016,67600000,user_csv
+212,Italy,SSC Napoli,Italy,2017,67300000,user_csv
+212,Italy,SSC Napoli,Italy,2018,77000000,user_csv
+212,Italy,SSC Napoli,Italy,2019,74000000,user_csv
+212,Italy,SSC Napoli,Italy,2020,54900000,calcioefinanza
+212,Italy,SSC Napoli,Italy,2021,68540000,calcioefinanza
+212,Italy,SSC Napoli,Italy,2022,79160000,calcioefinanza
+212,Italy,SSC Napoli,Italy,2023,66900000,calcioefinanza
+212,Italy,SSC Napoli,Italy,2024,68700000,calcioefinanza
+213,Italy,Lazio Roma,Italy,2008,34000000,user_csv
+213,Italy,Lazio Roma,Italy,2009,34000000,user_csv
+213,Italy,Lazio Roma,Italy,2010,46700000,user_csv
+213,Italy,Lazio Roma,Italy,2011,42800000,user_csv
+213,Italy,Lazio Roma,Italy,2012,37200000,user_csv
+213,Italy,Lazio Roma,Italy,2013,49800000,user_csv
+213,Italy,Lazio Roma,Italy,2014,52000000,user_csv
+213,Italy,Lazio Roma,Italy,2015,55400000,user_csv
+213,Italy,Lazio Roma,Italy,2016,55900000,user_csv
+213,Italy,Lazio Roma,Italy,2017,54100000,user_csv
+213,Italy,Lazio Roma,Italy,2018,68300000,user_csv
+213,Italy,Lazio Roma,Italy,2019,72600000,user_csv
+213,Italy,Lazio Roma,Italy,2020,48300000,calcioefinanza
+213,Italy,Lazio Roma,Italy,2021,58880000,calcioefinanza
+213,Italy,Lazio Roma,Italy,2022,71620000,calcioefinanza
+213,Italy,Lazio Roma,Italy,2023,66800000,calcioefinanza
+213,Italy,Lazio Roma,Italy,2024,53700000,calcioefinanza
+214,Italy,Bologna FC,Italy,2008,20000000,user_csv
+214,Italy,Bologna FC,Italy,2009,20000000,user_csv
+214,Italy,Bologna FC,Italy,2010,28600000,user_csv
+214,Italy,Bologna FC,Italy,2011,36600000,user_csv
+214,Italy,Bologna FC,Italy,2012,30200000,user_csv
+214,Italy,Bologna FC,Italy,2013,30000000,user_csv
+214,Italy,Bologna FC,Italy,2015,36600000,user_csv
+214,Italy,Bologna FC,Italy,2016,38695000,user_csv
+214,Italy,Bologna FC,Italy,2017,34200000,user_csv
+214,Italy,Bologna FC,Italy,2018,46400000,user_csv
+214,Italy,Bologna FC,Italy,2019,45800000,user_csv
+214,Italy,Bologna FC,Italy,2020,37600000,calcioefinanza
+214,Italy,Bologna FC,Italy,2021,38360000,calcioefinanza
+214,Italy,Bologna FC,Italy,2022,44540000,calcioefinanza
+214,Italy,Bologna FC,Italy,2023,56200000,calcioefinanza
+214,Italy,Bologna FC,Italy,2024,43700000,calcioefinanza
+216,Italy,Inter,Italy,2008,80000000,user_csv
+216,Italy,Inter,Italy,2009,80000000,user_csv
+216,Italy,Inter,Italy,2010,72300000,user_csv
+216,Italy,Inter,Italy,2011,71900000,user_csv
+216,Italy,Inter,Italy,2012,78300000,user_csv
+216,Italy,Inter,Italy,2013,80400000,user_csv
+216,Italy,Inter,Italy,2014,73000000,user_csv
+216,Italy,Inter,Italy,2015,78200000,user_csv
+216,Italy,Inter,Italy,2016,67274000,user_csv
+216,Italy,Inter,Italy,2017,78800000,user_csv
+216,Italy,Inter,Italy,2018,83700000,user_csv
+216,Italy,Inter,Italy,2019,94700000,user_csv
+216,Italy,Inter,Italy,2020,65000000,calcioefinanza
+216,Italy,Inter,Italy,2021,84200000,calcioefinanza
+216,Italy,Inter,Italy,2022,87100000,calcioefinanza
+216,Italy,Inter,Italy,2023,101000000,calcioefinanza
+216,Italy,Inter,Italy,2024,81400000,calcioefinanza
+217,Italy,AC Milan,Italy,2008,80000000,user_csv
+217,Italy,AC Milan,Italy,2009,80000000,user_csv
+217,Italy,AC Milan,Italy,2010,71300000,user_csv
+217,Italy,AC Milan,Italy,2011,70900000,user_csv
+217,Italy,AC Milan,Italy,2012,78400000,user_csv
+217,Italy,AC Milan,Italy,2013,77900000,user_csv
+217,Italy,AC Milan,Italy,2014,72000000,user_csv
+217,Italy,AC Milan,Italy,2015,80300000,user_csv
+217,Italy,AC Milan,Italy,2016,66500000,user_csv
+217,Italy,AC Milan,Italy,2017,79000000,user_csv
+217,Italy,AC Milan,Italy,2018,77300000,user_csv
+217,Italy,AC Milan,Italy,2019,78600000,user_csv
+217,Italy,AC Milan,Italy,2020,57800000,calcioefinanza
+217,Italy,AC Milan,Italy,2021,77810000,calcioefinanza
+217,Italy,AC Milan,Italy,2022,80190000,calcioefinanza
+217,Italy,AC Milan,Italy,2023,87400000,calcioefinanza
+217,Italy,AC Milan,Italy,2024,68500000,calcioefinanza
+218,Italy,Brescia Calcio,Italy,2010,23400000,user_csv
+218,Italy,Brescia Calcio,Italy,2019,31200000,user_csv
+222,Italy,US Cremonese,Italy,2022,29700000,calcioefinanza
+226,Italy,Torino FC,Italy,2008,20000000,user_csv
+226,Italy,Torino FC,Italy,2012,30400000,user_csv
+226,Italy,Torino FC,Italy,2013,35500000,user_csv
+226,Italy,Torino FC,Italy,2014,37000000,user_csv
+226,Italy,Torino FC,Italy,2015,41300000,user_csv
+226,Italy,Torino FC,Italy,2016,47480000,user_csv
+226,Italy,Torino FC,Italy,2017,44700000,user_csv
+226,Italy,Torino FC,Italy,2018,56600000,user_csv
+226,Italy,Torino FC,Italy,2019,49400000,user_csv
+226,Italy,Torino FC,Italy,2020,36700000,calcioefinanza
+226,Italy,Torino FC,Italy,2021,43510000,calcioefinanza
+226,Italy,Torino FC,Italy,2022,47490000,calcioefinanza
+226,Italy,Torino FC,Italy,2023,47300000,calcioefinanza
+226,Italy,Torino FC,Italy,2024,39200000,calcioefinanza
+228,Italy,AS Roma,Italy,2008,51000000,user_csv
+228,Italy,AS Roma,Italy,2009,51000000,user_csv
+228,Italy,AS Roma,Italy,2010,58700000,user_csv
+228,Italy,AS Roma,Italy,2011,47100000,user_csv
+228,Italy,AS Roma,Italy,2012,61200000,user_csv
+228,Italy,AS Roma,Italy,2013,61400000,user_csv
+228,Italy,AS Roma,Italy,2014,63000000,user_csv
+228,Italy,AS Roma,Italy,2015,72700000,user_csv
+228,Italy,AS Roma,Italy,2016,67600000,user_csv
+228,Italy,AS Roma,Italy,2017,69500000,user_csv
+228,Italy,AS Roma,Italy,2018,71400000,user_csv
+228,Italy,AS Roma,Italy,2019,79300000,user_csv
+228,Italy,AS Roma,Italy,2020,49700000,calcioefinanza
+228,Italy,AS Roma,Italy,2021,64100000,calcioefinanza
+228,Italy,AS Roma,Italy,2022,68200000,calcioefinanza
+228,Italy,AS Roma,Italy,2023,71400000,calcioefinanza
+228,Italy,AS Roma,Italy,2024,61200000,calcioefinanza
+231,Italy,AS Bari,Italy,2009,17000000,user_csv
+231,Italy,AS Bari,Italy,2010,25000000,user_csv
+232,Italy,ACF Fiorentina,Italy,2008,35000000,user_csv
+232,Italy,ACF Fiorentina,Italy,2009,35000000,user_csv
+232,Italy,ACF Fiorentina,Italy,2010,41700000,user_csv
+232,Italy,ACF Fiorentina,Italy,2011,35700000,user_csv
+232,Italy,ACF Fiorentina,Italy,2012,45300000,user_csv
+232,Italy,ACF Fiorentina,Italy,2013,44400000,user_csv
+232,Italy,ACF Fiorentina,Italy,2014,44000000,user_csv
+232,Italy,ACF Fiorentina,Italy,2015,51200000,user_csv
+232,Italy,ACF Fiorentina,Italy,2016,56562000,user_csv
+232,Italy,ACF Fiorentina,Italy,2017,48700000,user_csv
+232,Italy,ACF Fiorentina,Italy,2018,65200000,user_csv
+232,Italy,ACF Fiorentina,Italy,2019,58700000,user_csv
+232,Italy,ACF Fiorentina,Italy,2020,39700000,calcioefinanza
+232,Italy,ACF Fiorentina,Italy,2021,51180000,calcioefinanza
+232,Italy,ACF Fiorentina,Italy,2022,55320000,calcioefinanza
+232,Italy,ACF Fiorentina,Italy,2023,59400000,calcioefinanza
+232,Italy,ACF Fiorentina,Italy,2024,49100000,calcioefinanza
+233,Italy,US Palermo,Italy,2008,31000000,user_csv
+233,Italy,US Palermo,Italy,2009,31000000,user_csv
+233,Italy,US Palermo,Italy,2010,38300000,user_csv
+233,Italy,US Palermo,Italy,2011,34200000,user_csv
+233,Italy,US Palermo,Italy,2012,34200000,user_csv
+233,Italy,US Palermo,Italy,2014,34000000,user_csv
+233,Italy,US Palermo,Italy,2015,34100000,user_csv
+233,Italy,US Palermo,Italy,2016,34945000,user_csv
+235,Italy,Novara Calcio,Italy,2011,23800000,user_csv
+237,Italy,Atalanta,Italy,2008,17000000,user_csv
+237,Italy,Atalanta,Italy,2009,17000000,user_csv
+237,Italy,Atalanta,Italy,2011,36900000,user_csv
+237,Italy,Atalanta,Italy,2012,30700000,user_csv
+237,Italy,Atalanta,Italy,2013,29100000,user_csv
+237,Italy,Atalanta,Italy,2014,28000000,user_csv
+237,Italy,Atalanta,Italy,2015,31700000,user_csv
+237,Italy,Atalanta,Italy,2016,43447000,user_csv
+237,Italy,Atalanta,Italy,2017,37100000,user_csv
+237,Italy,Atalanta,Italy,2018,56900000,user_csv
+237,Italy,Atalanta,Italy,2019,62300000,user_csv
+237,Italy,Atalanta,Italy,2020,54600000,calcioefinanza
+237,Italy,Atalanta,Italy,2021,48850000,calcioefinanza
+237,Italy,Atalanta,Italy,2022,56050000,calcioefinanza
+237,Italy,Atalanta,Italy,2023,60400000,calcioefinanza
+237,Italy,Atalanta,Italy,2024,54900000,calcioefinanza
+239,Italy,AC Venezia,Italy,2021,25950000,calcioefinanza
+239,Italy,AC Venezia,Italy,2024,25900000,calcioefinanza
+241,Italy,Genoa CFC,Italy,2008,23000000,user_csv
+241,Italy,Genoa CFC,Italy,2009,23000000,user_csv
+241,Italy,Genoa CFC,Italy,2010,32600000,user_csv
+241,Italy,Genoa CFC,Italy,2011,33200000,user_csv
+241,Italy,Genoa CFC,Italy,2012,32300000,user_csv
+241,Italy,Genoa CFC,Italy,2013,33300000,user_csv
+241,Italy,Genoa CFC,Italy,2014,35000000,user_csv
+241,Italy,Genoa CFC,Italy,2015,36200000,user_csv
+241,Italy,Genoa CFC,Italy,2016,40815000,user_csv
+241,Italy,Genoa CFC,Italy,2017,36300000,user_csv
+241,Italy,Genoa CFC,Italy,2018,52300000,user_csv
+241,Italy,Genoa CFC,Italy,2019,46200000,user_csv
+241,Italy,Genoa CFC,Italy,2020,36800000,calcioefinanza
+241,Italy,Genoa CFC,Italy,2021,35400000,calcioefinanza
+241,Italy,Genoa CFC,Italy,2023,47400000,calcioefinanza
+241,Italy,Genoa CFC,Italy,2024,36900000,calcioefinanza
+243,Italy,Pescara Calcio,Italy,2012,18500000,user_csv
+243,Italy,Pescara Calcio,Italy,2016,28901000,user_csv
+244,Italy,AC Siena,Italy,2008,17000000,user_csv
+244,Italy,AC Siena,Italy,2009,17000000,user_csv
+244,Italy,AC Siena,Italy,2011,21400000,user_csv
+244,Italy,AC Siena,Italy,2012,21700000,user_csv
+247,Italy,Sampdoria,Italy,2008,22000000,user_csv
+247,Italy,Sampdoria,Italy,2009,22000000,user_csv
+247,Italy,Sampdoria,Italy,2010,34900000,user_csv
+247,Italy,Sampdoria,Italy,2012,31400000,user_csv
+247,Italy,Sampdoria,Italy,2013,34300000,user_csv
+247,Italy,Sampdoria,Italy,2014,37000000,user_csv
+247,Italy,Sampdoria,Italy,2015,37200000,user_csv
+247,Italy,Sampdoria,Italy,2016,45415000,user_csv
+247,Italy,Sampdoria,Italy,2017,41700000,user_csv
+247,Italy,Sampdoria,Italy,2018,60500000,user_csv
+247,Italy,Sampdoria,Italy,2019,43300000,user_csv
+247,Italy,Sampdoria,Italy,2020,40400000,calcioefinanza
+247,Italy,Sampdoria,Italy,2021,38590000,calcioefinanza
+247,Italy,Sampdoria,Italy,2022,37710000,calcioefinanza
+248,Italy,Como Calcio,Italy,2024,30900000,calcioefinanza
+249,Italy,Udinese Calcio,Italy,2008,24000000,user_csv
+249,Italy,Udinese Calcio,Italy,2009,24000000,user_csv
+249,Italy,Udinese Calcio,Italy,2010,34100000,user_csv
+249,Italy,Udinese Calcio,Italy,2011,28200000,user_csv
+249,Italy,Udinese Calcio,Italy,2012,39500000,user_csv
+249,Italy,Udinese Calcio,Italy,2013,34900000,user_csv
+249,Italy,Udinese Calcio,Italy,2014,31000000,user_csv
+249,Italy,Udinese Calcio,Italy,2015,33500000,user_csv
+249,Italy,Udinese Calcio,Italy,2016,37504000,user_csv
+249,Italy,Udinese Calcio,Italy,2017,34000000,user_csv
+249,Italy,Udinese Calcio,Italy,2018,45700000,user_csv
+249,Italy,Udinese Calcio,Italy,2019,39400000,user_csv
+249,Italy,Udinese Calcio,Italy,2020,35800000,calcioefinanza
+249,Italy,Udinese Calcio,Italy,2021,34490000,calcioefinanza
+249,Italy,Udinese Calcio,Italy,2022,41710000,calcioefinanza
+249,Italy,Udinese Calcio,Italy,2023,39000000,calcioefinanza
+249,Italy,Udinese Calcio,Italy,2024,34500000,calcioefinanza
+250,Italy,SPAL 1907 Ferrara,Italy,2017,25500000,user_csv
+250,Italy,SPAL 1907 Ferrara,Italy,2018,40800000,user_csv
+250,Italy,SPAL 1907 Ferrara,Italy,2019,30500000,user_csv
+251,Italy,Calcio Catania,Italy,2008,18000000,user_csv
+251,Italy,Calcio Catania,Italy,2009,18000000,user_csv
+251,Italy,Calcio Catania,Italy,2010,26600000,user_csv
+251,Italy,Calcio Catania,Italy,2011,33700000,user_csv
+251,Italy,Calcio Catania,Italy,2012,29600000,user_csv
+251,Italy,Calcio Catania,Italy,2013,29400000,user_csv
+253,Italy,Hellas Verona,Italy,2013,23200000,user_csv
+253,Italy,Hellas Verona,Italy,2014,26000000,user_csv
+253,Italy,Hellas Verona,Italy,2015,27500000,user_csv
+253,Italy,Hellas Verona,Italy,2017,26900000,user_csv
+253,Italy,Hellas Verona,Italy,2019,39600000,user_csv
+253,Italy,Hellas Verona,Italy,2020,37100000,calcioefinanza
+253,Italy,Hellas Verona,Italy,2021,37200000,calcioefinanza
+253,Italy,Hellas Verona,Italy,2022,34100000,calcioefinanza
+253,Italy,Hellas Verona,Italy,2023,38400000,calcioefinanza
+253,Italy,Hellas Verona,Italy,2024,35300000,calcioefinanza
+258,Italy,Cagliari Calcio,Italy,2008,23000000,user_csv
+258,Italy,Cagliari Calcio,Italy,2009,23000000,user_csv
+258,Italy,Cagliari Calcio,Italy,2010,23000000,user_csv
+258,Italy,Cagliari Calcio,Italy,2011,37300000,user_csv
+258,Italy,Cagliari Calcio,Italy,2012,33200000,user_csv
+258,Italy,Cagliari Calcio,Italy,2013,30900000,user_csv
+258,Italy,Cagliari Calcio,Italy,2014,29000000,user_csv
+258,Italy,Cagliari Calcio,Italy,2016,37128000,user_csv
+258,Italy,Cagliari Calcio,Italy,2017,33400000,user_csv
+258,Italy,Cagliari Calcio,Italy,2018,47000000,user_csv
+258,Italy,Cagliari Calcio,Italy,2019,37300000,user_csv
+258,Italy,Cagliari Calcio,Italy,2020,34100000,calcioefinanza
+258,Italy,Cagliari Calcio,Italy,2021,30740000,calcioefinanza
+258,Italy,Cagliari Calcio,Italy,2023,37100000,calcioefinanza
+258,Italy,Cagliari Calcio,Italy,2024,31500000,calcioefinanza
+263,Italy,AC Cesena,Italy,2010,20800000,user_csv
+263,Italy,AC Cesena,Italy,2011,28900000,user_csv
+263,Italy,AC Cesena,Italy,2014,23000000,user_csv
+268,Italy,US Lecce,Italy,2008,17000000,user_csv
+268,Italy,US Lecce,Italy,2010,23400000,user_csv
+268,Italy,US Lecce,Italy,2011,28400000,user_csv
+268,Italy,US Lecce,Italy,2019,33400000,user_csv
+268,Italy,US Lecce,Italy,2022,37300000,calcioefinanza
+268,Italy,US Lecce,Italy,2023,40100000,calcioefinanza
+268,Italy,US Lecce,Italy,2024,33900000,calcioefinanza
+269,Italy,Empoli FC,Italy,2014,21000000,user_csv
+269,Italy,Empoli FC,Italy,2015,26800000,user_csv
+269,Italy,Empoli FC,Italy,2016,29446000,user_csv
+269,Italy,Empoli FC,Italy,2018,41800000,user_csv
+269,Italy,Empoli FC,Italy,2021,29690000,calcioefinanza
+269,Italy,Empoli FC,Italy,2022,32610000,calcioefinanza
+269,Italy,Empoli FC,Italy,2023,32900000,calcioefinanza
+269,Italy,Empoli FC,Italy,2024,27700000,calcioefinanza
+270,Italy,Parma AC,Italy,2009,19000000,user_csv
+270,Italy,Parma AC,Italy,2010,28700000,user_csv
+270,Italy,Parma AC,Italy,2011,27400000,user_csv
+270,Italy,Parma AC,Italy,2012,28700000,user_csv
+270,Italy,Parma AC,Italy,2013,34300000,user_csv
+270,Italy,Parma AC,Italy,2014,28000000,user_csv
+270,Italy,Parma AC,Italy,2018,45500000,user_csv
+270,Italy,Parma AC,Italy,2019,38500000,user_csv
+270,Italy,Parma AC,Italy,2020,31600000,calcioefinanza
+270,Italy,Parma AC,Italy,2024,29400000,calcioefinanza
+274,Italy,Salernitana Sport,Italy,2021,28370000,calcioefinanza
+274,Italy,Salernitana Sport,Italy,2022,33730000,calcioefinanza
+274,Italy,Salernitana Sport,Italy,2023,31600000,calcioefinanza
+275,Italy,Reggina Calcio,Italy,2008,17000000,user_csv
+276,Italy,Chievo Verona,Italy,2008,17000000,user_csv
+276,Italy,Chievo Verona,Italy,2009,17000000,user_csv
+276,Italy,Chievo Verona,Italy,2010,25100000,user_csv
+276,Italy,Chievo Verona,Italy,2011,29500000,user_csv
+276,Italy,Chievo Verona,Italy,2012,24600000,user_csv
+276,Italy,Chievo Verona,Italy,2013,26000000,user_csv
+276,Italy,Chievo Verona,Italy,2014,26000000,user_csv
+276,Italy,Chievo Verona,Italy,2015,33700000,user_csv
+276,Italy,Chievo Verona,Italy,2016,36632000,user_csv
+276,Italy,Chievo Verona,Italy,2017,27600000,user_csv
+276,Italy,Chievo Verona,Italy,2018,40400000,user_csv
+277,Italy,AS Livorno,Italy,2009,17000000,user_csv
+277,Italy,AS Livorno,Italy,2013,19500000,user_csv
+281,Italy,Sassuolo Calcio,Italy,2013,17900000,user_csv
+281,Italy,Sassuolo Calcio,Italy,2014,22000000,user_csv
+281,Italy,Sassuolo Calcio,Italy,2015,31100000,user_csv
+281,Italy,Sassuolo Calcio,Italy,2016,33511000,user_csv
+281,Italy,Sassuolo Calcio,Italy,2017,26900000,user_csv
+281,Italy,Sassuolo Calcio,Italy,2018,51400000,user_csv
+281,Italy,Sassuolo Calcio,Italy,2019,40600000,user_csv
+281,Italy,Sassuolo Calcio,Italy,2020,40200000,calcioefinanza
+281,Italy,Sassuolo Calcio,Italy,2021,37810000,calcioefinanza
+281,Italy,Sassuolo Calcio,Italy,2022,38490000,calcioefinanza
+281,Italy,Sassuolo Calcio,Italy,2023,35800000,calcioefinanza
+282,Italy,Frosinone Calcio,Italy,2015,22000000,user_csv
+282,Italy,Frosinone Calcio,Italy,2018,36500000,user_csv
+282,Italy,Frosinone Calcio,Italy,2023,31300000,calcioefinanza
+283,Italy,Carpi FC,Italy,2015,22000000,user_csv
+284,Italy,FC Crotone,Italy,2016,26416000,user_csv
+284,Italy,FC Crotone,Italy,2017,24900000,user_csv
+284,Italy,FC Crotone,Italy,2020,29500000,calcioefinanza
+285,Italy,Benevento,Italy,2017,24200000,user_csv
+285,Italy,Benevento,Italy,2020,30300000,calcioefinanza
+286,Italy,Spezia Calcio,Italy,2020,31500000,calcioefinanza
+286,Italy,Spezia Calcio,Italy,2021,27620000,calcioefinanza
+286,Italy,Spezia Calcio,Italy,2022,30180000,calcioefinanza
+287,Italy,AC Monza,Italy,2022,33800000,calcioefinanza
+287,Italy,AC Monza,Italy,2023,35300000,calcioefinanza
+287,Italy,AC Monza,Italy,2024,26400000,calcioefinanza
+288,Germany,Werder Bremen,Germany,2008,23034000,user_csv
+288,Germany,Werder Bremen,Germany,2009,25478000,user_csv
+288,Germany,Werder Bremen,Germany,2010,20464000,user_csv
+288,Germany,Werder Bremen,Germany,2011,22099000,user_csv
+288,Germany,Werder Bremen,Germany,2012,19316000,user_csv
+288,Germany,Werder Bremen,Germany,2013,26200000,user_csv
+288,Germany,Werder Bremen,Germany,2014,31000000,user_csv
+288,Germany,Werder Bremen,Germany,2015,33100000,user_csv
+288,Germany,Werder Bremen,Germany,2016,33980000,user_csv
+288,Germany,Werder Bremen,Germany,2017,48043000,user_csv
+288,Germany,Werder Bremen,Germany,2018,54560000,user_csv
+288,Germany,Werder Bremen,Germany,2019,57500000,user_csv
+288,Germany,Werder Bremen,Germany,2020,49068000,fernsehgelder
+288,Germany,Werder Bremen,Germany,2022,36212025,fernsehgelder
+288,Germany,Werder Bremen,Germany,2023,40578136,fernsehgelder
+288,Germany,Werder Bremen,Germany,2024,44821431,fernsehgelder
+289,Germany,Borussia Dortmund,Germany,2008,20346000,user_csv
+289,Germany,Borussia Dortmund,Germany,2009,20191000,user_csv
+289,Germany,Borussia Dortmund,Germany,2010,23992000,user_csv
+289,Germany,Borussia Dortmund,Germany,2011,24309000,user_csv
+289,Germany,Borussia Dortmund,Germany,2012,24572000,user_csv
+289,Germany,Borussia Dortmund,Germany,2013,35500000,user_csv
+289,Germany,Borussia Dortmund,Germany,2014,43000000,user_csv
+289,Germany,Borussia Dortmund,Germany,2015,59500000,user_csv
+289,Germany,Borussia Dortmund,Germany,2016,62053000,user_csv
+289,Germany,Borussia Dortmund,Germany,2017,88330000,user_csv
+289,Germany,Borussia Dortmund,Germany,2018,64117000,user_csv
+289,Germany,Borussia Dortmund,Germany,2019,99000000,user_csv
+289,Germany,Borussia Dortmund,Germany,2020,68880000,fernsehgelder
+289,Germany,Borussia Dortmund,Germany,2021,79855102,fernsehgelder
+289,Germany,Borussia Dortmund,Germany,2022,82027633,fernsehgelder
+289,Germany,Borussia Dortmund,Germany,2023,84046638,fernsehgelder
+289,Germany,Borussia Dortmund,Germany,2024,89699043,fernsehgelder
+291,Germany,1. FC Koln,Germany,2008,13403000,user_csv
+291,Germany,1. FC Koln,Germany,2009,13855000,user_csv
+291,Germany,1. FC Koln,Germany,2010,14819000,user_csv
+291,Germany,1. FC Koln,Germany,2011,15470000,user_csv
+291,Germany,1. FC Koln,Germany,2014,21000000,user_csv
+291,Germany,1. FC Koln,Germany,2015,25500000,user_csv
+291,Germany,1. FC Koln,Germany,2016,28763000,user_csv
+291,Germany,1. FC Koln,Germany,2017,50074000,user_csv
+291,Germany,1. FC Koln,Germany,2019,44500000,user_csv
+291,Germany,1. FC Koln,Germany,2020,39894000,fernsehgelder
+291,Germany,1. FC Koln,Germany,2021,38951841,fernsehgelder
+291,Germany,1. FC Koln,Germany,2022,50034545,fernsehgelder
+291,Germany,1. FC Koln,Germany,2023,52070037,fernsehgelder
+293,Germany,Eintracht Braunschweig,Germany,2013,18200000,user_csv
+295,Germany,1. FC Kaiserslautern,Germany,2010,12702000,user_csv
+295,Germany,1. FC Kaiserslautern,Germany,2011,13996000,user_csv
+296,Germany,FC Schalke 04,Germany,2008,24438000,user_csv
+296,Germany,FC Schalke 04,Germany,2009,26497000,user_csv
+296,Germany,FC Schalke 04,Germany,2010,21170000,user_csv
+296,Germany,FC Schalke 04,Germany,2011,22636000,user_csv
+296,Germany,FC Schalke 04,Germany,2012,23302000,user_csv
+296,Germany,FC Schalke 04,Germany,2013,33300000,user_csv
+296,Germany,FC Schalke 04,Germany,2014,42000000,user_csv
+296,Germany,FC Schalke 04,Germany,2015,60000000,user_csv
+296,Germany,FC Schalke 04,Germany,2016,57700000,user_csv
+296,Germany,FC Schalke 04,Germany,2017,79668000,user_csv
+296,Germany,FC Schalke 04,Germany,2018,62722000,user_csv
+296,Germany,FC Schalke 04,Germany,2019,87000000,user_csv
+296,Germany,FC Schalke 04,Germany,2020,55284000,fernsehgelder
+296,Germany,FC Schalke 04,Germany,2022,43700262,fernsehgelder
+297,Germany,VfB Stuttgart,Germany,2008,21690000,user_csv
+297,Germany,VfB Stuttgart,Germany,2009,23843000,user_csv
+297,Germany,VfB Stuttgart,Germany,2010,18347000,user_csv
+297,Germany,VfB Stuttgart,Germany,2011,20626000,user_csv
+297,Germany,VfB Stuttgart,Germany,2012,20674000,user_csv
+297,Germany,VfB Stuttgart,Germany,2013,27200000,user_csv
+297,Germany,VfB Stuttgart,Germany,2014,33000000,user_csv
+297,Germany,VfB Stuttgart,Germany,2015,34800000,user_csv
+297,Germany,VfB Stuttgart,Germany,2017,40627000,user_csv
+297,Germany,VfB Stuttgart,Germany,2018,39817000,user_csv
+297,Germany,VfB Stuttgart,Germany,2020,38448000,fernsehgelder
+297,Germany,VfB Stuttgart,Germany,2021,44403048,fernsehgelder
+297,Germany,VfB Stuttgart,Germany,2022,41239124,fernsehgelder
+297,Germany,VfB Stuttgart,Germany,2023,43821496,fernsehgelder
+297,Germany,VfB Stuttgart,Germany,2024,56253015,fernsehgelder
+299,Germany,Hamburger SV,Germany,2008,21328000,user_csv
+299,Germany,Hamburger SV,Germany,2009,23155000,user_csv
+299,Germany,Hamburger SV,Germany,2010,21676000,user_csv
+299,Germany,Hamburger SV,Germany,2011,17679000,user_csv
+299,Germany,Hamburger SV,Germany,2012,18571000,user_csv
+299,Germany,Hamburger SV,Germany,2013,24000000,user_csv
+299,Germany,Hamburger SV,Germany,2014,28000000,user_csv
+299,Germany,Hamburger SV,Germany,2015,28300000,user_csv
+299,Germany,Hamburger SV,Germany,2016,30151000,user_csv
+299,Germany,Hamburger SV,Germany,2017,40392000,user_csv
+300,Germany,Karlsruher SC,Germany,2008,14930000,user_csv
+302,Germany,Hertha BSC,Germany,2008,22328000,user_csv
+302,Germany,Hertha BSC,Germany,2009,18753000,user_csv
+302,Germany,Hertha BSC,Germany,2011,13250000,user_csv
+302,Germany,Hertha BSC,Germany,2013,19300000,user_csv
+302,Germany,Hertha BSC,Germany,2014,23000000,user_csv
+302,Germany,Hertha BSC,Germany,2015,26900000,user_csv
+302,Germany,Hertha BSC,Germany,2016,32774000,user_csv
+302,Germany,Hertha BSC,Germany,2017,55308000,user_csv
+302,Germany,Hertha BSC,Germany,2018,56667000,user_csv
+302,Germany,Hertha BSC,Germany,2019,62000000,user_csv
+302,Germany,Hertha BSC,Germany,2020,58392000,fernsehgelder
+302,Germany,Hertha BSC,Germany,2021,51937287,fernsehgelder
+302,Germany,Hertha BSC,Germany,2022,47513977,fernsehgelder
+303,Germany,1. FC Nurnberg,Germany,2009,13387000,user_csv
+303,Germany,1. FC Nurnberg,Germany,2010,14113000,user_csv
+303,Germany,1. FC Nurnberg,Germany,2011,16206000,user_csv
+303,Germany,1. FC Nurnberg,Germany,2012,17783000,user_csv
+303,Germany,1. FC Nurnberg,Germany,2013,22900000,user_csv
+303,Germany,1. FC Nurnberg,Germany,2018,29368000,user_csv
+304,Germany,Hannover 96,Germany,2008,18337000,user_csv
+304,Germany,Hannover 96,Germany,2009,17600000,user_csv
+304,Germany,Hannover 96,Germany,2010,19053000,user_csv
+304,Germany,Hannover 96,Germany,2011,21363000,user_csv
+304,Germany,Hannover 96,Germany,2012,22645000,user_csv
+304,Germany,Hannover 96,Germany,2013,30700000,user_csv
+304,Germany,Hannover 96,Germany,2014,36000000,user_csv
+304,Germany,Hannover 96,Germany,2015,42600000,user_csv
+304,Germany,Hannover 96,Germany,2017,39115000,user_csv
+304,Germany,Hannover 96,Germany,2018,33691000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2008,14117000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2009,15300000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2010,13408000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2011,18416000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2012,21988000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2013,31900000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2014,37000000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2015,43000000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2016,45134000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2017,70736000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2018,58532000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2019,78000000,user_csv
+306,Germany,Bor. Monchengladbach,Germany,2020,64260000,fernsehgelder
+306,Germany,Bor. Monchengladbach,Germany,2021,66586876,fernsehgelder
+306,Germany,Bor. Monchengladbach,Germany,2022,67398257,fernsehgelder
+306,Germany,Bor. Monchengladbach,Germany,2023,62302624,fernsehgelder
+306,Germany,Bor. Monchengladbach,Germany,2024,60310264,fernsehgelder
+308,Germany,Bayern Munchen,Germany,2008,27360000,user_csv
+308,Germany,Bayern Munchen,Germany,2009,28600000,user_csv
+308,Germany,Bayern Munchen,Germany,2010,23287000,user_csv
+308,Germany,Bayern Munchen,Germany,2011,25046000,user_csv
+308,Germany,Bayern Munchen,Germany,2012,25229000,user_csv
+308,Germany,Bayern Munchen,Germany,2013,36900000,user_csv
+308,Germany,Bayern Munchen,Germany,2014,51000000,user_csv
+308,Germany,Bayern Munchen,Germany,2015,71900000,user_csv
+308,Germany,Bayern Munchen,Germany,2016,74146000,user_csv
+308,Germany,Bayern Munchen,Germany,2017,97700000,user_csv
+308,Germany,Bayern Munchen,Germany,2018,65400000,user_csv
+308,Germany,Bayern Munchen,Germany,2019,113000000,user_csv
+308,Germany,Bayern Munchen,Germany,2020,70260000,fernsehgelder
+308,Germany,Bayern Munchen,Germany,2021,90014014,fernsehgelder
+308,Germany,Bayern Munchen,Germany,2022,95311488,fernsehgelder
+308,Germany,Bayern Munchen,Germany,2023,95532698,fernsehgelder
+308,Germany,Bayern Munchen,Germany,2024,100935539,fernsehgelder
+309,Germany,Fortuna Dusseldorf,Germany,2012,13490000,user_csv
+309,Germany,Fortuna Dusseldorf,Germany,2018,25558000,user_csv
+309,Germany,Fortuna Dusseldorf,Germany,2019,36000000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2008,18023000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2009,19152000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2010,16230000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2012,16118000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2013,21700000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2014,26000000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2015,33900000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2016,34393000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2017,45617000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2018,51595000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2019,70000000,user_csv
+313,Germany,Eintracht Frankfurt,Germany,2020,60276000,fernsehgelder
+313,Germany,Eintracht Frankfurt,Germany,2021,67042214,fernsehgelder
+313,Germany,Eintracht Frankfurt,Germany,2022,76994620,fernsehgelder
+313,Germany,Eintracht Frankfurt,Germany,2023,79116632,fernsehgelder
+313,Germany,Eintracht Frankfurt,Germany,2024,80032521,fernsehgelder
+316,Germany,Arminia Bielefeld,Germany,2008,16500000,user_csv
+316,Germany,Arminia Bielefeld,Germany,2020,29148000,fernsehgelder
+316,Germany,Arminia Bielefeld,Germany,2021,34436103,fernsehgelder
+317,Germany,VfL Bochum,Germany,2008,17267000,user_csv
+317,Germany,VfL Bochum,Germany,2009,16557000,user_csv
+317,Germany,VfL Bochum,Germany,2021,31175256,fernsehgelder
+317,Germany,VfL Bochum,Germany,2022,33176357,fernsehgelder
+317,Germany,VfL Bochum,Germany,2023,37310311,fernsehgelder
+317,Germany,VfL Bochum,Germany,2024,41990199,fernsehgelder
+320,Germany,SV Darmstadt 98,Germany,2015,22700000,user_csv
+320,Germany,SV Darmstadt 98,Germany,2016,24479000,user_csv
+320,Germany,SV Darmstadt 98,Germany,2023,31343181,fernsehgelder
+325,Germany,FC St. Pauli,Germany,2010,11996000,user_csv
+325,Germany,FC St. Pauli,Germany,2024,33638307,fernsehgelder
+330,Germany,VfL Wolfsburg,Germany,2008,19692000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2009,21217000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2010,19759000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2011,16943000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2012,16994000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2013,30100000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2014,35000000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2015,41000000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2016,44046000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2017,66175000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2018,46384000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2019,67000000,user_csv
+330,Germany,VfL Wolfsburg,Germany,2020,54924000,fernsehgelder
+330,Germany,VfL Wolfsburg,Germany,2021,60560488,fernsehgelder
+330,Germany,VfL Wolfsburg,Germany,2022,65215216,fernsehgelder
+330,Germany,VfL Wolfsburg,Germany,2023,64785350,fernsehgelder
+330,Germany,VfL Wolfsburg,Germany,2024,65317475,fernsehgelder
+331,Germany,FC Augsburg,Germany,2011,12523000,user_csv
+331,Germany,FC Augsburg,Germany,2012,14366000,user_csv
+331,Germany,FC Augsburg,Germany,2013,20500000,user_csv
+331,Germany,FC Augsburg,Germany,2014,28000000,user_csv
+331,Germany,FC Augsburg,Germany,2015,36100000,user_csv
+331,Germany,FC Augsburg,Germany,2016,35797000,user_csv
+331,Germany,FC Augsburg,Germany,2017,48865000,user_csv
+331,Germany,FC Augsburg,Germany,2018,48646000,user_csv
+331,Germany,FC Augsburg,Germany,2019,50000000,user_csv
+331,Germany,FC Augsburg,Germany,2020,42180000,fernsehgelder
+331,Germany,FC Augsburg,Germany,2021,42259730,fernsehgelder
+331,Germany,FC Augsburg,Germany,2022,43632459,fernsehgelder
+331,Germany,FC Augsburg,Germany,2023,47238491,fernsehgelder
+331,Germany,FC Augsburg,Germany,2024,47907407,fernsehgelder
+338,Germany,SpVgg Greuther Furth,Germany,2012,12614000,user_csv
+338,Germany,SpVgg Greuther Furth,Germany,2021,28477197,fernsehgelder
+344,Germany,1. FSV Mainz 05,Germany,2009,14650000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2010,16936000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2011,19153000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2012,21331000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2013,29000000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2014,32000000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2015,34900000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2016,37251000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2017,51254000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2018,45825000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2019,55500000,user_csv
+344,Germany,1. FSV Mainz 05,Germany,2020,45426000,fernsehgelder
+344,Germany,1. FSV Mainz 05,Germany,2021,50674493,fernsehgelder
+344,Germany,1. FSV Mainz 05,Germany,2022,51226673,fernsehgelder
+344,Germany,1. FSV Mainz 05,Germany,2023,52429731,fernsehgelder
+344,Germany,1. FSV Mainz 05,Germany,2024,52065779,fernsehgelder
+373,Germany,Holstein Kiel,Germany,2024,31554879,fernsehgelder
+378,Germany,SC Freiburg,Germany,2009,12472000,user_csv
+378,Germany,SC Freiburg,Germany,2010,15525000,user_csv
+378,Germany,SC Freiburg,Germany,2011,14733000,user_csv
+378,Germany,SC Freiburg,Germany,2012,20017000,user_csv
+378,Germany,SC Freiburg,Germany,2013,28100000,user_csv
+378,Germany,SC Freiburg,Germany,2014,31000000,user_csv
+378,Germany,SC Freiburg,Germany,2016,27315000,user_csv
+378,Germany,SC Freiburg,Germany,2017,41813000,user_csv
+378,Germany,SC Freiburg,Germany,2018,36684000,user_csv
+378,Germany,SC Freiburg,Germany,2019,47000000,user_csv
+378,Germany,SC Freiburg,Germany,2020,50586000,fernsehgelder
+378,Germany,SC Freiburg,Germany,2021,52634031,fernsehgelder
+378,Germany,SC Freiburg,Germany,2022,55362603,fernsehgelder
+378,Germany,SC Freiburg,Germany,2023,65011018,fernsehgelder
+378,Germany,SC Freiburg,Germany,2024,71396670,fernsehgelder
+389,Germany,Bayer Leverkusen,Germany,2008,24016000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2009,21906000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2010,22561000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2011,23573000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2012,23958000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2013,33600000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2014,41000000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2015,56400000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2016,57338000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2017,77722000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2018,61660000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2019,91000000,user_csv
+389,Germany,Bayer Leverkusen,Germany,2020,66240000,fernsehgelder
+389,Germany,Bayer Leverkusen,Germany,2021,75360739,fernsehgelder
+389,Germany,Bayer Leverkusen,Germany,2022,78836158,fernsehgelder
+389,Germany,Bayer Leverkusen,Germany,2023,83659006,fernsehgelder
+389,Germany,Bayer Leverkusen,Germany,2024,89245508,fernsehgelder
+406,Germany,Energie Cottbus,Germany,2008,15731000,user_csv
+409,Germany,1. FC Union Berlin,Germany,2019,33000000,user_csv
+409,Germany,1. FC Union Berlin,Germany,2020,32628000,fernsehgelder
+409,Germany,1. FC Union Berlin,Germany,2021,39419651,fernsehgelder
+409,Germany,1. FC Union Berlin,Germany,2022,54788720,fernsehgelder
+409,Germany,1. FC Union Berlin,Germany,2023,67961080,fernsehgelder
+409,Germany,1. FC Union Berlin,Germany,2024,69322499,fernsehgelder
+412,Germany,SC Paderborn 07,Germany,2014,20000000,user_csv
+412,Germany,SC Paderborn 07,Germany,2019,29500000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2008,12669000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2009,16500000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2010,17642000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2011,19889000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2012,15242000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2013,25100000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2014,28000000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2015,33400000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2016,35114000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2017,55967000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2018,58810000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2019,69000000,user_csv
+417,Germany,1899 Hoffenheim,Germany,2020,62280000,fernsehgelder
+417,Germany,1899 Hoffenheim,Germany,2021,60478658,fernsehgelder
+417,Germany,1899 Hoffenheim,Germany,2022,63487248,fernsehgelder
+417,Germany,1899 Hoffenheim,Germany,2023,59796689,fernsehgelder
+417,Germany,1899 Hoffenheim,Germany,2024,65388233,fernsehgelder
+418,Germany,FC Ingolstadt 04,Germany,2015,24100000,user_csv
+418,Germany,FC Ingolstadt 04,Germany,2016,25897000,user_csv
+421,Germany,RasenBallsport Leipzig,Germany,2016,23061000,user_csv
+421,Germany,RasenBallsport Leipzig,Germany,2017,29610000,user_csv
+421,Germany,RasenBallsport Leipzig,Germany,2018,40352000,user_csv
+421,Germany,RasenBallsport Leipzig,Germany,2019,71000000,user_csv
+421,Germany,RasenBallsport Leipzig,Germany,2020,65460000,fernsehgelder
+421,Germany,RasenBallsport Leipzig,Germany,2021,73080172,fernsehgelder
+421,Germany,RasenBallsport Leipzig,Germany,2022,80087953,fernsehgelder
+421,Germany,RasenBallsport Leipzig,Germany,2023,80662113,fernsehgelder
+421,Germany,RasenBallsport Leipzig,Germany,2024,85637508,fernsehgelder
+422,Germany,1. FC Heidenheim,Germany,2023,34202091,fernsehgelder
+422,Germany,1. FC Heidenheim,Germany,2024,39566199,fernsehgelder
+429,France,Olympique Marseille,France,2008,47451000,user_csv
+429,France,Olympique Marseille,France,2009,50876000,user_csv
+429,France,Olympique Marseille,France,2010,49963000,user_csv
+429,France,Olympique Marseille,France,2011,39519000,user_csv
+429,France,Olympique Marseille,France,2012,47976000,user_csv
+429,France,Olympique Marseille,France,2013,41800000,user_csv
+429,France,Olympique Marseille,France,2014,42800000,user_csv
+429,France,Olympique Marseille,France,2015,39600000,user_csv
+429,France,Olympique Marseille,France,2016,47048000,user_csv
+429,France,Olympique Marseille,France,2017,51700000,user_csv
+429,France,Olympique Marseille,France,2018,46600000,user_csv
+429,France,Olympique Marseille,France,2019,36680000,user_csv
+430,France,OGC Nice,France,2008,21192000,user_csv
+430,France,OGC Nice,France,2009,17821000,user_csv
+430,France,OGC Nice,France,2010,17558000,user_csv
+430,France,OGC Nice,France,2011,18804000,user_csv
+430,France,OGC Nice,France,2012,26025000,user_csv
+430,France,OGC Nice,France,2013,16400000,user_csv
+430,France,OGC Nice,France,2014,18162000,user_csv
+430,France,OGC Nice,France,2015,25000000,user_csv
+430,France,OGC Nice,France,2016,33982000,user_csv
+430,France,OGC Nice,France,2017,29700000,user_csv
+430,France,OGC Nice,France,2018,32000000,user_csv
+430,France,OGC Nice,France,2019,24640000,user_csv
+434,France,Stade Rennes,France,2008,27893000,user_csv
+434,France,Stade Rennes,France,2009,25969000,user_csv
+434,France,Stade Rennes,France,2010,30657000,user_csv
+434,France,Stade Rennes,France,2011,30657000,user_csv
+434,France,Stade Rennes,France,2012,23785000,user_csv
+434,France,Stade Rennes,France,2013,24000000,user_csv
+434,France,Stade Rennes,France,2014,24478000,user_csv
+434,France,Stade Rennes,France,2015,27100000,user_csv
+434,France,Stade Rennes,France,2016,30228000,user_csv
+434,France,Stade Rennes,France,2017,31100000,user_csv
+434,France,Stade Rennes,France,2018,28000000,user_csv
+434,France,Stade Rennes,France,2019,26110000,user_csv
+438,France,FC Sochaux,France,2008,18200000,user_csv
+438,France,FC Sochaux,France,2009,17353000,user_csv
+438,France,FC Sochaux,France,2010,25748000,user_csv
+438,France,FC Sochaux,France,2011,18232000,user_csv
+438,France,FC Sochaux,France,2012,16532000,user_csv
+438,France,FC Sochaux,France,2013,14200000,user_csv
+442,France,RC Strasbourg,France,2017,17900000,user_csv
+442,France,RC Strasbourg,France,2018,21400000,user_csv
+442,France,RC Strasbourg,France,2019,18960000,user_csv
+443,France,FC Metz,France,2014,11928000,user_csv
+443,France,FC Metz,France,2016,18246000,user_csv
+443,France,FC Metz,France,2017,16000000,user_csv
+443,France,FC Metz,France,2019,15400000,user_csv
+444,France,US Valenciennes-Anzin,France,2008,17500000,user_csv
+444,France,US Valenciennes-Anzin,France,2009,19223000,user_csv
+444,France,US Valenciennes-Anzin,France,2010,18406000,user_csv
+444,France,US Valenciennes-Anzin,France,2011,19759000,user_csv
+444,France,US Valenciennes-Anzin,France,2012,19644000,user_csv
+444,France,US Valenciennes-Anzin,France,2013,15500000,user_csv
+447,France,RC Lens,France,2009,24208000,user_csv
+447,France,RC Lens,France,2010,19415000,user_csv
+447,France,RC Lens,France,2014,13548000,user_csv
+448,France,Le Havre AC,France,2008,13135000,user_csv
+449,France,AS Saint-Etienne,France,2008,23461000,user_csv
+449,France,AS Saint-Etienne,France,2009,14469000,user_csv
+449,France,AS Saint-Etienne,France,2010,26384000,user_csv
+449,France,AS Saint-Etienne,France,2011,28282000,user_csv
+449,France,AS Saint-Etienne,France,2012,30433000,user_csv
+449,France,AS Saint-Etienne,France,2013,31900000,user_csv
+449,France,AS Saint-Etienne,France,2014,29873000,user_csv
+449,France,AS Saint-Etienne,France,2015,31900000,user_csv
+449,France,AS Saint-Etienne,France,2016,37141000,user_csv
+449,France,AS Saint-Etienne,France,2017,38700000,user_csv
+449,France,AS Saint-Etienne,France,2018,40400000,user_csv
+449,France,AS Saint-Etienne,France,2019,16600000,user_csv
+450,France,Lille OSC,France,2008,31873000,user_csv
+450,France,Lille OSC,France,2009,34152000,user_csv
+450,France,Lille OSC,France,2010,42525000,user_csv
+450,France,Lille OSC,France,2011,38064000,user_csv
+450,France,Lille OSC,France,2012,32075000,user_csv
+450,France,Lille OSC,France,2013,36500000,user_csv
+450,France,Lille OSC,France,2014,31090000,user_csv
+450,France,Lille OSC,France,2015,36100000,user_csv
+450,France,Lille OSC,France,2016,33168000,user_csv
+450,France,Lille OSC,France,2017,26500000,user_csv
+450,France,Lille OSC,France,2018,38300000,user_csv
+450,France,Lille OSC,France,2019,24010000,user_csv
+451,France,Stade Reims,France,2012,15633000,user_csv
+451,France,Stade Reims,France,2013,17100000,user_csv
+451,France,Stade Reims,France,2014,15005000,user_csv
+451,France,Stade Reims,France,2015,14900000,user_csv
+451,France,Stade Reims,France,2018,24800000,user_csv
+451,France,Stade Reims,France,2019,19600000,user_csv
+452,France,Olympique Lyon,France,2008,43594000,user_csv
+452,France,Olympique Lyon,France,2009,46634000,user_csv
+452,France,Olympique Lyon,France,2010,45872000,user_csv
+452,France,Olympique Lyon,France,2011,43822200,user_csv
+452,France,Olympique Lyon,France,2012,43951000,user_csv
+452,France,Olympique Lyon,France,2013,40900000,user_csv
+452,France,Olympique Lyon,France,2014,41936000,user_csv
+452,France,Olympique Lyon,France,2015,43600000,user_csv
+452,France,Olympique Lyon,France,2016,47224000,user_csv
+452,France,Olympique Lyon,France,2017,48700000,user_csv
+452,France,Olympique Lyon,France,2018,48200000,user_csv
+452,France,Olympique Lyon,France,2019,29680000,user_csv
+453,France,Girondins Bordeaux,France,2008,41481000,user_csv
+453,France,Girondins Bordeaux,France,2009,34223000,user_csv
+453,France,Girondins Bordeaux,France,2010,33984000,user_csv
+453,France,Girondins Bordeaux,France,2011,35519000,user_csv
+453,France,Girondins Bordeaux,France,2012,32127000,user_csv
+453,France,Girondins Bordeaux,France,2013,32100000,user_csv
+453,France,Girondins Bordeaux,France,2014,30277000,user_csv
+453,France,Girondins Bordeaux,France,2015,27000000,user_csv
+453,France,Girondins Bordeaux,France,2016,35454000,user_csv
+453,France,Girondins Bordeaux,France,2017,35300000,user_csv
+453,France,Girondins Bordeaux,France,2018,28500000,user_csv
+453,France,Girondins Bordeaux,France,2019,19280000,user_csv
+455,France,Toulouse FC,France,2008,28037000,user_csv
+455,France,Toulouse FC,France,2009,19617000,user_csv
+455,France,Toulouse FC,France,2010,24744000,user_csv
+455,France,Toulouse FC,France,2011,26988000,user_csv
+455,France,Toulouse FC,France,2012,23995000,user_csv
+455,France,Toulouse FC,France,2013,21400000,user_csv
+455,France,Toulouse FC,France,2014,17648000,user_csv
+455,France,Toulouse FC,France,2015,18400000,user_csv
+455,France,Toulouse FC,France,2016,21411000,user_csv
+455,France,Toulouse FC,France,2017,20200000,user_csv
+455,France,Toulouse FC,France,2018,21500000,user_csv
+455,France,Toulouse FC,France,2019,16000000,user_csv
+457,France,AS Nancy,France,2008,23461000,user_csv
+457,France,AS Nancy,France,2009,19258000,user_csv
+457,France,AS Nancy,France,2010,19661000,user_csv
+457,France,AS Nancy,France,2011,19909000,user_csv
+457,France,AS Nancy,France,2012,15075000,user_csv
+457,France,AS Nancy,France,2016,15562000,user_csv
+461,France,Nimes Olympique,France,2018,22700000,user_csv
+461,France,Nimes Olympique,France,2019,15000000,user_csv
+463,France,AS Monaco,France,2008,24700000,user_csv
+463,France,AS Monaco,France,2009,24523000,user_csv
+463,France,AS Monaco,France,2010,17571000,user_csv
+463,France,AS Monaco,France,2013,29500000,user_csv
+463,France,AS Monaco,France,2014,26475000,user_csv
+463,France,AS Monaco,France,2015,31100000,user_csv
+463,France,AS Monaco,France,2016,41938000,user_csv
+463,France,AS Monaco,France,2017,44400000,user_csv
+463,France,AS Monaco,France,2018,32400000,user_csv
+463,France,AS Monaco,France,2019,24080000,user_csv
+466,France,Angers SCO,France,2015,18300000,user_csv
+466,France,Angers SCO,France,2016,19532000,user_csv
+466,France,Angers SCO,France,2017,19600000,user_csv
+466,France,Angers SCO,France,2018,21500000,user_csv
+466,France,Angers SCO,France,2019,20300000,user_csv
+470,France,Grenoble Foot 38,France,2008,16500000,user_csv
+470,France,Grenoble Foot 38,France,2009,13442000,user_csv
+471,France,FC Nantes,France,2008,15356000,user_csv
+471,France,FC Nantes,France,2013,16700000,user_csv
+471,France,FC Nantes,France,2014,14986000,user_csv
+471,France,FC Nantes,France,2015,17500000,user_csv
+471,France,FC Nantes,France,2016,25409000,user_csv
+471,France,FC Nantes,France,2017,24200000,user_csv
+471,France,FC Nantes,France,2018,24800000,user_csv
+471,France,FC Nantes,France,2019,14900000,user_csv
+475,France,AC Ajaccio,France,2011,16075000,user_csv
+475,France,AC Ajaccio,France,2012,15078000,user_csv
+475,France,AC Ajaccio,France,2013,13100000,user_csv
+477,France,SC Bastia,France,2012,16525000,user_csv
+477,France,SC Bastia,France,2013,16400000,user_csv
+477,France,SC Bastia,France,2014,16455000,user_csv
+477,France,SC Bastia,France,2015,18700000,user_csv
+477,France,SC Bastia,France,2016,16713000,user_csv
+479,France,Paris Saint-Germain,France,2008,27893000,user_csv
+479,France,Paris Saint-Germain,France,2009,29521000,user_csv
+479,France,Paris Saint-Germain,France,2010,39059000,user_csv
+479,France,Paris Saint-Germain,France,2011,43280000,user_csv
+479,France,Paris Saint-Germain,France,2012,44130000,user_csv
+479,France,Paris Saint-Germain,France,2013,44600000,user_csv
+479,France,Paris Saint-Germain,France,2014,45524000,user_csv
+479,France,Paris Saint-Germain,France,2015,53700000,user_csv
+479,France,Paris Saint-Germain,France,2016,57855000,user_csv
+479,France,Paris Saint-Germain,France,2017,56700000,user_csv
+479,France,Paris Saint-Germain,France,2018,59800000,user_csv
+479,France,Paris Saint-Germain,France,2019,41930000,user_csv
+484,France,Stade Brest,France,2010,16054000,user_csv
+484,France,Stade Brest,France,2011,16810000,user_csv
+484,France,Stade Brest,France,2012,13755000,user_csv
+484,France,Stade Brest,France,2019,15100000,user_csv
+485,France,AJ Auxerre,France,2008,23350000,user_csv
+485,France,AJ Auxerre,France,2009,30405000,user_csv
+485,France,AJ Auxerre,France,2010,23316000,user_csv
+485,France,AJ Auxerre,France,2011,17810000,user_csv
+491,France,SM Caen,France,2008,13636000,user_csv
+491,France,SM Caen,France,2010,16601000,user_csv
+491,France,SM Caen,France,2011,14490000,user_csv
+491,France,SM Caen,France,2014,15237000,user_csv
+491,France,SM Caen,France,2015,20700000,user_csv
+491,France,SM Caen,France,2016,18108000,user_csv
+491,France,SM Caen,France,2017,19200000,user_csv
+491,France,SM Caen,France,2018,21300000,user_csv
+492,France,Montpellier HSC,France,2009,24085000,user_csv
+492,France,Montpellier HSC,France,2010,17606000,user_csv
+492,France,Montpellier HSC,France,2011,38064000,user_csv
+492,France,Montpellier HSC,France,2012,21841000,user_csv
+492,France,Montpellier HSC,France,2013,21400000,user_csv
+492,France,Montpellier HSC,France,2014,25322000,user_csv
+492,France,Montpellier HSC,France,2015,23600000,user_csv
+492,France,Montpellier HSC,France,2016,22976000,user_csv
+492,France,Montpellier HSC,France,2017,24700000,user_csv
+492,France,Montpellier HSC,France,2018,29500000,user_csv
+492,France,Montpellier HSC,France,2019,19180000,user_csv
+494,France,EA Guingamp,France,2013,14800000,user_csv
+494,France,EA Guingamp,France,2014,16537000,user_csv
+494,France,EA Guingamp,France,2015,17300000,user_csv
+494,France,EA Guingamp,France,2016,21716000,user_csv
+494,France,EA Guingamp,France,2017,21500000,user_csv
+494,France,EA Guingamp,France,2018,21800000,user_csv
+497,France,FC Lorient,France,2008,18500000,user_csv
+497,France,FC Lorient,France,2009,21598000,user_csv
+497,France,FC Lorient,France,2010,19018000,user_csv
+497,France,FC Lorient,France,2011,18853000,user_csv
+497,France,FC Lorient,France,2012,22617000,user_csv
+497,France,FC Lorient,France,2013,21700000,user_csv
+497,France,FC Lorient,France,2014,17200000,user_csv
+497,France,FC Lorient,France,2015,19400000,user_csv
+497,France,FC Lorient,France,2016,18119000,user_csv
+499,France,ESTAC Troyes,France,2012,12900000,user_csv
+499,France,ESTAC Troyes,France,2015,13700000,user_csv
+499,France,ESTAC Troyes,France,2017,15700000,user_csv
+500,France,Le Mans UC 72,France,2008,16353000,user_csv
+500,France,Le Mans UC 72,France,2009,14469000,user_csv
+503,France,US Boulogne,France,2009,13617000,user_csv
+504,France,AC Arles-Avignon,France,2010,13703000,user_csv
+505,France,Evian Thonon Gaillard,France,2011,19944000,user_csv
+505,France,Evian Thonon Gaillard,France,2012,15657000,user_csv
+505,France,Evian Thonon Gaillard,France,2013,16300000,user_csv
+505,France,Evian Thonon Gaillard,France,2014,13432000,user_csv
+506,France,Dijon FCO,France,2011,13724000,user_csv
+506,France,Dijon FCO,France,2016,17316000,user_csv
+506,France,Dijon FCO,France,2017,20400000,user_csv
+506,France,Dijon FCO,France,2018,19000000,user_csv
+506,France,Dijon FCO,France,2019,22120000,user_csv
+507,France,Amiens SC,France,2017,18800000,user_csv
+507,France,Amiens SC,France,2018,19300000,user_csv
+507,France,Amiens SC,France,2019,15100000,user_csv
+509,Netherlands,AFC Ajax,Netherlands,2013,7964000,user_csv
+509,Netherlands,AFC Ajax,Netherlands,2014,7164000,user_csv
+509,Netherlands,AFC Ajax,Netherlands,2015,7164000,user_csv
+509,Netherlands,AFC Ajax,Netherlands,2016,7164000,user_csv
+509,Netherlands,AFC Ajax,Netherlands,2017,7164000,user_csv
+509,Netherlands,AFC Ajax,Netherlands,2018,7964000,user_csv
+509,Netherlands,AFC Ajax,Netherlands,2019,7964000,user_csv
+510,Netherlands,NAC Breda,Netherlands,2013,1599000,user_csv
+510,Netherlands,NAC Breda,Netherlands,2014,1568000,user_csv
+510,Netherlands,NAC Breda,Netherlands,2017,1722000,user_csv
+510,Netherlands,NAC Breda,Netherlands,2018,1522000,user_csv
+514,Netherlands,Sparta Rotterdam,Netherlands,2016,1599000,user_csv
+514,Netherlands,Sparta Rotterdam,Netherlands,2017,1522000,user_csv
+514,Netherlands,Sparta Rotterdam,Netherlands,2019,2121000,user_csv
+515,Netherlands,Fortuna Sittard,Netherlands,2018,1599000,user_csv
+515,Netherlands,Fortuna Sittard,Netherlands,2019,1568000,user_csv
+519,Netherlands,PSV Eindhoven,Netherlands,2013,5565000,user_csv
+519,Netherlands,PSV Eindhoven,Netherlands,2014,7964000,user_csv
+519,Netherlands,PSV Eindhoven,Netherlands,2015,7964000,user_csv
+519,Netherlands,PSV Eindhoven,Netherlands,2016,6365000,user_csv
+519,Netherlands,PSV Eindhoven,Netherlands,2017,7964000,user_csv
+519,Netherlands,PSV Eindhoven,Netherlands,2018,7164000,user_csv
+519,Netherlands,PSV Eindhoven,Netherlands,2019,5565000,user_csv
+523,Netherlands,VVV-Venlo,Netherlands,2017,1599000,user_csv
+523,Netherlands,VVV-Venlo,Netherlands,2018,1968000,user_csv
+523,Netherlands,VVV-Venlo,Netherlands,2019,1845000,user_csv
+525,Netherlands,Willem II,Netherlands,2014,2490000,user_csv
+525,Netherlands,Willem II,Netherlands,2015,1568000,user_csv
+525,Netherlands,Willem II,Netherlands,2016,1845000,user_csv
+525,Netherlands,Willem II,Netherlands,2017,1845000,user_csv
+525,Netherlands,Willem II,Netherlands,2018,2275000,user_csv
+525,Netherlands,Willem II,Netherlands,2019,4920000,user_csv
+527,Netherlands,ADO Den Haag,Netherlands,2013,2490000,user_csv
+527,Netherlands,ADO Den Haag,Netherlands,2014,1845000,user_csv
+527,Netherlands,ADO Den Haag,Netherlands,2015,2121000,user_csv
+527,Netherlands,ADO Den Haag,Netherlands,2016,2121000,user_csv
+527,Netherlands,ADO Den Haag,Netherlands,2017,3628000,user_csv
+527,Netherlands,ADO Den Haag,Netherlands,2018,2490000,user_csv
+527,Netherlands,ADO Den Haag,Netherlands,2019,1522000,user_csv
+534,Netherlands,Heracles Almelo,Netherlands,2013,1722000,user_csv
+534,Netherlands,Heracles Almelo,Netherlands,2014,1722000,user_csv
+534,Netherlands,Heracles Almelo,Netherlands,2015,4274000,user_csv
+534,Netherlands,Heracles Almelo,Netherlands,2016,2275000,user_csv
+534,Netherlands,Heracles Almelo,Netherlands,2017,2275000,user_csv
+534,Netherlands,Heracles Almelo,Netherlands,2018,3628000,user_csv
+534,Netherlands,Heracles Almelo,Netherlands,2019,2982000,user_csv
+535,Netherlands,Go Ahead Eagles,Netherlands,2013,1845000,user_csv
+535,Netherlands,Go Ahead Eagles,Netherlands,2014,1522000,user_csv
+535,Netherlands,Go Ahead Eagles,Netherlands,2016,1522000,user_csv
+537,Netherlands,FC Twente,Netherlands,2013,6365000,user_csv
+537,Netherlands,FC Twente,Netherlands,2014,2275000,user_csv
+537,Netherlands,FC Twente,Netherlands,2015,1845000,user_csv
+537,Netherlands,FC Twente,Netherlands,2016,3628000,user_csv
+537,Netherlands,FC Twente,Netherlands,2017,1522000,user_csv
+537,Netherlands,FC Twente,Netherlands,2019,1722000,user_csv
+540,Netherlands,NEC Nijmegen,Netherlands,2013,1522000,user_csv
+540,Netherlands,NEC Nijmegen,Netherlands,2015,2275000,user_csv
+540,Netherlands,NEC Nijmegen,Netherlands,2016,1568000,user_csv
+547,Netherlands,FC Utrecht,Netherlands,2013,2275000,user_csv
+547,Netherlands,FC Utrecht,Netherlands,2014,2121000,user_csv
+547,Netherlands,FC Utrecht,Netherlands,2015,4920000,user_csv
+547,Netherlands,FC Utrecht,Netherlands,2016,5565000,user_csv
+547,Netherlands,FC Utrecht,Netherlands,2017,4920000,user_csv
+547,Netherlands,FC Utrecht,Netherlands,2018,4274000,user_csv
+547,Netherlands,FC Utrecht,Netherlands,2019,4274000,user_csv
+548,Netherlands,SBV Excelsior,Netherlands,2014,1599000,user_csv
+548,Netherlands,SBV Excelsior,Netherlands,2015,1599000,user_csv
+548,Netherlands,SBV Excelsior,Netherlands,2016,1968000,user_csv
+548,Netherlands,SBV Excelsior,Netherlands,2017,2121000,user_csv
+548,Netherlands,SBV Excelsior,Netherlands,2018,1568000,user_csv
+549,Netherlands,Vitesse,Netherlands,2013,4274000,user_csv
+549,Netherlands,Vitesse,Netherlands,2014,4920000,user_csv
+549,Netherlands,Vitesse,Netherlands,2015,2490000,user_csv
+549,Netherlands,Vitesse,Netherlands,2016,4920000,user_csv
+549,Netherlands,Vitesse,Netherlands,2017,4274000,user_csv
+549,Netherlands,Vitesse,Netherlands,2018,4920000,user_csv
+549,Netherlands,Vitesse,Netherlands,2019,3628000,user_csv
+552,Netherlands,FC Groningen,Netherlands,2013,3628000,user_csv
+552,Netherlands,FC Groningen,Netherlands,2014,2982000,user_csv
+552,Netherlands,FC Groningen,Netherlands,2015,3628000,user_csv
+552,Netherlands,FC Groningen,Netherlands,2016,2982000,user_csv
+552,Netherlands,FC Groningen,Netherlands,2017,1968000,user_csv
+552,Netherlands,FC Groningen,Netherlands,2018,2982000,user_csv
+552,Netherlands,FC Groningen,Netherlands,2019,2490000,user_csv
+554,Netherlands,De Graafschap,Netherlands,2015,1522000,user_csv
+554,Netherlands,De Graafschap,Netherlands,2018,1522000,user_csv
+555,Netherlands,Feyenoord,Netherlands,2013,7164000,user_csv
+555,Netherlands,Feyenoord,Netherlands,2014,5565000,user_csv
+555,Netherlands,Feyenoord,Netherlands,2015,6365000,user_csv
+555,Netherlands,Feyenoord,Netherlands,2016,7964000,user_csv
+555,Netherlands,Feyenoord,Netherlands,2017,5565000,user_csv
+555,Netherlands,Feyenoord,Netherlands,2018,6365000,user_csv
+555,Netherlands,Feyenoord,Netherlands,2019,6365000,user_csv
+556,Netherlands,Roda JC Kerkrade,Netherlands,2013,1522000,user_csv
+556,Netherlands,Roda JC Kerkrade,Netherlands,2015,1722000,user_csv
+556,Netherlands,Roda JC Kerkrade,Netherlands,2016,1522000,user_csv
+556,Netherlands,Roda JC Kerkrade,Netherlands,2017,1568000,user_csv
+559,Netherlands,PEC Zwolle,Netherlands,2013,2121000,user_csv
+559,Netherlands,PEC Zwolle,Netherlands,2014,4274000,user_csv
+559,Netherlands,PEC Zwolle,Netherlands,2015,2982000,user_csv
+559,Netherlands,PEC Zwolle,Netherlands,2016,1722000,user_csv
+559,Netherlands,PEC Zwolle,Netherlands,2017,2490000,user_csv
+559,Netherlands,PEC Zwolle,Netherlands,2018,1845000,user_csv
+559,Netherlands,PEC Zwolle,Netherlands,2019,1599000,user_csv
+565,Netherlands,AZ Alkmaar,Netherlands,2013,2982000,user_csv
+565,Netherlands,AZ Alkmaar,Netherlands,2014,6365000,user_csv
+565,Netherlands,AZ Alkmaar,Netherlands,2015,5565000,user_csv
+565,Netherlands,AZ Alkmaar,Netherlands,2016,4274000,user_csv
+565,Netherlands,AZ Alkmaar,Netherlands,2017,6365000,user_csv
+565,Netherlands,AZ Alkmaar,Netherlands,2018,5565000,user_csv
+565,Netherlands,AZ Alkmaar,Netherlands,2019,7164000,user_csv
+568,Netherlands,RKC Waalwijk,Netherlands,2013,1568000,user_csv
+568,Netherlands,RKC Waalwijk,Netherlands,2019,1522000,user_csv
+569,Netherlands,sc Heerenveen,Netherlands,2013,4920000,user_csv
+569,Netherlands,sc Heerenveen,Netherlands,2014,3628000,user_csv
+569,Netherlands,sc Heerenveen,Netherlands,2015,1968000,user_csv
+569,Netherlands,sc Heerenveen,Netherlands,2016,2490000,user_csv
+569,Netherlands,sc Heerenveen,Netherlands,2017,2982000,user_csv
+569,Netherlands,sc Heerenveen,Netherlands,2018,2121000,user_csv
+569,Netherlands,sc Heerenveen,Netherlands,2019,2275000,user_csv
+570,Netherlands,S.V.V./Dordrecht '90,Netherlands,2014,1522000,user_csv
+571,Netherlands,SC Cambuur,Netherlands,2013,1968000,user_csv
+571,Netherlands,SC Cambuur,Netherlands,2014,1968000,user_csv
+571,Netherlands,SC Cambuur,Netherlands,2015,1522000,user_csv
+578,Netherlands,FC Emmen,Netherlands,2018,1722000,user_csv
+578,Netherlands,FC Emmen,Netherlands,2019,1968000,user_csv
+2768,Spain,FC Barcelona B,Spain,2017,5500000,laliga
+2772,Spain,CD Lugo,Spain,2017,6100000,laliga
+2772,Spain,CD Lugo,Spain,2018,6100000,laliga
+2772,Spain,CD Lugo,Spain,2020,6200000,laliga
+2772,Spain,CD Lugo,Spain,2021,5940000,laliga
+2772,Spain,CD Lugo,Spain,2022,5730000,laliga
+2782,Spain,Racing Ferrol,Spain,2023,5570000,laliga
+2782,Spain,Racing Ferrol,Spain,2024,5690000,laliga
+2789,Spain,SD Ponferradina,Spain,2020,6000000,laliga
+2789,Spain,SD Ponferradina,Spain,2021,6780000,laliga
+2789,Spain,SD Ponferradina,Spain,2022,6470000,laliga
+2791,Spain,Sevilla Atlético,Spain,2017,5500000,laliga
+2794,Spain,Villarreal CF B,Spain,2022,5410000,laliga
+2794,Spain,Villarreal CF B,Spain,2023,5470000,laliga
+2795,Spain,FC Cartagena,Spain,2020,6000000,laliga
+2795,Spain,FC Cartagena,Spain,2021,6070000,laliga
+2795,Spain,FC Cartagena,Spain,2022,6280000,laliga
+2795,Spain,FC Cartagena,Spain,2023,6350000,laliga
+2795,Spain,FC Cartagena,Spain,2024,5630000,laliga
+2796,Spain,AD Alcorcón,Spain,2017,6400000,laliga
+2796,Spain,AD Alcorcón,Spain,2018,6600000,laliga
+2796,Spain,AD Alcorcón,Spain,2020,6400000,laliga
+2796,Spain,AD Alcorcón,Spain,2021,5870000,laliga
+2796,Spain,AD Alcorcón,Spain,2023,5360000,laliga
+2798,Spain,CD Mirandés,Spain,2020,6400000,laliga
+2798,Spain,CD Mirandés,Spain,2021,6390000,laliga
+2798,Spain,CD Mirandés,Spain,2022,5880000,laliga
+2798,Spain,CD Mirandés,Spain,2023,5690000,laliga
+2798,Spain,CD Mirandés,Spain,2024,5530000,laliga
+2800,Spain,CF Reus Deportiu,Spain,2017,5600000,laliga
+2800,Spain,CF Reus Deportiu,Spain,2018,5900000,laliga
+2802,Spain,Cultural Leonesa,Spain,2017,5400000,laliga
+2803,Spain,Lorca FC,Spain,2017,5200000,laliga
+2804,Spain,CF Rayo Majadahonda,Spain,2018,5600000,laliga
+2805,Spain,Extremadura UD,Spain,2018,5600000,laliga
+2806,Spain,CF Fuenlabrada,Spain,2020,6700000,laliga
+2806,Spain,CF Fuenlabrada,Spain,2021,6170000,laliga
+2807,Spain,UD Logroñés,Spain,2020,5900000,laliga
+2808,Spain,Real Sociedad B,Spain,2021,5770000,laliga
+2809,Spain,UD Ibiza,Spain,2021,5740000,laliga
+2809,Spain,UD Ibiza,Spain,2022,5730000,laliga
+2810,Spain,SD Amorebieta,Spain,2021,5570000,laliga
+2810,Spain,SD Amorebieta,Spain,2023,5370000,laliga
+2811,Spain,FC Andorra,Spain,2022,5470000,laliga
+2811,Spain,FC Andorra,Spain,2023,6390000,laliga
+2812,Spain,CD Eldense,Spain,2023,5270000,laliga
+2812,Spain,CD Eldense,Spain,2024,5420000,laliga
+2848,France,GFC Ajaccio,France,2015,10300000,user_csv

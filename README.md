@@ -15,7 +15,7 @@ soccer-story/
 ├── app/                      # Streamlit dashboard
 │   ├── streamlit_app.py      # entry point (navigation)
 │   ├── home.py · ucl_money.py · ucl_predictions.py · points_after_matchday.py
-│   ├── transfers.py · laliga_finances.py
+│   ├── transfers.py · laliga_finances.py · tv_rights.py
 │   └── utils.py
 ├── src/soccer_story/         # reusable scraping & processing code
 │   ├── ucl.py                # UCL prize money (moneycoefficient + UEFA reports) + current-format calculator
@@ -27,6 +27,7 @@ soccer-story/
 │   ├── db.py                 # optional Postgres export (uses DATABASE_URL)
 │   └── http.py
 ├── scripts/build_data.py     # rebuilds everything in data/processed
+├── scripts/build_tv_rights.py # TV rights: data/raw/tv_rights -> data/processed/tv_rights.csv
 ├── notebooks/                # original exploration notebooks (outputs cleared)
 ├── data/
 │   ├── raw/                  # inputs (small ones committed, large ones git-ignored)
@@ -48,6 +49,7 @@ soccer-story/
 | Match results, older seasons | [jalapic/engsoccerdata](https://github.com/jalapic/engsoccerdata) (`data-raw/*.csv`), top flights only. Club names are mapped to football-data's spelling by matching the overlapping seasons. football-data wins wherever both cover a season | England 1888-89, Spain 1928-29, Italy 1929-30, France 1932-33, Germany (Bundesliga) 1963-64 → 1992-93 | same files, `source` column in `matches.csv` |
 | Transfer spending | Transfermarkt league pages, collected by the user's `footballdb` pipeline (`club_transfer_totals`, backup of 25 Oct 2026) | 1992-93 → 2026-27, 15 leagues | `data/processed/transfer_totals.csv` |
 | Club accounts | Clubs' published annual accounts (PDF). Line items were extracted with pdftotext or from an OCR cache, then checked by hand | 12 clubs, 2017-18 to 2024-25 where the PDFs allow (Barça to 2025-26) | `data/raw/club_financials/line_items.csv` → `data/processed/laliga_finances.csv` |
+| Club TV money by season ("TV rights over time" page) | The user's own pipeline backup (table `club_tv_money`: the user's CSV, LaLiga, Premier League, Calcio e Finanza, fernsehgelder.de), plus LaLiga's published 2025-26 audiovisual distribution tables (Primera and Segunda), transcribed by hand. 2025-26 uses *Ingresos* after the Plan Impulso adjustments (income from the distribution; relegation compensation and obligaciones are kept in separate columns, not mixed in). Seasons are stored as start years (2024 = 2024-25). Legal 2025-26 club names are mapped to the historical names so each club is one series. Spain: 20 Primera clubs in 2008-09 to 2016-17 and 2019-20, 42 clubs incl. Segunda in 2017-18, 2018-19 and 2020-21 to 2025-26. Netherlands totals are identical every season (placeholder). Country-level TV estimates are not used | Spain 2008-09 → 2025-26; England, Italy, Germany 2008-09 → 2024-25; France 2008-09 → 2019-20; Netherlands 2013-14 → 2019-20 | `data/raw/tv_rights/*.csv` → `data/processed/tv_rights.csv` (`python scripts/build_tv_rights.py`) |
 
 ### UCL 2026-27 prediction model
 
@@ -131,7 +133,7 @@ The original notebooks wrote tables to a local Postgres database. Credentials no
 - **Wages/Revenue** = staff costs / revenue
 - **TV share** = *retransmisión* / revenue
 - **Matchday share** = (ticketing + *abonados y socios*, plus stadium/VIP/events where reported) / revenue. Competition money is not included.
-- **Competitions (incl. UEFA) share** = *ingresos por competiciones* / revenue: UEFA and other competition distributions, domestic cups and friendlies. Clubs rarely split UEFA out on its own, so it is labelled "incl. UEFA". FC Barcelona books ticketing and hospitality inside its competitions line; for Barça those stay in matchday and only *amistosos y otros* counts as competitions. Villarreal books its UEFA market pool ('Competiciones Europeas (market pool)': €1.6m in 2024-25, €20.4m in 2023-24) under broadcasting; it is moved from TV into competitions. In 2017-18 and 2018-19 Villarreal booked UEFA income under competitions, so nothing is moved for those seasons. Villarreal's split comes from its LaLiga-format note, which adds up to slightly more than accounting turnover, so in the revenue-mix chart its parts are scaled down proportionally to 100% of revenue (before, 'Other' was negative and the bar was drawn backwards).
+- **Competitions (incl. UEFA) share** = *ingresos por competiciones* / revenue: UEFA and other competition distributions, domestic cups and friendlies. Clubs rarely split UEFA out on its own, so it is labelled "incl. UEFA". FC Barcelona books ticketing and hospitality inside its competitions line; for Barça those stay in matchday and only *amistosos y otros* counts as competitions. FC Barcelona books UEFA Champions League income inside TV rights; the accounts do not show that UEFA amount separately, so it stays in TV and is not moved. Villarreal books its UEFA market pool ('Competiciones Europeas (market pool)': €1.6m in 2024-25, €20.4m in 2023-24) under broadcasting; it is moved from TV into competitions. In 2017-18 and 2018-19 Villarreal booked UEFA income under competitions, so nothing is moved for those seasons. Villarreal's split comes from its LaLiga-format note, which adds up to slightly more than accounting turnover, so in the revenue-mix chart its parts are scaled down proportionally to 100% of revenue (before, 'Other' was negative and the bar was drawn backwards).
 - **Commercial share** = (*comercialización + publicidad*) / revenue
 - **Other** (revenue-mix chart) = revenue − TV − matchday − competitions − commercial, so the mix adds up to revenue
 - `competitions_rev` in `line_items.csv` is filled for every club-season from the accounts (Espanyol's matchday, competitions and commercial lines were filled from its OCR note 16.7).

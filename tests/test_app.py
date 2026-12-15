@@ -7,7 +7,7 @@ from streamlit.testing.v1 import AppTest
 APP = Path(__file__).resolve().parents[1] / "app"
 
 
-@pytest.mark.parametrize("page", ["home.py", "ucl_money.py", "ucl_predictions.py", "points_after_matchday.py", "laliga_finances.py", "transfers.py"])
+@pytest.mark.parametrize("page", ["home.py", "ucl_money.py", "ucl_predictions.py", "points_after_matchday.py", "laliga_finances.py", "transfers.py", "tv_rights.py"])
 def test_page_runs(page):
     at = AppTest.from_file(str(APP / page), default_timeout=60).run()
     assert not at.exception, at.exception
@@ -276,3 +276,44 @@ def test_finances_history_back_to_2017_18():
         for m in at.selectbox(key="time_metric").options:
             at.selectbox(key="time_metric").set_value(m).run()
             assert not at.exception, (club, m, at.exception)
+
+
+def test_tv_rights_seasons_and_no_zero_fill():
+    import pandas as pd
+    f = APP.parent / "data" / "processed" / "tv_rights.csv"
+    if not f.exists():
+        pytest.skip("tv_rights.csv not built yet")
+    tv = pd.read_csv(f)
+    assert (tv.season == tv.season_start.map(lambda y: f"{y}-{str(y + 1)[2:]}")).all()
+    assert not tv.duplicated(["country", "club", "season"]).any()
+    assert tv.value_eur.notna().all() and (tv.value_eur > 0).all()  # gaps are missing rows, never zeros
+
+
+def test_tv_rights_page_controls():
+    at = AppTest.from_file(str(APP / "tv_rights.py"), default_timeout=60).run()
+    assert not at.exception, at.exception
+    if not (APP.parent / "data" / "processed" / "tv_rights.csv").exists():
+        pytest.skip("tv_rights.csv not built yet")
+    assert at.selectbox(key="tv_league").value == "La Liga"
+    for lg in at.selectbox(key="tv_league").options:
+        at.selectbox(key="tv_league").set_value(lg).run()
+        assert not at.exception, at.exception
+
+
+def test_tv_rights_2025_26_names_and_totals():
+    import pandas as pd
+    tv = pd.read_csv(APP.parent / "data" / "processed" / "tv_rights.csv")
+    sp = tv[tv.country == "Spain"]
+    n = sp[sp.season == "2025-26"]
+    assert len(n) == 42 and abs(n.value_eur.sum() / 1e6 - 1545.57) < 0.05  # printed combined income 1,545.57
+    assert abs(n[n.division == "Primera"].value_eur.sum() / 1e6 - 1393.50) < 0.05
+    # continuing clubs are one series: no legal name leaks into the club column, B teams stay separate
+    assert not n.club.str.contains("Balompié|Fútbol Club|Club de Fútbol").any()
+    betis = sp[sp.club == "Real Betis"]
+    assert "2025-26" in set(betis.season) and "2024-25" in set(betis.season) and len(betis) == betis.season.nunique()
+    assert {"Real Sociedad", "Real Sociedad B"} <= set(n.club) and "Sevilla FC" in set(n.club)
+    assert abs(betis[betis.season == "2025-26"].value_eur.iloc[0] - 74.02e6) < 1
+    cov = sp.groupby("season").club.size()
+    assert (cov[[f"{y}-{str(y+1)[2:]}" for y in list(range(2008, 2017)) + [2019]]] == 20).all()
+    assert (cov[[f"{y}-{str(y+1)[2:]}" for y in [2017, 2018] + list(range(2020, 2026))]] == 42).all()
+    assert n[n.division == "Primera"].club.nunique() == 20
