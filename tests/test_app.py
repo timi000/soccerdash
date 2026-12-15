@@ -133,10 +133,13 @@ def test_finances_competitions_split():
     import pandas as pd
     f = _processed("laliga_finances.csv")
     items = pd.read_csv(APP.parent / "data" / "raw" / "club_financials" / "line_items.csv")
-    assert "competitions_rev" in items and items.competitions_rev.notna().all()
-    assert f.competitions_share.notna().all() and f.matchday_share.notna().all()
+    # the only blank competitions figure is Barca 2017-18 (club-only P&L from an annex, no ticketing split)
+    blank = items[items.competitions_rev.isna()]
+    assert "competitions_rev" in items and set(zip(blank.club, blank.season)) == {("FC Barcelona", "2017-18")}
+    split = f[~((f.club == "FC Barcelona") & (f.season == "2017-18"))]
+    assert split.competitions_share.notna().all() and split.matchday_share.notna().all()
     # revenue mix adds up to revenue
-    total = f[["tv_share", "matchday_share", "competitions_share", "commercial_share", "other_share"]].sum(axis=1)
+    total = split[["tv_share", "matchday_share", "competitions_share", "commercial_share", "other_share"]].sum(axis=1)
     assert ((total - 1).abs() < 1e-6).all()
     # Betis: matchday is season tickets only, competitions = domestic + European
     b = f[(f.club == "Real Betis") & (f.season == "2024-25")].iloc[0]
@@ -220,7 +223,10 @@ def test_finances_debt_and_villarreal_signs():
     assert abs(v2.wages_to_revenue_plus_trading - 0.606) < 0.002
     a = f[(f.club == "Athletic Club") & (f.season == "2024-25")].iloc[0]
     assert a.financial_debt == 0 and a.net_debt < 0
-    assert f.loc[f.club.isin(["Espanyol", "Real Zaragoza"]), "financial_debt"].isna().all()
+    blank_fd = (f.club == "Real Zaragoza") | ((f.club == "Espanyol") & (f.season >= "2022-23")) \
+        | ((f.club == "FC Barcelona") & (f.season == "2017-18"))
+    assert f.loc[blank_fd, "financial_debt"].isna().all()
+    assert f.loc[~blank_fd, "financial_debt"].notna().all()
     at = AppTest.from_file(str(APP / "laliga_finances.py"), default_timeout=90).run()
     for club in ["Espanyol", "Villarreal CF"]:
         at.selectbox(key="time_club").set_value(club).run()
@@ -233,7 +239,9 @@ def test_finances_debt_and_villarreal_signs():
 def test_finances_revenue_basis_toggle():
     from streamlit.testing.v1 import AppTest
     f = _processed("laliga_finances.csv")
-    assert f.player_trading_result.notna().all()
+    # only the two thesis-sourced Athletic seasons lack a player-trading result
+    no_pt = f[f.player_trading_result.isna()]
+    assert set(zip(no_pt.club, no_pt.season)) == {("Athletic Club", "2017-18"), ("Athletic Club", "2018-19")}
     v = f[(f.club == "Villarreal CF") & (f.season == "2024-25")].iloc[0]
     assert abs(v.gross_revenue - (v.revenue + v.player_trading_result)) < 0.1
     at = AppTest.from_file(str(APP / "laliga_finances.py"), default_timeout=90).run()
@@ -246,3 +254,25 @@ def test_finances_revenue_basis_toggle():
     at.selectbox(key="time_club").set_value("Villarreal CF").run()
     at.selectbox(key="time_metric").set_value("Wages / Gross revenue incl. player sales").run()
     assert not at.exception, at.exception
+
+
+def test_finances_history_back_to_2017_18():
+    from streamlit.testing.v1 import AppTest
+    f = _processed("laliga_finances.csv")
+    assert len(f.club.unique()) == 12 and f.season.min() == "2017-18"
+    assert not f.duplicated(["club", "season"]).any()
+    seasons = {c: set(g.season) for c, g in f.groupby("club")}
+    assert {"2017-18", "2018-19", "2019-20", "2020-21", "2021-22", "2022-23"} <= seasons["Real Madrid"]
+    assert "2021-22" not in seasons["Celta Vigo"]  # no accounts in the folder: a gap, not a zero
+    at = AppTest.from_file(str(APP / "laliga_finances.py"), default_timeout=90).run()
+    assert not at.exception, at.exception
+    season_sel = at.selectbox[0]
+    assert "2017-18" in season_sel.options and season_sel.value == "2024-25"
+    for season in ["2017-18", "2020-21"]:
+        season_sel.set_value(season).run()
+        assert not at.exception, (season, at.exception)
+    for club in ["Sevilla FC", "Celta Vigo", "FC Barcelona", "Villarreal CF"]:
+        at.selectbox(key="time_club").set_value(club).run()
+        for m in at.selectbox(key="time_metric").options:
+            at.selectbox(key="time_metric").set_value(m).run()
+            assert not at.exception, (club, m, at.exception)

@@ -191,19 +191,26 @@ else:
         figt = px.bar(series, x="season", y=mcol, text=txt, color="division",
                       title=f"{club}: {metric_t} by season",
                       labels={mcol: metric_t, "season": "Season", "division": "Division"})
-    figt.update_xaxes(type="category", categoryorder="array", categoryarray=sorted(cd.season.unique()))
+    # every season from the club's first to its last, so a season with no accounts shows as an empty slot
+    y0, y1 = int(cd.season.min()[:4]), int(cd.season.max()[:4])
+    all_seasons = [f"{y}-{str(y + 1)[2:]}" for y in range(y0, y1 + 1)]
+    figt.update_xaxes(type="category", categoryorder="array", categoryarray=all_seasons, range=[-0.5, len(all_seasons) - 0.5])
     if mfmt == "pct":
         figt.update_yaxes(tickformat=".0%")
     st.plotly_chart(figt, use_container_width=True)
     if fallback_used:
         st.caption("Hatched grey bars: liabilities used where financial debt not disclosed.")
     st.caption(f"{len(cd)} season(s) available for {club}: {', '.join(sorted(cd.season))}.")
+    no_accounts = [x for x in all_seasons if x not in set(cd.season)]
+    if no_accounts:
+        st.caption(f"No accounts in the folder for: {', '.join(no_accounts)} (shown as an empty slot, not a zero).")
     missing_t = sorted(set(cd.season) - set(series.season))
     if missing_t:
         st.caption(f"Not available for: {', '.join(missing_t)}")
     st.caption("Financial debt = bank loans, bonds, stadium financing and LaLiga/CVC participative loans (long + short term), "
                "excluding transfer, staff and trade payables. Net debt = financial debt − cash. "
-               "Blank where the accounts' split could not be established (Espanyol, Real Zaragoza).")
+               "Blank where the accounts' split could not be established (Espanyol 2022-23 on, Real Zaragoza) "
+               "or no balance sheet is available (FC Barcelona 2017-18).")
     if club == "Villarreal CF":
         st.info("Villarreal 2024-25: wages (€114.1m) exceed revenue (€95.4m), so wages/revenue is 119.5%, yet the club "
                 "made a net profit of €13.7m. Both figures match the P&L (p. 10). The profit comes from player sales: "
@@ -214,7 +221,10 @@ notes = cd[["season", "source_file", "extraction", "notes"]]
 st.dataframe(notes, hide_index=True, use_container_width=True)
 
 data_gap("accounts are extracted for 12 clubs (Real Madrid, Barcelona, Atlético, Athletic, Betis, Celta, Sevilla, "
-         "Valencia, Villarreal, Espanyol, plus Segunda sides Málaga and Zaragoza), mostly 2023-24 and 2024-25. Missing: "
+         "Valencia, Villarreal, Espanyol, plus Segunda sides Málaga and Zaragoza), back to 2017-18 where the PDFs allow. Gaps: Betis 2017-18, Celta 2021-22, "
+         "Espanyol 2020-21 and 2021-22, Valencia before 2021-22, Villarreal 2019-20 to 2022-23, Zaragoza before 2020-21 and "
+         "Málaga before 2023-24 (no accounts in the folder). Athletic 2017-18 and 2018-19 come from a university thesis "
+         "that reproduces the accounts; some older Betis and Celta rows are consolidated group figures (see the notes table). Missing clubs: "
          "Real Sociedad (only scanned 4-page summaries, not OCR'd), Levante (2024-25 file has no statements in its text layer), "
          "Girona, Rayo, Osasuna, Mallorca, Getafe, Alavés and the other clubs whose accounts aren't in the folder. "
          "Orange bars come from OCR and should be checked against the PDF.")
@@ -224,7 +234,7 @@ with st.expander("Definitions"):
 - **Matchday**: ticketing + members/season tickets (*abonados y socios*, *taquilla*; + stadium/VIP/events where reported). Competition money is no longer included.
 - **Competitions (incl. UEFA)**: *ingresos por competiciones* (UEFA and other competition distributions, domestic cups, friendlies). Most clubs do not show UEFA on its own line, so it stays inside this ratio. FC Barcelona books ticketing and hospitality inside its competitions line; for Barça those stay in matchday.
 - **Other** (revenue mix) = revenue − TV − matchday − competitions − commercial.
-- **Villarreal**: the UEFA market pool booked under *retransmisión* (€1.6m in 2024-25, €20.4m in 2023-24) is moved to Competitions (incl. UEFA). Its split comes from the LaLiga-format note, which adds up to a bit more than accounting turnover, so in the revenue-mix chart its parts are scaled down proportionally to 100% of revenue.
+- **Villarreal**: the UEFA market pool booked under *retransmisión* (€1.6m in 2024-25, €20.4m in 2023-24) is moved to Competitions (incl. UEFA). In 2017-18 and 2018-19 its UEFA income was booked under competitions, so nothing is moved. Its split comes from the LaLiga-format note, which adds up to a bit more than accounting turnover, so in the revenue-mix chart its parts are scaled down proportionally to 100% of revenue.
 - **TV**: *ingresos por retransmisión*. **Commercial**: *comercialización + publicidad / marketing*.
 - **EBITDA** = operating result + depreciation & amortisation (includes player-trading profits booked in operating result).
 - **Financial debt** = bank loans, bonds/obligaciones, stadium financing or securitisation, LaLiga/CVC participative loans and group loans, long + short term. Excludes transfer payables, staff payables, trade creditors, deposits, derivatives and provisions.
@@ -232,8 +242,8 @@ with st.expander("Definitions"):
 - **Borrowings incl. transfer debts** = *deudas a largo plazo + deudas a corto plazo*, used for EBITDA/Debt. For several clubs this includes debts with other clubs for transfers.
 - **Total liabilities** = *pasivo no corriente + pasivo corriente*, kept as a separate metric.
 - **Wages** = *gastos de personal* (total personnel expenses from the P&L: sporting and non-sporting staff, social security; excludes amortisation).
-- **Player-trading result** = *deterioro y resultado por enajenaciones del inmovilizado* from the P&L (net result on sales of players and other fixed assets, after impairments). Sevilla reports player sales separately (*resultados procedentes del traspaso de jugadores*); that line plus its small disposal line is used.
-- **Gross revenue incl. player sales** = revenue + player-trading result, **gains only**: if the net player-trading result is a loss, nothing is added and the loss is not deducted. Every club-season in the data has a positive result, so gains-only and net give the same figures here.
+- **Player-trading result** = *deterioro y resultado por enajenaciones del inmovilizado* from the P&L (net result on sales of players and other fixed assets, after impairments). Sevilla reports player sales separately from 2023-24 (*resultados procedentes del traspaso de jugadores*); that line plus its small disposal line is used. Its earlier accounts use the standard line.
+- **Gross revenue incl. player sales** = revenue + player-trading result, **gains only**: if the net player-trading result is a loss, nothing is added and the loss is not deducted. Three club-seasons have a net player-trading loss (FC Barcelona 2020-21, Espanyol 2022-23, Real Zaragoza 2021-22); on the gross basis they show revenue only.
 - **Revenue basis** toggle: switches the denominator of wages/revenue, net profit margin, EBITDA/revenue and the revenue-mix shares (the mix then adds a "Player sales (gains)" slice), and the same ratios in Club over time. EBITDA/Debt and EBITDA/Interest do not divide by revenue, so they do not change. Player-sale profits are not part of revenue, so a club can have wages above revenue and still be profitable.
 - **Debt ratio** = total liabilities / total assets (above 100% means negative equity).
 - **Interest** = *gastos financieros*.
