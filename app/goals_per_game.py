@@ -1,7 +1,7 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import data_gap, load, page_header
+from utils import data_gap, load, page_header, sort_leagues, table_height
 
 from soccer_story import home_advantage as ha
 
@@ -10,7 +10,7 @@ page_header("⚽ Goals per game",
 
 matches = load("matches.csv")
 counts = ha.season_counts(matches)
-leagues_all = sorted(counts.league.unique())
+leagues_all = sort_leagues(counts.league.unique())
 
 c1, c2 = st.columns([2, 2])
 leagues = c1.multiselect("Leagues (pick one, or several to compare)", leagues_all, default=leagues_all, key="gpg_leagues")
@@ -75,7 +75,7 @@ st.caption("Home goals plus away goals, divided by matches.")
 
 st.subheader("By league")
 by_league = ha.pooled(sel, by="league", win_points=3)[["league", "matches", "goals_pg"]]
-st.dataframe(by_league, hide_index=True, use_container_width=True, column_config={
+st.dataframe(by_league, hide_index=True, use_container_width=True, height=table_height(len(by_league)), column_config={
     "league": "League",
     "matches": st.column_config.NumberColumn("Matches", format="%d"),
     "goals_pg": st.column_config.NumberColumn("Goals/game", format="%.2f"),

@@ -1,10 +1,10 @@
 import pandas as pd
 import streamlit as st
-from utils import PROCESSED, data_gap, load, page_header
+from utils import PROCESSED, data_gap, load, page_header, table_height
 
 from soccer_story import mini_table as mt
 
-page_header("🧮 League table calculator",
+page_header("📊 Mini-table calculator",
             "Pick a league and one or more seasons, select clubs, and get a table from only the matches between them")
 
 if not (PROCESSED / "matches.csv").exists():
@@ -93,7 +93,7 @@ if custom_name.strip():
 st.dataframe(
     table.rename(columns={"position": "#", "team": "Club", "played": "P", "w": "W", "d": "D", "l": "L",
                           "gf": "GF", "ga": "GA", "gd": "GD", "pts": "Pts"}),
-    hide_index=True, use_container_width=True,
+    hide_index=True, use_container_width=True, height=table_height(len(table)),
     column_config={"GD": st.column_config.NumberColumn(format="%+d")},
 )
 
@@ -101,6 +101,6 @@ st.subheader(f"Matches counted ({len(counted)})")
 shown = counted.assign(Date=counted.date.dt.strftime("%Y-%m-%d"),
                        Result=counted.home_goals.astype(str) + "–" + counted.away_goals.astype(str))
 st.dataframe(shown[["season", "Date", "home", "Result", "away"]].rename(columns={"season": "Season", "home": "Home", "away": "Away"}),
-             hide_index=True, use_container_width=True)
+             hide_index=True, use_container_width=True, height=table_height(len(shown), max_rows=20))
 fname = (f"{title}.csv" if custom_name.strip() else f"mini_table_{league}_{seasons[0]}_{seasons[-1]}.csv").replace(" ", "_").replace("/", "-")
 st.download_button("Download table (CSV)", table.to_csv(index=False).encode(), fname, "text/csv")

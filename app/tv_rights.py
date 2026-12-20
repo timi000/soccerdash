@@ -45,6 +45,7 @@ figl = px.bar(tot, x="season", y="total", color="coverage", text=tot.total.map(l
               hover_data={"clubs": True, "source": True},
               color_discrete_map={"Primera only": "#1f77b4", "Primera + Segunda": "#ff7f0e", "Top division": "#1f77b4"},
               title=f"{league}: total club TV money by season (€m)", labels={"total": "Total (€m)", "season": "Season", "coverage": "Clubs included"})
+figl.update_traces(textposition="outside")
 season_axis(figl)
 st.plotly_chart(figl, use_container_width=True)
 gaps = [s for s in all_seasons if s not in set(tot.season)]
@@ -74,6 +75,7 @@ club = st.selectbox("Club", clubs, index=clubs.index(default) if default in club
 cd = lg[lg.club == club].sort_values("season_start")
 figc = px.bar(cd, x="season", y="m", color="source_label", text=cd.m.map(lambda v: f"{v:,.1f}"),
               title=f"{club}: TV money by season (€m)", labels={"m": "TV money (€m)", "season": "Season", "source_label": "Source"})
+figc.update_traces(textposition="outside")
 season_axis(figc)
 st.plotly_chart(figc, use_container_width=True)
 missing = [s for s in all_seasons if s not in set(cd.season)]

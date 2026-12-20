@@ -1,10 +1,10 @@
 import pandas as pd
 import streamlit as st
-from utils import PROCESSED, data_gap, load, page_header
+from utils import PROCESSED, data_gap, load, page_header, table_height
 
 from soccer_story import head_to_head as h2h
 
-page_header("🆚 Match", "Head-to-head record of two clubs that play in the same league")
+page_header("🆚 Head-to-Head", "Head-to-head record of two clubs that play in the same league")
 
 if not (PROCESSED / "matches.csv").exists():
     data_gap("data/processed/matches.csv is missing. Run python scripts/build_data.py.")
@@ -60,7 +60,7 @@ def table(d: pd.DataFrame, extra: dict | None = None):
     cols = {**SHOW, **(extra or {})}
     out = d[list(cols)].rename(columns=cols).copy()
     out["Date"] = out["Date"].dt.strftime("%Y-%m-%d")
-    st.dataframe(out, hide_index=True, use_container_width=True)
+    st.dataframe(out, hide_index=True, use_container_width=True, height=table_height(len(out)))
 
 
 # 1. last result

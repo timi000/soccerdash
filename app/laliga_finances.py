@@ -216,8 +216,10 @@ if series.empty:
 else:
     txt = series[mcol].map(lambda v: f"{v:,.0f}" if mfmt == "eur" else (f"{v:.1%}" if mfmt == "pct" else f"{v:.2f}x"))
     if mcol == "debt_or_liabilities":
-        figt = px.bar(series, x="season", y=mcol, text=txt, color="shown_as", pattern_shape="shown_as",
-                      pattern_shape_map={"Financial debt": "", "Total liabilities (financial debt not disclosed)": "/"},
+        figt = px.bar(series, x="season", y=mcol, text=txt, color="shown_as",
+                      pattern_shape="shown_as",
+                      pattern_shape_map={"Financial debt": "",
+                                         "Total liabilities (financial debt not disclosed)": "/"},
                       color_discrete_map={"Financial debt": "#1f77b4",
                                           "Total liabilities (financial debt not disclosed)": "#bbbbbb"},
                       title=f"{club}: {metric_t} by season",
@@ -226,6 +228,7 @@ else:
         figt = px.bar(series, x="season", y=mcol, text=txt, color="division",
                       title=f"{club}: {metric_t} by season",
                       labels={mcol: metric_t, "season": "Season", "division": "Division"})
+    figt.update_traces(textposition="outside")
     # every season from the club's first to its last, so a season with no accounts shows as an empty slot
     y0, y1 = int(cd.season.min()[:4]), int(cd.season.max()[:4])
     all_seasons = [f"{y}-{str(y + 1)[2:]}" for y in range(y0, y1 + 1)]
