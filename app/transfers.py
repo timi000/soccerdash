@@ -1,11 +1,12 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import data_gap, eur_m, load, page_header
+from utils import add_crest_and_link_columns, data_gap, eur_m, load, load_json, page_header, table_height
 
 page_header("💸 Transfer spending", "Transfer fees paid and received per club and league, 1992-93 → 2026-27")
 
 t = load("transfer_totals.csv").copy()
+crests = load_json("club_crests.json")
 t["net_eur"] = t.income_eur - t.expenditure_eur
 t["net_spend_eur"] = t.expenditure_eur - t.income_eur  # paid minus received: positive = net spender
 t["season_label"] = t.season.astype(str) + "-" + (t.season + 1).astype(str).str[-2:]
@@ -109,11 +110,25 @@ else:
 st.plotly_chart(line, use_container_width=True)
 with st.expander("Club table"):
     sort_col = {"Spent": "expenditure_eur", "Received": "income_eur", "Net": "net_spend_eur"}[view]
-    st.dataframe(agg.sort_values(sort_col, ascending=False).reset_index(), hide_index=True, use_container_width=True,
-                 column_config={"expenditure_eur": st.column_config.NumberColumn("Spent", format="€%d"),
-                                "income_eur": st.column_config.NumberColumn("Received", format="€%d"),
-                                "net_eur": st.column_config.NumberColumn("Net received (received − paid)", format="€%d"),
-                                "net_spend_eur": st.column_config.NumberColumn("Net spend (paid − received)", format="€%d")})
+    club_tbl = agg.sort_values(sort_col, ascending=False).reset_index()
+    club_tbl_view, tr_crest_cfg = add_crest_and_link_columns(
+        club_tbl, "club", "competition" if all_leagues else comp, crests
+    )
+    st.dataframe(
+        club_tbl_view,
+        hide_index=True,
+        use_container_width=True,
+        height=table_height(len(club_tbl_view), max_rows=30),
+        column_config={
+            **tr_crest_cfg,
+            "club": st.column_config.TextColumn("Club"),
+            "competition": st.column_config.TextColumn("League"),
+            "expenditure_eur": st.column_config.NumberColumn("Spent", format="€%d"),
+            "income_eur": st.column_config.NumberColumn("Received", format="€%d"),
+            "net_eur": st.column_config.NumberColumn("Net received (received − paid)", format="€%d"),
+            "net_spend_eur": st.column_config.NumberColumn("Net spend (paid − received)", format="€%d"),
+        },
+    )
 st.caption("Source: Transfermarkt league transfer pages, collected by your own footballdb pipeline (club_transfer_totals, "
            "backup of 25 Oct 2026). Seasons are labelled by start year in the filter.")
 data_gap("Transfermarkt blocks scripted requests from the build server, so this is a snapshot: the 2026-27 season is "

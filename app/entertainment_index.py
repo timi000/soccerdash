@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-from utils import load, page_header, table_height
+from utils import get_qp, load, page_header, set_qp, sort_leagues, table_height
 
 from soccer_story import entertainment as ent
 
@@ -42,8 +42,15 @@ window_label = c1.selectbox(
 )
 last_n = WINDOW_OPTIONS[window_label]
 
-all_leagues = sorted(matches["league"].dropna().unique().tolist(), key=lambda x: (x != "La Liga", x))
-sel_leagues = c2.multiselect("Leagues", all_leagues, default=all_leagues, key="ent_leagues")
+all_leagues = sort_leagues(matches["league"].dropna().unique().tolist())
+qp_leagues_raw = get_qp("leagues")
+if qp_leagues_raw:
+    qp_leagues = [lg.strip() for lg in qp_leagues_raw.split(",") if lg.strip() in all_leagues]
+    default_leagues = qp_leagues or all_leagues
+else:
+    default_leagues = all_leagues
+
+sel_leagues = c2.multiselect("Leagues", all_leagues, default=default_leagues, key="ent_leagues")
 
 include_in_progress = c3.checkbox(
     "Include 2026-27 (in progress)",
@@ -55,15 +62,37 @@ raw_all = _cached_raw(last_n, completed_only=not include_in_progress)
 pool = raw_all[raw_all["league"].isin(sel_leagues)].copy() if sel_leagues else raw_all.copy()
 
 avail_seasons = sorted(pool["season"].dropna().unique().tolist())
+season_start = avail_seasons[0] if avail_seasons else None
+season_end = avail_seasons[-1] if avail_seasons else None
 if len(avail_seasons) > 1:
     default_start = "1995-96" if "1995-96" in avail_seasons else avail_seasons[0]
+    default_end = avail_seasons[-1]
+    qp_start = get_qp("start")
+    qp_end = get_qp("end")
+    if qp_start in avail_seasons:
+        default_start = qp_start
+    if qp_end in avail_seasons:
+        default_end = qp_end
+    if default_start > default_end:
+        default_start, default_end = default_end, default_start
+    slider_key = f"ent_season_range_{int(include_in_progress)}"
+    if slider_key in st.session_state:
+        cur_s, cur_e = st.session_state[slider_key]
+        if cur_s not in avail_seasons or cur_e not in avail_seasons:
+            del st.session_state[slider_key]
     season_start, season_end = st.select_slider(
         "Season pool",
         options=avail_seasons,
-        value=(default_start, avail_seasons[-1]),
-        key=f"ent_season_range_{int(include_in_progress)}",
+        value=(default_start, default_end),
+        key=slider_key,
     )
     pool = pool[(pool["season"] >= season_start) & (pool["season"] <= season_end)].copy()
+
+set_qp(
+    leagues=",".join(sel_leagues) if sel_leagues else None,
+    start=season_start,
+    end=season_end,
+)
 
 if pool.empty:
     st.warning("No league-seasons match the selected filters.")

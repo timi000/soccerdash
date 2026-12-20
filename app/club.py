@@ -2,9 +2,10 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import data_gap, eur_m, load, load_json, page_header, sort_leagues, table_height
+from utils import PROCESSED, data_gap, eur_m, get_qp, load, load_json, page_header, set_qp, sort_leagues, table_height
 
 from soccer_story import club as club_mod
+from soccer_story import cups
 
 page_header(
     "🏟️ Club Summary",
@@ -19,14 +20,20 @@ transfers = load("transfer_totals.csv")
 ucl_standings = load("ucl_2026_27_standings.csv")
 ucl_prize = load("ucl_prize_money.csv")
 crests = load_json("club_crests.json")
+cup_matches = load("cup_matches.csv") if (PROCESSED / "cup_matches.csv").exists() else pd.DataFrame()
+europe_rev = load("club_revenues_europe.csv") if (PROCESSED / "club_revenues_europe.csv").exists() else pd.DataFrame()
 
 leagues = sort_leagues(matches["league"].dropna().unique().tolist())
+
+qp_league = get_qp("league")
+qp_club = get_qp("club")
+lg_default_idx = leagues.index(qp_league) if (qp_league in leagues) else 0
 
 c1, c2, c3 = st.columns([1.2, 1.4, 1.2])
 league = c1.selectbox(
     "League",
     leagues,
-    index=0,
+    index=lg_default_idx,
     key="club_league",
 )
 
@@ -39,14 +46,24 @@ all_league_teams = sorted(
     set(matches[matches["league"] == league]["home"]) | set(matches[matches["league"] == league]["away"])
 )
 
-show_historical = c3.checkbox("Include historical clubs", value=False, key="club_hist_toggle")
+hist_default = bool(qp_club and qp_club in all_league_teams and qp_club not in current_teams)
+show_historical = c3.checkbox("Include historical clubs", value=hist_default, key="club_hist_toggle")
 club_options = all_league_teams if show_historical else current_teams
+
+# Ensure session_state does not hold a club from a previously selected league
+if "club_name" in st.session_state and st.session_state["club_name"] not in club_options:
+    del st.session_state["club_name"]
+
 default_idx = 0
-for pref in ("Valencia", "Real Madrid", "Arsenal", "Inter", "Bayern Munich", "Paris SG"):
-    if pref in club_options:
-        default_idx = club_options.index(pref)
-        break
+if qp_club and qp_club in club_options and (qp_league is None or qp_league == league):
+    default_idx = club_options.index(qp_club)
+else:
+    for pref in ("Valencia", "Real Madrid", "Arsenal", "Inter", "Bayern Munich", "Paris SG"):
+        if pref in club_options:
+            default_idx = club_options.index(pref)
+            break
 club = c2.selectbox("Club", club_options, index=default_idx, key="club_name")
+set_qp(league=league, club=club)
 
 
 @st.cache_data
@@ -64,6 +81,13 @@ last_completed = sorted(
 all_canonical_26 = sorted(tables.loc[tables["season"] == latest_season, "team"].unique().tolist())
 ucl_info = club_mod.club_ucl_status(ucl_standings, ucl_prize, club, list(set(all_canonical_26 + all_league_teams)))
 fin_df, tv_df = club_mod.club_revenue_history(finances, tv_rights, league, club, all_league_teams)
+eu_rev_df = (
+    europe_rev[(europe_rev["league"] == league) & (europe_rev["club"] == club)]
+    .sort_values("season", ascending=False)
+    .reset_index(drop=True)
+    if not europe_rev.empty
+    else pd.DataFrame()
+)
 tr_df = club_mod.club_transfer_history(transfers, league, club, all_league_teams)
 slices = club_mod.recent_slices(matches, league, club)
 sum10 = club_mod.summarize_games(slices["last_10"])
@@ -114,11 +138,13 @@ else:
 
 if not fin_df.empty and pd.notna(fin_df.iloc[0]["revenue"]):
     rev_eur = float(fin_df.iloc[0]["revenue"]) * 1_000.0
-    k4.metric("Latest revenue", eur_m(rev_eur), f"Accounts ({fin_df.iloc[0]['season']})")
+    k4.metric("Latest revenue", eur_m(rev_eur), f"LaLiga filings ({fin_df.iloc[0]['season']})")
+elif not eu_rev_df.empty and pd.notna(eu_rev_df.iloc[0]["revenue_eur_m"]):
+    k4.metric("Latest revenue", f"€{float(eu_rev_df.iloc[0]['revenue_eur_m']):,.1f}m", f"Deloitte Money League ({eu_rev_df.iloc[0]['season']})")
 elif not tv_df.empty and pd.notna(tv_df.iloc[0]["value_eur"]):
     k4.metric("Latest revenue", "Not in dataset", f"TV rights: {eur_m(float(tv_df.iloc[0]['value_eur']))} ({tv_df.iloc[0]['season']})")
 else:
-    k4.metric("Latest revenue", "Not in dataset", "Annual accounts only for 12 La Liga clubs")
+    k4.metric("Latest revenue", "Not in dataset", "Covered via Deloitte Money League & 12 La Liga filings")
 
 if not tr_df.empty:
     t0 = tr_df.iloc[0]
@@ -230,6 +256,59 @@ with t6a:
 
 st.divider()
 
+st.subheader("UCL & domestic cup record")
+cup_sum = cups.club_cup_summary(cup_matches, club) if not cup_matches.empty else pd.DataFrame()
+cup_games = cups.club_cup_matches(cup_matches, club) if not cup_matches.empty else pd.DataFrame()
+if cup_sum.empty:
+    st.info(f"No 2025-26 or 2026-27 UCL or domestic cup matches recorded for {club}.")
+else:
+    cs_disp = cup_sum[
+        ["season", "competition", "played", "w", "d", "l", "gf", "ga", "gd", "upcoming", "latest_round"]
+    ].rename(columns={
+        "season": "Season",
+        "competition": "Competition",
+        "played": "P",
+        "w": "W",
+        "d": "D",
+        "l": "L",
+        "gf": "GF",
+        "ga": "GA",
+        "gd": "GD",
+        "upcoming": "Upcoming",
+        "latest_round": "Latest round",
+    })
+    st.dataframe(
+        cs_disp,
+        hide_index=True,
+        use_container_width=True,
+        height=table_height(len(cs_disp)),
+        column_config={"GD": st.column_config.NumberColumn(format="%+d")},
+    )
+    if not cup_games.empty:
+        cg = cup_games.head(15).copy()
+        cg["Score"] = cg.apply(
+            lambda r: f"{int(r['home_goals'])}–{int(r['away_goals'])}"
+            if r["status"] == "completed" and pd.notna(r["home_goals"]) and pd.notna(r["away_goals"])
+            else "Scheduled",
+            axis=1,
+        )
+        cg_disp = cg[
+            ["date", "season", "competition", "round", "venue", "opponent", "Score", "result", "status"]
+        ].rename(columns={
+            "date": "Date",
+            "season": "Season",
+            "competition": "Competition",
+            "round": "Round",
+            "venue": "H/A",
+            "opponent": "Opponent",
+            "result": "Res",
+            "status": "Status",
+        })
+        st.caption("Recent & upcoming cup fixtures (up to 15)")
+        st.dataframe(cg_disp, hide_index=True, use_container_width=True, height=table_height(len(cg_disp)))
+
+st.divider()
+
 col_tr, col_rev = st.columns(2)
 
 with col_tr:
@@ -321,8 +400,33 @@ with col_rev:
             "ebitda": "EBITDA (€m)", "net_profit": "Net profit (€m)",
         })
         st.dataframe(fin_shown, hide_index=True, use_container_width=True, height=table_height(len(fin_shown)))
+    elif not eu_rev_df.empty:
+        eu_plot = eu_rev_df.sort_values("season")
+        fig_eu = px.line(
+            eu_plot,
+            x="season",
+            y="revenue_eur_m",
+            markers=True,
+            labels={"season": "Season", "revenue_eur_m": "Revenue (€m)"},
+            title="European club revenue (Deloitte Football Money League)",
+        )
+        fig_eu.update_layout(height=300, margin=dict(l=10, r=10, t=35, b=10))
+        st.plotly_chart(fig_eu, use_container_width=True)
+        eu_tbl = eu_rev_df[["season", "revenue_eur_m", "source"]].rename(columns={
+            "season": "Season",
+            "revenue_eur_m": "Revenue (€m)",
+            "source": "Source",
+        })
+        st.dataframe(
+            eu_tbl,
+            hide_index=True,
+            use_container_width=True,
+            height=table_height(len(eu_tbl), max_rows=12),
+            column_config={"Revenue (€m)": st.column_config.NumberColumn(format="€%.1fm")},
+        )
+        st.caption("Source: Deloitte Football Money League (verified top-earning European clubs; unranked seasons are omitted, never estimated).")
     elif not tv_df.empty:
-        st.info(f"Full club annual accounts are only in the dataset for 12 La Liga clubs. Showing {league} TV rights distribution instead.")
+        st.info(f"Full club annual accounts are only in the dataset for 12 La Liga clubs (and Deloitte Money League top earners). Showing {league} TV rights distribution instead.")
         tv_plot = tv_df.sort_values("season")
         fig_tv = px.line(
             tv_plot.assign(tv_m=tv_plot["value_eur"] / 1e6),
@@ -333,6 +437,5 @@ with col_rev:
         st.plotly_chart(fig_tv, use_container_width=True)
     else:
         data_gap(
-            f"No annual accounts or TV rights revenue data available for {club}. "
-            "Club revenue accounts are currently extracted for 12 La Liga clubs only."
+            f"No Deloitte Football Money League, annual accounts, or TV rights revenue data available for {club}."
         )

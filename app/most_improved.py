@@ -2,7 +2,7 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import PROCESSED, data_gap, load, page_header, sort_leagues, table_height
+from utils import PROCESSED, add_crest_and_link_columns, data_gap, load, load_json, page_header, sort_leagues, table_height
 
 from soccer_story import matchday_tables as mdt
 from soccer_story import most_improved as mi
@@ -14,6 +14,7 @@ page_header(
 
 matches = load("matches.csv")
 tables = load("league_tables.csv")
+crests = load_json("club_crests.json")
 
 official_fx = load("fixtures_2026_27.csv") if (PROCESSED / "fixtures_2026_27.csv").exists() else None
 OFFICIAL_NOTE = (
@@ -103,12 +104,16 @@ def _render_comparison(compared: pd.DataFrame, new_clubs: pd.DataFrame, cur_labe
         "pts": f"Pts ({cur_label})", "pts_prev": f"Pts ({prev_label})", "delta_pts": "Δ Pts",
         "ppg": "PPG", "delta_ppg": "Δ PPG", "gd": "GD", "delta_gd": "Δ GD",
     })
+    disp_view, crest_cfg = add_crest_and_link_columns(
+        disp, "Club", "League" if show_league_col else league, crests
+    )
     st.dataframe(
-        disp,
+        disp_view,
         hide_index=True,
         use_container_width=True,
-        height=table_height(len(disp), max_rows=100 if not show_league_col else 35),
+        height=table_height(len(disp_view), max_rows=100 if not show_league_col else 35),
         column_config={
+            **crest_cfg,
             "Δ Pos": st.column_config.NumberColumn(format="%+d", help="Positive = climbed up the table"),
             "Δ Pts": st.column_config.NumberColumn(format="%+d"),
             "PPG": st.column_config.NumberColumn(format="%.2f"),
@@ -131,12 +136,16 @@ def _render_comparison(compared: pd.DataFrame, new_clubs: pd.DataFrame, cur_labe
                 "league": "League", "team": "Club", "position": "#",
                 "played": "P", "pts": "Pts", "gd": "GD", "ppg": "PPG",
             })
+            nc_view, nc_cfg = add_crest_and_link_columns(
+                nc_disp, "Club", "League" if show_league_col else league, crests
+            )
             st.dataframe(
-                nc_disp,
+                nc_view,
                 hide_index=True,
                 use_container_width=True,
-                height=table_height(len(nc_disp)),
+                height=table_height(len(nc_view)),
                 column_config={
+                    **nc_cfg,
                     "GD": st.column_config.NumberColumn(format="%+d"),
                     "PPG": st.column_config.NumberColumn(format="%.2f"),
                 },
@@ -216,12 +225,16 @@ with tab_full:
             "team": "Club", "pos_prev": "Prev Pos", "position": "Pos", "delta_pos": "Δ Pos",
             "pts_prev": "Prev Pts", "pts": "Pts", "delta_pts": "Δ Pts", "delta_gd": "Δ GD",
         })
+        h_view, h_cfg = add_crest_and_link_columns(
+            h_disp, "Club", "League" if lg_arg is None else league, crests
+        )
         st.dataframe(
-            h_disp,
+            h_view,
             hide_index=True,
             use_container_width=True,
-            height=table_height(len(h_disp)),
+            height=table_height(len(h_view)),
             column_config={
+                **h_cfg,
                 "Δ Pos": st.column_config.NumberColumn(format="%+d"),
                 "Δ Pts": st.column_config.NumberColumn(format="%+d"),
                 "Δ GD": st.column_config.NumberColumn(format="%+d"),

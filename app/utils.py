@@ -5,6 +5,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlencode
 
 import pandas as pd
 import streamlit as st
@@ -13,6 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PROCESSED = ROOT / "data" / "processed"
 sys.path.insert(0, str(ROOT / "src"))  # make soccer_story importable on Streamlit Cloud
 
+from soccer_story import club as club_mod  # noqa: E402
+from soccer_story import club_names  # noqa: E402
 
 _SEASON_RE = re.compile(r"^\d{4}[-/]\d{2}$")
 
@@ -127,6 +130,112 @@ def table_height(n_rows: int, max_rows: int = 30) -> int:
 
 def eur_m(x: float) -> str:
     return "–" if pd.isna(x) else f"€{x / 1e6:,.1f}m"
+
+
+# ---------- URL query-parameter helpers ----------
+
+def get_qp(key: str, default: str | None = None) -> str | None:
+    """Read a query parameter from st.query_params, returning default if absent or blank."""
+    try:
+        val = st.query_params.get(key, None)
+    except Exception:
+        return default
+    if isinstance(val, list):
+        val = val[0] if val else None
+    if val is None or str(val).strip() == "":
+        return default
+    return str(val)
+
+
+def set_qp(**kwargs) -> None:
+    """Sync query parameters without triggering unnecessary writes; omits None/empty values."""
+    try:
+        qp = st.query_params
+    except Exception:
+        return
+    for key, val in kwargs.items():
+        if val is None or (isinstance(val, str) and val.strip() == ""):
+            if key in qp:
+                del qp[key]
+        else:
+            sval = str(val)
+            if qp.get(key) != sval:
+                qp[key] = sval
+
+
+def club_profile_url(league: str, club: str) -> str:
+    """Return a relative URL targeting the Club Profile page with league & club preselected."""
+    return f"club?{urlencode({'league': league, 'club': club})}"
+
+
+# ---------- Inline club crests & jump-to-profile table helpers ----------
+
+def _normalize_league(lg: str | None) -> str:
+    if not isinstance(lg, str):
+        return ""
+    return club_names.TRANSFER_COMPETITION_TO_LEAGUE.get(lg, lg)
+
+
+def add_crest_and_link_columns(
+    df: pd.DataFrame,
+    team_col: str,
+    league_col_or_val: str,
+    crests: dict,
+    *,
+    include_link: bool = True,
+    crest_col: str = "Crest",
+    link_col: str = "Profile",
+) -> tuple[pd.DataFrame, dict]:
+    """Return (augmented_df, column_config) with inline club crests and optional Club Profile links.
+
+    - league_col_or_val may be either a column name present in df or a constant league string.
+    - Supports both canonical league names (La Liga) and Transfermarkt labels (LaLiga).
+    - Non-Top-5 clubs receive None for crest/profile link rather than broken URLs.
+    """
+    out = df.copy()
+    has_league_col = league_col_or_val in out.columns
+
+    matchers: dict[str, object] = {}
+    for lg_name, club_map in (crests or {}).items():
+        if isinstance(club_map, dict) and club_map:
+            matchers[lg_name] = club_names.build_team_matcher(club_map.keys())
+
+    crest_urls: list[str | None] = []
+    profile_urls: list[str | None] = []
+
+    for _, row in out.iterrows():
+        raw_lg = row[league_col_or_val] if has_league_col else league_col_or_val
+        lg = _normalize_league(raw_lg)
+        team = str(row[team_col]) if pd.notna(row[team_col]) else ""
+
+        url = club_mod.club_crest_url(crests, lg, team) if lg and team else None
+        resolved_team = team
+        if url is None and lg in matchers and team:
+            matched = matchers[lg](team)
+            if matched:
+                resolved_team = matched
+                url = club_mod.club_crest_url(crests, lg, matched)
+
+        crest_urls.append(url)
+        if include_link:
+            if lg in (crests or {}) and resolved_team:
+                profile_urls.append(club_profile_url(lg, resolved_team))
+            else:
+                profile_urls.append(None)
+
+    insert_at = list(out.columns).index(team_col) if team_col in out.columns else 0
+    out.insert(insert_at, crest_col, crest_urls)
+    if include_link:
+        out[link_col] = profile_urls
+
+    col_cfg: dict = {
+        crest_col: st.column_config.ImageColumn("", width="small"),
+    }
+    if include_link:
+        col_cfg[link_col] = st.column_config.LinkColumn(
+            link_col, display_text="Open ↗", width="small"
+        )
+    return out, col_cfg
 
 
 _IN_TAB = {"on": False}

@@ -1,7 +1,7 @@
 """League table by matchday (Overall, Home, Away, 8-game Form) across all seasons."""
 import pandas as pd
 import streamlit as st
-from utils import data_gap, load, page_header, sort_leagues, table_height
+from utils import add_crest_and_link_columns, data_gap, load, load_json, page_header, sort_leagues, table_height
 
 from soccer_story import matchday_tables as mdt
 
@@ -11,6 +11,7 @@ page_header(
 )
 
 matches = load("matches.csv")
+crests = load_json("club_crests.json")
 leagues = sort_leagues(matches["league"].dropna().unique().tolist())
 
 c1, c2, c3 = st.columns([1.2, 1.0, 1.2])
@@ -82,43 +83,44 @@ col_cfg = {
     "PPG": st.column_config.NumberColumn(format="%.2f"),
 }
 
+def _show_table_tab(raw_df: pd.DataFrame, dl_label: str, dl_file: str) -> None:
+    tbl = _format_tbl(raw_df)
+    disp, crest_cfg = add_crest_and_link_columns(tbl, "Club", league, crests)
+    st.dataframe(
+        disp,
+        hide_index=True,
+        use_container_width=True,
+        height=table_height(len(disp)),
+        column_config={**col_cfg, **crest_cfg},
+    )
+    st.download_button(dl_label, tbl.to_csv(index=False).encode(), dl_file, "text/csv")
+
+
 with tab_all:
-    tbl = _format_tbl(overall)
-    st.dataframe(tbl, hide_index=True, use_container_width=True, height=table_height(len(tbl)), column_config=col_cfg)
-    st.download_button(
+    _show_table_tab(
+        overall,
         "Download Overall table (CSV)",
-        tbl.to_csv(index=False).encode(),
         f"table_overall_{league.replace(' ', '_')}_{season}_MD{matchday}.csv",
-        "text/csv",
     )
 
 with tab_home:
-    tbl_h = _format_tbl(home)
-    st.dataframe(tbl_h, hide_index=True, use_container_width=True, height=table_height(len(tbl_h)), column_config=col_cfg)
-    st.download_button(
+    _show_table_tab(
+        home,
         "Download Home table (CSV)",
-        tbl_h.to_csv(index=False).encode(),
         f"table_home_{league.replace(' ', '_')}_{season}_MD{matchday}.csv",
-        "text/csv",
     )
 
 with tab_away:
-    tbl_a = _format_tbl(away)
-    st.dataframe(tbl_a, hide_index=True, use_container_width=True, height=table_height(len(tbl_a)), column_config=col_cfg)
-    st.download_button(
+    _show_table_tab(
+        away,
         "Download Away table (CSV)",
-        tbl_a.to_csv(index=False).encode(),
         f"table_away_{league.replace(' ', '_')}_{season}_MD{matchday}.csv",
-        "text/csv",
     )
 
 with tab_form:
     st.caption(f"Each club's last (up to) 8 league matches played up to Matchday {matchday}, oldest → latest.")
-    tbl_f = _format_tbl(form8)
-    st.dataframe(tbl_f, hide_index=True, use_container_width=True, height=table_height(len(tbl_f)), column_config=col_cfg)
-    st.download_button(
+    _show_table_tab(
+        form8,
         "Download Form (last 8) table (CSV)",
-        tbl_f.to_csv(index=False).encode(),
         f"table_form8_{league.replace(' ', '_')}_{season}_MD{matchday}.csv",
-        "text/csv",
     )
