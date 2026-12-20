@@ -172,6 +172,7 @@ st.markdown(
 pages = [
     st.Page("home.py", title="Overview", icon="⚽", default=True),
     st.Page("section_club.py", title="Club Profile", icon="🏟️", url_path="club"),
+    st.Page("section_players.py", title="Players", icon="👟", url_path="players"),
     st.Page("section_league_table.py", title="League Table", icon="📅", url_path="league_table"),
     st.Page("section_ucl.py", title="UCL", icon="🏆", url_path="ucl"),
     st.Page("section_transfers.py", title="Transfer Spending", icon="💸", url_path="transfers"),

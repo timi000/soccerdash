@@ -239,9 +239,9 @@ def test_top_level_section_pages(page):
         assert len(at.tabs) >= 2
 
 
-def test_navigation_has_exactly_7_pages():
+def test_navigation_has_exactly_8_pages():
     src = (APP / "streamlit_app.py").read_text()
-    assert src.count("st.Page(") == 7
+    assert src.count("st.Page(") == 8
 
 
 def _m(rows):
