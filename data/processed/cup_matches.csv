@@ -1025,16 +1025,32 @@ DFB-Pokal,Germany,2025-26,2025-08-15,First Round,1. FC Saarbrucken,1. FC Magdebu
 DFB-Pokal,Germany,2025-26,2025-08-15,First Round,Bielefeld,Werder Bremen,1,0,completed,espn:ger.dfb_pokal
 DFB-Pokal,Germany,2025-26,2025-08-15,First Round,FC Gütersloh 2000,Union Berlin,0,5,completed,espn:ger.dfb_pokal
 DFB-Pokal,Germany,2025-26,2025-08-15,First Round,SG Sonnenhof Großaspch,Leverkusen,0,4,completed,espn:ger.dfb_pokal
-Coupe de France,France,2026-27,2026-12-20,Round of 64,Bressuire,Anglet Genets,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Anglet Genets,Annecy,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Bayonne,Nice,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Brest,Rennes,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Concarneau,Paris SG,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,ES Thaon,Marseille,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,FC Chambly,Monaco,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Lens,Auxerre,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Les Ulis,Lorient,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Lille,Troyes,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Nimes,Montpellier,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Racing Besancon,St Etienne,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Reims,Versailles 78,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Saint-Pryvé Saint Hilaire,Sochaux,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,Strasbourg,Le Havre,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,TBD Home,Le Mans,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2027-01-09,Round of 32,US Marseille Endoume,Lyon,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,Bressuire,Anglet Genets,2,3,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Castanet,Marseille,0,5,completed,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,FC Fleury 91,Concarneau,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,Lens,Reipertswiller,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,FC Fleury 91,Concarneau,1,2,completed,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,Lens,Reipertswiller,2,0,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Lyon,Nancy,2,2,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Paris FC,Sochaux,2,3,completed,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,Pays de Saint-Omer,Racing Besancon,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,Pays de Saint-Omer,Racing Besancon,1,3,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Riviera,Monaco,0,6,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Sablé FC,Rennes,0,6,completed,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,US Marseille Endoume,Bourg-Peronnas,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,US Marseille Endoume,Bourg-Peronnas,1,0,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Valenciennes,Lille,1,3,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-19,Round of 64,Chateaubriant,Brest,0,1,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-19,Round of 64,ES Thaon,US Quevilly,2,1,completed,espn:fra.coupe_de_france
