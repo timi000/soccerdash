@@ -19296,6 +19296,15 @@ M'gladbach,Ein Frankfurt,2,2,2026-12-12,Bundesliga,2026-27,football-data.co.uk
 Mainz,Freiburg,1,4,2026-12-13,Bundesliga,2026-27,football-data.co.uk
 Hoffenheim,Bayern Munich,3,1,2026-12-13,Bundesliga,2026-27,football-data.co.uk
 Werder Bremen,Leverkusen,0,3,2026-12-13,Bundesliga,2026-27,football-data.co.uk
+Bayern Munich,Werder Bremen,2,0,2026-12-18,Bundesliga,2026-27,football-data.co.uk
+Augsburg,Paderborn,3,2,2026-12-19,Bundesliga,2026-27,football-data.co.uk
+Elversberg,Hamburg,1,1,2026-12-19,Bundesliga,2026-27,football-data.co.uk
+Leverkusen,Ein Frankfurt,4,1,2026-12-19,Bundesliga,2026-27,football-data.co.uk
+Mainz,FC Koln,2,2,2026-12-19,Bundesliga,2026-27,football-data.co.uk
+RB Leipzig,Dortmund,2,0,2026-12-19,Bundesliga,2026-27,football-data.co.uk
+Freiburg,Stuttgart,2,1,2026-12-20,Bundesliga,2026-27,football-data.co.uk
+Union Berlin,Hoffenheim,1,5,2026-12-20,Bundesliga,2026-27,football-data.co.uk
+Schalke 04,M'gladbach,2,1,2026-12-20,Bundesliga,2026-27,football-data.co.uk
 Arenas de Getxo,Atlético Madrid,2,3,1929-02-10,La Liga,1928-29,engsoccerdata
 Espanyol,Real Union,3,2,1929-02-10,La Liga,1928-29,engsoccerdata
 Real Madrid,CE Europa,5,0,1929-02-10,La Liga,1928-29,engsoccerdata
@@ -47083,6 +47092,16 @@ Deportivo La Coruña,Athletic Club,1,1,2026-12-13,La Liga,2026-27,football-data.
 Real Sociedad,Getafe,2,0,2026-12-13,La Liga,2026-27,football-data.co.uk
 Real Madrid,Osasuna,5,0,2026-12-13,La Liga,2026-27,football-data.co.uk
 Espanyol,Celta Vigo,1,1,2026-12-14,La Liga,2026-27,football-data.co.uk
+Sevilla,Racing Santander,4,0,2026-12-19,La Liga,2026-27,football-data.co.uk
+Valencia,Espanyol,0,2,2026-12-19,La Liga,2026-27,football-data.co.uk
+Osasuna,Villarreal,1,3,2026-12-19,La Liga,2026-27,football-data.co.uk
+Barcelona,Real Sociedad,3,0,2026-12-19,La Liga,2026-27,football-data.co.uk
+Rayo Vallecano,Málaga,3,2,2026-12-20,La Liga,2026-27,football-data.co.uk
+Celta Vigo,Atlético Madrid,0,2,2026-12-20,La Liga,2026-27,football-data.co.uk
+Alavés,Elche,2,0,2026-12-20,La Liga,2026-27,football-data.co.uk
+Getafe,Levante,1,0,2026-12-20,La Liga,2026-27,football-data.co.uk
+Deportivo La Coruña,Real Madrid,0,3,2026-12-20,La Liga,2026-27,football-data.co.uk
+Athletic Club,Real Betis,2,1,2026-12-21,La Liga,2026-27,football-data.co.uk
 CA Paris (alt),Cannes,5,1,1933-07-01,Ligue 1,1932-33,engsoccerdata
 SC Fives Lille,FC Sete,4,2,1933-07-01,Ligue 1,1932-33,engsoccerdata
 Marseille,Nice,4,0,1933-07-01,Ligue 1,1932-33,engsoccerdata
@@ -128934,6 +128953,16 @@ Sunderland,Nott'm Forest,2,2,2026-12-13,Premier League,2026-27,football-data.co.
 Coventry,Aston Villa,0,6,2026-12-13,Premier League,2026-27,football-data.co.uk
 Crystal Palace,Man United,2,1,2026-12-13,Premier League,2026-27,football-data.co.uk
 Hull,Tottenham,2,0,2026-12-14,Premier League,2026-27,football-data.co.uk
+Brentford,Newcastle,1,4,2026-12-19,Premier League,2026-27,football-data.co.uk
+Bournemouth,Coventry,1,1,2026-12-19,Premier League,2026-27,football-data.co.uk
+Leeds,Fulham,3,0,2026-12-19,Premier League,2026-27,football-data.co.uk
+Man City,Hull,2,1,2026-12-19,Premier League,2026-27,football-data.co.uk
+Liverpool,Tottenham,2,1,2026-12-19,Premier League,2026-27,football-data.co.uk
+Brighton,Ipswich,4,0,2026-12-20,Premier League,2026-27,football-data.co.uk
+Nott'm Forest,Everton,2,1,2026-12-20,Premier League,2026-27,football-data.co.uk
+Sunderland,Crystal Palace,2,2,2026-12-20,Premier League,2026-27,football-data.co.uk
+Arsenal,Man United,3,2,2026-12-20,Premier League,2026-27,football-data.co.uk
+Chelsea,Aston Villa,0,2,2026-12-21,Premier League,2026-27,football-data.co.uk
 Juventus,Napoli,3,2,1929-10-06,Serie A,1929-30,engsoccerdata
 Lazio,Bologna,3,0,1929-10-06,Serie A,1929-30,engsoccerdata
 US Livorno,Inter,1,2,1929-10-06,Serie A,1929-30,engsoccerdata
@@ -158288,3 +158317,13 @@ Parma,Fiorentina,1,0,2026-12-13,Serie A,2026-27,football-data.co.uk
 Napoli,Milan,1,1,2026-12-13,Serie A,2026-27,football-data.co.uk
 Atalanta,Genoa,3,0,2026-12-14,Serie A,2026-27,football-data.co.uk
 Juventus,Monza,1,2,2026-12-14,Serie A,2026-27,football-data.co.uk
+Frosinone,Lazio,2,6,2026-12-18,Serie A,2026-27,football-data.co.uk
+Lecce,Inter,1,5,2026-12-18,Serie A,2026-27,football-data.co.uk
+Sassuolo,Parma,4,1,2026-12-19,Serie A,2026-27,football-data.co.uk
+Milan,Como,1,1,2026-12-19,Serie A,2026-27,football-data.co.uk
+Roma,Juventus,0,3,2026-12-19,Serie A,2026-27,football-data.co.uk
+Fiorentina,Bologna,1,3,2026-12-20,Serie A,2026-27,football-data.co.uk
+Torino,Cagliari,1,0,2026-12-20,Serie A,2026-27,football-data.co.uk
+Venezia,Monza,1,2,2026-12-20,Serie A,2026-27,football-data.co.uk
+Genoa,Udinese,0,2,2026-12-20,Serie A,2026-27,football-data.co.uk
+Atalanta,Napoli,2,2,2026-12-20,Serie A,2026-27,football-data.co.uk

@@ -38372,6 +38372,7 @@ Bundesliga,2026-27,Augsburg,10,12,3,3,4,23,21,2
 Bundesliga,2026-27,Augsburg,11,15,4,3,4,27,21,6
 Bundesliga,2026-27,Augsburg,12,18,5,3,4,29,21,8
 Bundesliga,2026-27,Augsburg,13,18,5,3,5,31,25,6
+Bundesliga,2026-27,Augsburg,14,21,6,3,5,34,27,7
 Bundesliga,2026-27,Bayern Munich,1,3,1,0,0,5,1,4
 Bundesliga,2026-27,Bayern Munich,2,4,1,1,0,5,1,4
 Bundesliga,2026-27,Bayern Munich,3,7,2,1,0,7,2,5
@@ -38385,6 +38386,7 @@ Bundesliga,2026-27,Bayern Munich,10,22,6,4,0,30,10,20
 Bundesliga,2026-27,Bayern Munich,11,23,6,5,0,30,10,20
 Bundesliga,2026-27,Bayern Munich,12,26,7,5,0,31,10,21
 Bundesliga,2026-27,Bayern Munich,13,26,7,5,1,32,13,19
+Bundesliga,2026-27,Bayern Munich,14,29,8,5,1,34,13,21
 Bundesliga,2026-27,Dortmund,1,3,1,0,0,2,0,2
 Bundesliga,2026-27,Dortmund,2,6,2,0,0,5,2,3
 Bundesliga,2026-27,Dortmund,3,9,3,0,0,8,2,6
@@ -38398,6 +38400,7 @@ Bundesliga,2026-27,Dortmund,10,24,7,3,0,17,7,10
 Bundesliga,2026-27,Dortmund,11,24,7,3,1,18,9,9
 Bundesliga,2026-27,Dortmund,12,27,8,3,1,19,9,10
 Bundesliga,2026-27,Dortmund,13,30,9,3,1,23,11,12
+Bundesliga,2026-27,Dortmund,14,30,9,3,2,23,13,10
 Bundesliga,2026-27,Ein Frankfurt,1,1,0,1,0,3,3,0
 Bundesliga,2026-27,Ein Frankfurt,2,1,0,1,1,4,7,-3
 Bundesliga,2026-27,Ein Frankfurt,3,4,1,1,1,7,8,-1
@@ -38411,6 +38414,7 @@ Bundesliga,2026-27,Ein Frankfurt,10,15,4,3,3,16,20,-4
 Bundesliga,2026-27,Ein Frankfurt,11,16,4,4,3,18,22,-4
 Bundesliga,2026-27,Ein Frankfurt,12,19,5,4,3,20,23,-3
 Bundesliga,2026-27,Ein Frankfurt,13,20,5,5,3,22,25,-3
+Bundesliga,2026-27,Ein Frankfurt,14,20,5,5,4,23,29,-6
 Bundesliga,2026-27,Elversberg,1,3,1,0,0,3,2,1
 Bundesliga,2026-27,Elversberg,2,6,2,0,0,7,5,2
 Bundesliga,2026-27,Elversberg,3,6,2,0,1,8,7,1
@@ -38424,6 +38428,7 @@ Bundesliga,2026-27,Elversberg,10,13,4,1,5,17,19,-2
 Bundesliga,2026-27,Elversberg,11,13,4,1,6,17,24,-7
 Bundesliga,2026-27,Elversberg,12,16,5,1,6,22,26,-4
 Bundesliga,2026-27,Elversberg,13,19,6,1,6,26,27,-1
+Bundesliga,2026-27,Elversberg,14,20,6,2,6,27,28,-1
 Bundesliga,2026-27,FC Koln,1,3,1,0,0,3,2,1
 Bundesliga,2026-27,FC Koln,2,3,1,0,1,4,6,-2
 Bundesliga,2026-27,FC Koln,3,4,1,1,1,5,7,-2
@@ -38437,6 +38442,7 @@ Bundesliga,2026-27,FC Koln,10,10,2,4,4,11,15,-4
 Bundesliga,2026-27,FC Koln,11,13,3,4,4,16,15,1
 Bundesliga,2026-27,FC Koln,12,13,3,4,5,16,17,-1
 Bundesliga,2026-27,FC Koln,13,16,4,4,5,20,18,2
+Bundesliga,2026-27,FC Koln,14,17,4,5,5,22,20,2
 Bundesliga,2026-27,Freiburg,1,3,1,0,0,4,1,3
 Bundesliga,2026-27,Freiburg,2,6,2,0,0,5,1,4
 Bundesliga,2026-27,Freiburg,3,9,3,0,0,10,1,9
@@ -38450,6 +38456,7 @@ Bundesliga,2026-27,Freiburg,10,22,7,1,2,21,10,11
 Bundesliga,2026-27,Freiburg,11,23,7,2,2,23,12,11
 Bundesliga,2026-27,Freiburg,12,24,7,3,2,24,13,11
 Bundesliga,2026-27,Freiburg,13,27,8,3,2,28,14,14
+Bundesliga,2026-27,Freiburg,14,30,9,3,2,30,15,15
 Bundesliga,2026-27,Hamburg,1,0,0,0,1,0,2,-2
 Bundesliga,2026-27,Hamburg,2,0,0,0,2,0,7,-7
 Bundesliga,2026-27,Hamburg,3,0,0,0,3,0,12,-12
@@ -38463,6 +38470,7 @@ Bundesliga,2026-27,Hamburg,10,12,4,0,6,10,24,-14
 Bundesliga,2026-27,Hamburg,11,13,4,1,6,10,24,-14
 Bundesliga,2026-27,Hamburg,12,16,5,1,6,12,25,-13
 Bundesliga,2026-27,Hamburg,13,16,5,1,7,13,28,-15
+Bundesliga,2026-27,Hamburg,14,17,5,2,7,14,29,-15
 Bundesliga,2026-27,Hoffenheim,1,0,0,0,1,2,3,-1
 Bundesliga,2026-27,Hoffenheim,2,0,0,0,2,4,6,-2
 Bundesliga,2026-27,Hoffenheim,3,3,1,0,2,6,7,-1
@@ -38476,6 +38484,7 @@ Bundesliga,2026-27,Hoffenheim,10,12,4,0,6,16,18,-2
 Bundesliga,2026-27,Hoffenheim,11,12,4,0,7,16,22,-6
 Bundesliga,2026-27,Hoffenheim,12,13,4,1,7,17,23,-6
 Bundesliga,2026-27,Hoffenheim,13,16,5,1,7,20,24,-4
+Bundesliga,2026-27,Hoffenheim,14,19,6,1,7,25,25,0
 Bundesliga,2026-27,Leverkusen,1,0,0,0,1,2,3,-1
 Bundesliga,2026-27,Leverkusen,2,3,1,0,1,6,3,3
 Bundesliga,2026-27,Leverkusen,3,4,1,1,1,8,5,3
@@ -38489,6 +38498,7 @@ Bundesliga,2026-27,Leverkusen,10,19,6,1,3,24,17,7
 Bundesliga,2026-27,Leverkusen,11,22,7,1,3,26,18,8
 Bundesliga,2026-27,Leverkusen,12,25,8,1,3,29,19,10
 Bundesliga,2026-27,Leverkusen,13,28,9,1,3,32,19,13
+Bundesliga,2026-27,Leverkusen,14,31,10,1,3,36,20,16
 Bundesliga,2026-27,M'gladbach,1,0,0,0,1,0,3,-3
 Bundesliga,2026-27,M'gladbach,2,0,0,0,2,3,7,-4
 Bundesliga,2026-27,M'gladbach,3,0,0,0,3,3,12,-9
@@ -38502,6 +38512,7 @@ Bundesliga,2026-27,M'gladbach,10,4,1,1,8,12,26,-14
 Bundesliga,2026-27,M'gladbach,11,5,1,2,8,15,29,-14
 Bundesliga,2026-27,M'gladbach,12,5,1,2,9,16,32,-16
 Bundesliga,2026-27,M'gladbach,13,6,1,3,9,18,34,-16
+Bundesliga,2026-27,M'gladbach,14,6,1,3,10,19,36,-17
 Bundesliga,2026-27,Mainz,1,1,0,1,0,0,0,0
 Bundesliga,2026-27,Mainz,2,4,1,1,0,5,0,5
 Bundesliga,2026-27,Mainz,3,4,1,1,1,6,3,3
@@ -38515,6 +38526,7 @@ Bundesliga,2026-27,Mainz,10,10,3,1,6,19,22,-3
 Bundesliga,2026-27,Mainz,11,13,4,1,6,21,23,-2
 Bundesliga,2026-27,Mainz,12,16,5,1,6,24,24,0
 Bundesliga,2026-27,Mainz,13,16,5,1,7,25,28,-3
+Bundesliga,2026-27,Mainz,14,17,5,2,7,27,30,-3
 Bundesliga,2026-27,Paderborn,1,1,0,1,0,0,0,0
 Bundesliga,2026-27,Paderborn,2,1,0,1,1,0,1,-1
 Bundesliga,2026-27,Paderborn,3,1,0,1,2,0,4,-4
@@ -38528,6 +38540,7 @@ Bundesliga,2026-27,Paderborn,10,10,2,4,4,8,15,-7
 Bundesliga,2026-27,Paderborn,11,13,3,4,4,16,16,0
 Bundesliga,2026-27,Paderborn,12,13,3,4,5,16,17,-1
 Bundesliga,2026-27,Paderborn,13,13,3,4,6,17,21,-4
+Bundesliga,2026-27,Paderborn,14,13,3,4,7,19,24,-5
 Bundesliga,2026-27,RB Leipzig,1,3,1,0,0,3,0,3
 Bundesliga,2026-27,RB Leipzig,2,3,1,0,1,4,3,1
 Bundesliga,2026-27,RB Leipzig,3,6,2,0,1,9,3,6
@@ -38541,6 +38554,7 @@ Bundesliga,2026-27,RB Leipzig,10,21,7,0,3,32,14,18
 Bundesliga,2026-27,RB Leipzig,11,22,7,1,3,34,16,18
 Bundesliga,2026-27,RB Leipzig,12,22,7,1,4,35,19,16
 Bundesliga,2026-27,RB Leipzig,13,22,7,1,5,36,23,13
+Bundesliga,2026-27,RB Leipzig,14,25,8,1,5,38,23,15
 Bundesliga,2026-27,Schalke 04,1,0,0,0,1,0,3,-3
 Bundesliga,2026-27,Schalke 04,2,1,0,1,1,0,3,-3
 Bundesliga,2026-27,Schalke 04,3,4,1,1,1,3,4,-1
@@ -38554,6 +38568,7 @@ Bundesliga,2026-27,Schalke 04,10,7,1,4,5,5,11,-6
 Bundesliga,2026-27,Schalke 04,11,7,1,4,6,6,19,-13
 Bundesliga,2026-27,Schalke 04,12,7,1,4,7,6,20,-14
 Bundesliga,2026-27,Schalke 04,13,10,2,4,7,9,21,-12
+Bundesliga,2026-27,Schalke 04,14,13,3,4,7,11,22,-11
 Bundesliga,2026-27,Stuttgart,1,0,0,0,1,1,5,-4
 Bundesliga,2026-27,Stuttgart,2,3,1,0,1,5,6,-1
 Bundesliga,2026-27,Stuttgart,3,3,1,0,2,6,8,-2
@@ -38567,6 +38582,7 @@ Bundesliga,2026-27,Stuttgart,10,13,4,1,5,15,15,0
 Bundesliga,2026-27,Stuttgart,11,14,4,2,5,17,17,0
 Bundesliga,2026-27,Stuttgart,12,14,4,2,6,19,22,-3
 Bundesliga,2026-27,Stuttgart,13,17,5,2,6,21,23,-2
+Bundesliga,2026-27,Stuttgart,14,17,5,2,7,22,25,-3
 Bundesliga,2026-27,Union Berlin,1,1,0,1,0,3,3,0
 Bundesliga,2026-27,Union Berlin,2,1,0,1,1,3,7,-4
 Bundesliga,2026-27,Union Berlin,3,1,0,1,2,4,10,-6
@@ -38580,6 +38596,7 @@ Bundesliga,2026-27,Union Berlin,10,7,1,4,5,8,26,-18
 Bundesliga,2026-27,Union Berlin,11,7,1,4,6,9,28,-19
 Bundesliga,2026-27,Union Berlin,12,7,1,4,7,10,30,-20
 Bundesliga,2026-27,Union Berlin,13,7,1,4,8,11,32,-21
+Bundesliga,2026-27,Union Berlin,14,7,1,4,9,12,37,-25
 Bundesliga,2026-27,Werder Bremen,1,0,0,0,1,1,4,-3
 Bundesliga,2026-27,Werder Bremen,2,3,1,0,1,4,5,-1
 Bundesliga,2026-27,Werder Bremen,3,4,1,1,1,5,6,-1
@@ -38593,6 +38610,7 @@ Bundesliga,2026-27,Werder Bremen,10,18,5,3,2,21,15,6
 Bundesliga,2026-27,Werder Bremen,11,19,5,4,2,24,18,6
 Bundesliga,2026-27,Werder Bremen,12,19,5,4,3,25,20,5
 Bundesliga,2026-27,Werder Bremen,13,19,5,4,4,25,23,2
+Bundesliga,2026-27,Werder Bremen,14,19,5,4,5,25,25,0
 La Liga,1928-29,Arenas de Getxo,1,0,0,0,1,2,3,-1
 La Liga,1928-29,Arenas de Getxo,2,0,0,0,2,4,8,-4
 La Liga,1928-29,Arenas de Getxo,3,1,0,1,2,5,9,-4
@@ -93859,6 +93877,7 @@ La Liga,2026-27,Alavés,13,16,4,4,5,18,18,0
 La Liga,2026-27,Alavés,14,19,5,4,5,20,19,1
 La Liga,2026-27,Alavés,15,20,5,5,5,22,21,1
 La Liga,2026-27,Alavés,16,21,5,6,5,25,24,1
+La Liga,2026-27,Alavés,17,24,6,6,5,27,24,3
 La Liga,2026-27,Athletic Club,1,0,0,0,1,1,3,-2
 La Liga,2026-27,Athletic Club,2,0,0,0,2,1,5,-4
 La Liga,2026-27,Athletic Club,3,3,1,0,2,3,5,-2
@@ -93875,6 +93894,7 @@ La Liga,2026-27,Athletic Club,13,19,5,4,4,20,12,8
 La Liga,2026-27,Athletic Club,14,22,6,4,4,24,15,9
 La Liga,2026-27,Athletic Club,15,23,6,5,4,25,16,9
 La Liga,2026-27,Athletic Club,16,24,6,6,4,26,17,9
+La Liga,2026-27,Athletic Club,17,27,7,6,4,28,18,10
 La Liga,2026-27,Atlético Madrid,1,3,1,0,0,2,0,2
 La Liga,2026-27,Atlético Madrid,2,4,1,1,0,4,2,2
 La Liga,2026-27,Atlético Madrid,3,7,2,1,0,7,3,4
@@ -93892,6 +93912,7 @@ La Liga,2026-27,Atlético Madrid,14,34,11,1,2,29,12,17
 La Liga,2026-27,Atlético Madrid,15,34,11,1,3,30,14,16
 La Liga,2026-27,Atlético Madrid,16,34,11,1,4,35,20,15
 La Liga,2026-27,Atlético Madrid,17,35,11,2,4,37,22,15
+La Liga,2026-27,Atlético Madrid,18,38,12,2,4,39,22,17
 La Liga,2026-27,Barcelona,1,3,1,0,0,5,0,5
 La Liga,2026-27,Barcelona,2,6,2,0,0,7,0,7
 La Liga,2026-27,Barcelona,3,9,3,0,0,12,2,10
@@ -93909,6 +93930,7 @@ La Liga,2026-27,Barcelona,14,39,13,0,1,56,16,40
 La Liga,2026-27,Barcelona,15,42,14,0,1,58,17,41
 La Liga,2026-27,Barcelona,16,45,15,0,1,62,18,44
 La Liga,2026-27,Barcelona,17,48,16,0,1,68,18,50
+La Liga,2026-27,Barcelona,18,51,17,0,1,71,18,53
 La Liga,2026-27,Celta Vigo,1,1,0,1,0,0,0,0
 La Liga,2026-27,Celta Vigo,2,1,0,1,1,1,2,-1
 La Liga,2026-27,Celta Vigo,3,1,0,1,2,1,4,-3
@@ -93925,6 +93947,7 @@ La Liga,2026-27,Celta Vigo,13,13,2,7,4,11,12,-1
 La Liga,2026-27,Celta Vigo,14,13,2,7,5,12,14,-2
 La Liga,2026-27,Celta Vigo,15,13,2,7,6,13,18,-5
 La Liga,2026-27,Celta Vigo,16,14,2,8,6,14,19,-5
+La Liga,2026-27,Celta Vigo,17,14,2,8,7,14,21,-7
 La Liga,2026-27,Deportivo La Coruña,1,1,0,1,0,1,1,0
 La Liga,2026-27,Deportivo La Coruña,2,2,0,2,0,2,2,0
 La Liga,2026-27,Deportivo La Coruña,3,5,1,2,0,5,3,2
@@ -93941,6 +93964,7 @@ La Liga,2026-27,Deportivo La Coruña,13,15,3,6,4,16,17,-1
 La Liga,2026-27,Deportivo La Coruña,14,15,3,6,5,17,22,-5
 La Liga,2026-27,Deportivo La Coruña,15,18,4,6,5,19,23,-4
 La Liga,2026-27,Deportivo La Coruña,16,19,4,7,5,20,24,-4
+La Liga,2026-27,Deportivo La Coruña,17,19,4,7,6,20,27,-7
 La Liga,2026-27,Elche,1,1,0,1,0,1,1,0
 La Liga,2026-27,Elche,2,1,0,1,1,1,6,-5
 La Liga,2026-27,Elche,3,1,0,1,2,3,9,-6
@@ -93957,6 +93981,7 @@ La Liga,2026-27,Elche,13,11,2,5,6,15,21,-6
 La Liga,2026-27,Elche,14,11,2,5,7,17,24,-7
 La Liga,2026-27,Elche,15,11,2,5,8,17,26,-9
 La Liga,2026-27,Elche,16,12,2,6,8,17,26,-9
+La Liga,2026-27,Elche,17,12,2,6,9,17,28,-11
 La Liga,2026-27,Espanyol,1,3,1,0,0,3,0,3
 La Liga,2026-27,Espanyol,2,3,1,0,1,4,2,2
 La Liga,2026-27,Espanyol,3,3,1,0,2,5,4,1
@@ -93973,6 +93998,7 @@ La Liga,2026-27,Espanyol,13,15,4,3,6,14,14,0
 La Liga,2026-27,Espanyol,14,16,4,4,6,14,14,0
 La Liga,2026-27,Espanyol,15,17,4,5,6,16,16,0
 La Liga,2026-27,Espanyol,16,18,4,6,6,17,17,0
+La Liga,2026-27,Espanyol,17,21,5,6,6,19,17,2
 La Liga,2026-27,Getafe,1,0,0,0,1,0,3,-3
 La Liga,2026-27,Getafe,2,3,1,0,1,1,3,-2
 La Liga,2026-27,Getafe,3,3,1,0,2,1,4,-3
@@ -93989,6 +94015,7 @@ La Liga,2026-27,Getafe,13,12,3,3,7,8,21,-13
 La Liga,2026-27,Getafe,14,13,3,4,7,8,21,-13
 La Liga,2026-27,Getafe,15,13,3,4,8,8,24,-16
 La Liga,2026-27,Getafe,16,13,3,4,9,8,26,-18
+La Liga,2026-27,Getafe,17,16,4,4,9,9,26,-17
 La Liga,2026-27,Levante,1,0,0,0,1,0,3,-3
 La Liga,2026-27,Levante,2,1,0,1,1,0,3,-3
 La Liga,2026-27,Levante,3,4,1,1,1,5,5,0
@@ -94005,6 +94032,7 @@ La Liga,2026-27,Levante,13,12,2,6,5,17,22,-5
 La Liga,2026-27,Levante,14,12,2,6,6,18,25,-7
 La Liga,2026-27,Levante,15,12,2,6,7,19,27,-8
 La Liga,2026-27,Levante,16,13,2,7,7,22,30,-8
+La Liga,2026-27,Levante,17,13,2,7,8,22,31,-9
 La Liga,2026-27,Málaga,1,0,0,0,1,0,2,-2
 La Liga,2026-27,Málaga,2,1,0,1,1,1,3,-2
 La Liga,2026-27,Málaga,3,1,0,1,2,1,7,-6
@@ -94021,6 +94049,7 @@ La Liga,2026-27,Málaga,13,5,0,5,8,9,24,-15
 La Liga,2026-27,Málaga,14,5,0,5,9,12,28,-16
 La Liga,2026-27,Málaga,15,5,0,5,10,13,34,-21
 La Liga,2026-27,Málaga,16,5,0,5,11,13,40,-27
+La Liga,2026-27,Málaga,17,5,0,5,12,15,43,-28
 La Liga,2026-27,Osasuna,1,1,0,1,0,0,0,0
 La Liga,2026-27,Osasuna,2,4,1,1,0,2,1,1
 La Liga,2026-27,Osasuna,3,7,2,1,0,3,1,2
@@ -94037,6 +94066,7 @@ La Liga,2026-27,Osasuna,13,15,4,3,6,13,23,-10
 La Liga,2026-27,Osasuna,14,16,4,4,6,14,24,-10
 La Liga,2026-27,Osasuna,15,19,5,4,6,16,24,-8
 La Liga,2026-27,Osasuna,16,19,5,4,7,16,29,-13
+La Liga,2026-27,Osasuna,17,19,5,4,8,17,32,-15
 La Liga,2026-27,Racing Santander,1,1,0,1,0,2,2,0
 La Liga,2026-27,Racing Santander,2,1,0,1,1,2,3,-1
 La Liga,2026-27,Racing Santander,3,4,1,1,1,5,5,0
@@ -94053,6 +94083,7 @@ La Liga,2026-27,Racing Santander,13,17,5,2,6,20,32,-12
 La Liga,2026-27,Racing Santander,14,20,6,2,6,23,33,-10
 La Liga,2026-27,Racing Santander,15,20,6,2,7,24,35,-11
 La Liga,2026-27,Racing Santander,16,21,6,3,7,25,36,-11
+La Liga,2026-27,Racing Santander,17,21,6,3,8,25,40,-15
 La Liga,2026-27,Rayo Vallecano,1,0,0,0,1,1,2,-1
 La Liga,2026-27,Rayo Vallecano,2,1,0,1,1,2,3,-1
 La Liga,2026-27,Rayo Vallecano,3,1,0,1,2,4,8,-4
@@ -94069,6 +94100,7 @@ La Liga,2026-27,Rayo Vallecano,13,12,3,3,7,15,27,-12
 La Liga,2026-27,Rayo Vallecano,14,15,4,3,7,16,27,-11
 La Liga,2026-27,Rayo Vallecano,15,18,5,3,7,18,28,-10
 La Liga,2026-27,Rayo Vallecano,16,18,5,3,8,18,30,-12
+La Liga,2026-27,Rayo Vallecano,17,21,6,3,8,21,32,-11
 La Liga,2026-27,Real Betis,1,3,1,0,0,1,0,1
 La Liga,2026-27,Real Betis,2,6,2,0,0,2,0,2
 La Liga,2026-27,Real Betis,3,6,2,0,1,4,5,-1
@@ -94085,6 +94117,7 @@ La Liga,2026-27,Real Betis,13,27,8,3,2,21,16,5
 La Liga,2026-27,Real Betis,14,27,8,3,3,21,17,4
 La Liga,2026-27,Real Betis,15,30,9,3,3,27,22,5
 La Liga,2026-27,Real Betis,16,31,9,4,3,28,23,5
+La Liga,2026-27,Real Betis,17,31,9,4,4,29,25,4
 La Liga,2026-27,Real Madrid,1,3,1,0,0,2,1,1
 La Liga,2026-27,Real Madrid,2,6,2,0,0,6,2,4
 La Liga,2026-27,Real Madrid,3,9,3,0,0,10,2,8
@@ -94102,6 +94135,7 @@ La Liga,2026-27,Real Madrid,14,33,11,0,3,34,13,21
 La Liga,2026-27,Real Madrid,15,36,12,0,3,38,13,25
 La Liga,2026-27,Real Madrid,16,37,12,1,3,39,14,25
 La Liga,2026-27,Real Madrid,17,40,13,1,3,44,14,30
+La Liga,2026-27,Real Madrid,18,43,14,1,3,47,14,33
 La Liga,2026-27,Real Sociedad,1,0,0,0,1,0,1,-1
 La Liga,2026-27,Real Sociedad,2,0,0,0,2,1,5,-4
 La Liga,2026-27,Real Sociedad,3,3,1,0,2,3,6,-3
@@ -94119,6 +94153,7 @@ La Liga,2026-27,Real Sociedad,14,22,7,1,6,25,27,-2
 La Liga,2026-27,Real Sociedad,15,22,7,1,7,25,31,-6
 La Liga,2026-27,Real Sociedad,16,22,7,1,8,26,34,-8
 La Liga,2026-27,Real Sociedad,17,25,8,1,8,28,34,-6
+La Liga,2026-27,Real Sociedad,18,25,8,1,9,28,37,-9
 La Liga,2026-27,Sevilla,1,3,1,0,0,2,1,1
 La Liga,2026-27,Sevilla,2,6,2,0,0,5,2,3
 La Liga,2026-27,Sevilla,3,6,2,0,1,6,5,1
@@ -94135,6 +94170,7 @@ La Liga,2026-27,Sevilla,13,19,5,4,4,18,20,-2
 La Liga,2026-27,Sevilla,14,22,6,4,4,22,22,0
 La Liga,2026-27,Sevilla,15,25,7,4,4,28,23,5
 La Liga,2026-27,Sevilla,16,26,7,5,4,28,23,5
+La Liga,2026-27,Sevilla,17,29,8,5,4,32,23,9
 La Liga,2026-27,Valencia,1,1,0,1,0,0,0,0
 La Liga,2026-27,Valencia,2,1,0,1,1,0,1,-1
 La Liga,2026-27,Valencia,3,1,0,1,2,1,4,-3
@@ -94151,6 +94187,7 @@ La Liga,2026-27,Valencia,13,12,3,3,7,9,20,-11
 La Liga,2026-27,Valencia,14,13,3,4,7,10,21,-11
 La Liga,2026-27,Valencia,15,16,4,4,7,13,21,-8
 La Liga,2026-27,Valencia,16,17,4,5,7,15,23,-8
+La Liga,2026-27,Valencia,17,17,4,5,8,15,25,-10
 La Liga,2026-27,Villarreal,1,1,0,1,0,2,2,0
 La Liga,2026-27,Villarreal,2,2,0,2,0,4,4,0
 La Liga,2026-27,Villarreal,3,2,0,2,1,4,5,-1
@@ -94167,6 +94204,7 @@ La Liga,2026-27,Villarreal,13,15,4,3,6,19,18,1
 La Liga,2026-27,Villarreal,14,18,5,3,6,21,19,2
 La Liga,2026-27,Villarreal,15,21,6,3,6,24,20,4
 La Liga,2026-27,Villarreal,16,24,7,3,6,26,20,6
+La Liga,2026-27,Villarreal,17,27,8,3,6,29,21,8
 Ligue 1,1932-33,CA Paris (alt),1,3,1,0,0,5,1,4
 Ligue 1,1932-33,CA Paris (alt),2,3,1,0,1,5,2,3
 Ligue 1,1932-33,CA Paris (alt),3,6,2,0,1,12,2,10
@@ -257584,6 +257622,7 @@ Premier League,2026-27,Arsenal,12,29,9,2,1,19,9,10
 Premier League,2026-27,Arsenal,13,30,9,3,1,20,10,10
 Premier League,2026-27,Arsenal,14,31,9,4,1,21,11,10
 Premier League,2026-27,Arsenal,15,34,10,4,1,25,12,13
+Premier League,2026-27,Arsenal,16,37,11,4,1,28,14,14
 Premier League,2026-27,Aston Villa,1,0,0,0,1,0,4,-4
 Premier League,2026-27,Aston Villa,2,0,0,0,2,0,5,-5
 Premier League,2026-27,Aston Villa,3,1,0,1,2,0,5,-5
@@ -257599,6 +257638,7 @@ Premier League,2026-27,Aston Villa,12,15,3,6,3,16,19,-3
 Premier League,2026-27,Aston Villa,13,18,4,6,3,18,20,-2
 Premier League,2026-27,Aston Villa,14,19,4,7,3,21,23,-2
 Premier League,2026-27,Aston Villa,15,22,5,7,3,27,23,4
+Premier League,2026-27,Aston Villa,16,25,6,7,3,29,23,6
 Premier League,2026-27,Bournemouth,1,0,0,0,1,1,2,-1
 Premier League,2026-27,Bournemouth,2,1,0,1,1,2,3,-1
 Premier League,2026-27,Bournemouth,3,2,0,2,1,4,5,-1
@@ -257614,6 +257654,7 @@ Premier League,2026-27,Bournemouth,12,21,6,3,3,20,15,5
 Premier League,2026-27,Bournemouth,13,22,6,4,3,20,15,5
 Premier League,2026-27,Bournemouth,14,22,6,4,4,20,17,3
 Premier League,2026-27,Bournemouth,15,22,6,4,5,21,21,0
+Premier League,2026-27,Bournemouth,16,23,6,5,5,22,22,0
 Premier League,2026-27,Brentford,1,3,1,0,0,3,0,3
 Premier League,2026-27,Brentford,2,4,1,1,0,4,1,3
 Premier League,2026-27,Brentford,3,5,1,2,0,5,2,3
@@ -257629,6 +257670,7 @@ Premier League,2026-27,Brentford,12,20,5,5,2,24,11,13
 Premier League,2026-27,Brentford,13,21,5,6,2,25,12,13
 Premier League,2026-27,Brentford,14,22,5,7,2,26,13,13
 Premier League,2026-27,Brentford,15,25,6,7,2,28,13,15
+Premier League,2026-27,Brentford,16,25,6,7,3,29,17,12
 Premier League,2026-27,Brighton,1,3,1,0,0,4,0,4
 Premier League,2026-27,Brighton,2,3,1,0,1,7,4,3
 Premier League,2026-27,Brighton,3,4,1,1,1,8,5,3
@@ -257644,6 +257686,7 @@ Premier League,2026-27,Brighton,12,22,7,1,4,26,10,16
 Premier League,2026-27,Brighton,13,23,7,2,4,26,10,16
 Premier League,2026-27,Brighton,14,24,7,3,4,26,10,16
 Premier League,2026-27,Brighton,15,27,8,3,4,28,11,17
+Premier League,2026-27,Brighton,16,30,9,3,4,32,11,21
 Premier League,2026-27,Chelsea,1,3,1,0,0,3,2,1
 Premier League,2026-27,Chelsea,2,6,2,0,0,7,5,2
 Premier League,2026-27,Chelsea,3,6,2,0,1,8,7,1
@@ -257659,6 +257702,7 @@ Premier League,2026-27,Chelsea,12,16,5,1,6,22,23,-1
 Premier League,2026-27,Chelsea,13,19,6,1,6,24,24,0
 Premier League,2026-27,Chelsea,14,22,7,1,6,27,24,3
 Premier League,2026-27,Chelsea,15,23,7,2,6,30,27,3
+Premier League,2026-27,Chelsea,16,23,7,2,7,30,29,1
 Premier League,2026-27,Coventry,1,0,0,0,1,0,3,-3
 Premier League,2026-27,Coventry,2,0,0,0,2,0,4,-4
 Premier League,2026-27,Coventry,3,0,0,0,3,0,5,-5
@@ -257674,6 +257718,7 @@ Premier League,2026-27,Coventry,12,12,4,0,8,13,24,-11
 Premier League,2026-27,Coventry,13,15,5,0,8,15,24,-9
 Premier League,2026-27,Coventry,14,15,5,0,9,16,27,-11
 Premier League,2026-27,Coventry,15,15,5,0,10,16,33,-17
+Premier League,2026-27,Coventry,16,16,5,1,10,17,34,-17
 Premier League,2026-27,Crystal Palace,1,0,0,0,1,0,2,-2
 Premier League,2026-27,Crystal Palace,2,0,0,0,2,1,6,-5
 Premier League,2026-27,Crystal Palace,3,3,1,0,2,4,8,-4
@@ -257689,6 +257734,7 @@ Premier League,2026-27,Crystal Palace,12,7,2,1,9,14,30,-16
 Premier League,2026-27,Crystal Palace,13,7,2,1,10,15,32,-17
 Premier League,2026-27,Crystal Palace,14,8,2,2,10,18,35,-17
 Premier League,2026-27,Crystal Palace,15,11,3,2,10,20,36,-16
+Premier League,2026-27,Crystal Palace,16,12,3,3,10,22,38,-16
 Premier League,2026-27,Everton,1,3,1,0,0,2,0,2
 Premier League,2026-27,Everton,2,4,1,1,0,3,1,2
 Premier League,2026-27,Everton,3,5,1,2,0,5,3,2
@@ -257704,6 +257750,7 @@ Premier League,2026-27,Everton,12,17,4,5,3,13,15,-2
 Premier League,2026-27,Everton,13,17,4,5,4,14,17,-3
 Premier League,2026-27,Everton,14,18,4,6,4,16,19,-3
 Premier League,2026-27,Everton,15,18,4,6,5,17,21,-4
+Premier League,2026-27,Everton,16,18,4,6,6,18,23,-5
 Premier League,2026-27,Fulham,1,0,0,0,1,2,3,-1
 Premier League,2026-27,Fulham,2,0,0,0,2,2,4,-2
 Premier League,2026-27,Fulham,3,0,0,0,3,4,7,-3
@@ -257719,6 +257766,7 @@ Premier League,2026-27,Fulham,12,11,2,5,5,12,15,-3
 Premier League,2026-27,Fulham,13,12,2,6,5,13,16,-3
 Premier League,2026-27,Fulham,14,13,2,7,5,15,18,-3
 Premier League,2026-27,Fulham,15,13,2,7,6,15,20,-5
+Premier League,2026-27,Fulham,16,13,2,7,7,15,23,-8
 Premier League,2026-27,Hull,1,3,1,0,0,2,0,2
 Premier League,2026-27,Hull,2,6,2,0,0,3,0,3
 Premier League,2026-27,Hull,3,7,2,1,0,3,0,3
@@ -257734,6 +257782,7 @@ Premier League,2026-27,Hull,12,17,4,5,3,16,13,3
 Premier League,2026-27,Hull,13,18,4,6,3,17,14,3
 Premier League,2026-27,Hull,14,21,5,6,3,19,14,5
 Premier League,2026-27,Hull,15,24,6,6,3,21,14,7
+Premier League,2026-27,Hull,16,24,6,6,4,22,16,6
 Premier League,2026-27,Ipswich,1,3,1,0,0,2,1,1
 Premier League,2026-27,Ipswich,2,3,1,0,1,4,6,-2
 Premier League,2026-27,Ipswich,3,3,1,0,2,4,8,-4
@@ -257749,6 +257798,7 @@ Premier League,2026-27,Ipswich,12,12,3,3,6,17,24,-7
 Premier League,2026-27,Ipswich,13,12,3,3,7,17,26,-9
 Premier League,2026-27,Ipswich,14,12,3,3,8,18,28,-10
 Premier League,2026-27,Ipswich,15,12,3,3,9,18,31,-13
+Premier League,2026-27,Ipswich,16,12,3,3,10,18,35,-17
 Premier League,2026-27,Leeds,1,3,1,0,0,1,0,1
 Premier League,2026-27,Leeds,2,4,1,1,0,2,1,1
 Premier League,2026-27,Leeds,3,5,1,2,0,3,2,1
@@ -257764,6 +257814,7 @@ Premier League,2026-27,Leeds,12,20,5,5,2,17,9,8
 Premier League,2026-27,Leeds,13,20,5,5,3,17,11,6
 Premier League,2026-27,Leeds,14,23,6,5,3,19,12,7
 Premier League,2026-27,Leeds,15,24,6,6,3,19,12,7
+Premier League,2026-27,Leeds,16,27,7,6,3,22,12,10
 Premier League,2026-27,Liverpool,1,1,0,1,0,2,2,0
 Premier League,2026-27,Liverpool,2,2,0,2,0,4,4,0
 Premier League,2026-27,Liverpool,3,5,1,2,0,6,4,2
@@ -257779,6 +257830,7 @@ Premier League,2026-27,Liverpool,12,22,6,4,2,19,11,8
 Premier League,2026-27,Liverpool,13,25,7,4,2,21,12,9
 Premier League,2026-27,Liverpool,14,25,7,4,3,21,15,6
 Premier League,2026-27,Liverpool,15,26,7,5,3,21,15,6
+Premier League,2026-27,Liverpool,16,29,8,5,3,23,16,7
 Premier League,2026-27,Man City,1,3,1,0,0,2,1,1
 Premier League,2026-27,Man City,2,6,2,0,0,6,2,4
 Premier League,2026-27,Man City,3,9,3,0,0,7,2,5
@@ -257794,6 +257846,7 @@ Premier League,2026-27,Man City,12,23,7,2,3,24,16,8
 Premier League,2026-27,Man City,13,26,8,2,3,26,16,10
 Premier League,2026-27,Man City,14,27,8,3,3,27,17,10
 Premier League,2026-27,Man City,15,28,8,4,3,30,20,10
+Premier League,2026-27,Man City,16,31,9,4,3,32,21,11
 Premier League,2026-27,Man United,1,0,0,0,1,0,2,-2
 Premier League,2026-27,Man United,2,3,1,0,1,5,4,1
 Premier League,2026-27,Man United,3,4,1,1,1,7,6,1
@@ -257809,6 +257862,7 @@ Premier League,2026-27,Man United,12,8,1,5,6,14,27,-13
 Premier League,2026-27,Man United,13,8,1,5,7,15,29,-14
 Premier League,2026-27,Man United,14,11,2,5,7,18,30,-12
 Premier League,2026-27,Man United,15,11,2,5,8,19,32,-13
+Premier League,2026-27,Man United,16,11,2,5,9,21,35,-14
 Premier League,2026-27,Newcastle,1,1,0,1,0,2,2,0
 Premier League,2026-27,Newcastle,2,4,1,1,0,4,2,2
 Premier League,2026-27,Newcastle,3,5,1,2,0,6,4,2
@@ -257824,6 +257878,7 @@ Premier League,2026-27,Newcastle,12,16,4,4,4,16,18,-2
 Premier League,2026-27,Newcastle,13,19,5,4,4,18,19,-1
 Premier League,2026-27,Newcastle,14,19,5,4,5,18,20,-2
 Premier League,2026-27,Newcastle,15,22,6,4,5,21,20,1
+Premier League,2026-27,Newcastle,16,25,7,4,5,25,21,4
 Premier League,2026-27,Nott'm Forest,1,0,0,0,1,0,1,-1
 Premier League,2026-27,Nott'm Forest,2,1,0,1,1,2,3,-1
 Premier League,2026-27,Nott'm Forest,3,2,0,2,1,2,3,-1
@@ -257839,6 +257894,7 @@ Premier League,2026-27,Nott'm Forest,12,12,3,3,6,12,17,-5
 Premier League,2026-27,Nott'm Forest,13,13,3,4,6,13,18,-5
 Premier League,2026-27,Nott'm Forest,14,14,3,5,6,13,18,-5
 Premier League,2026-27,Nott'm Forest,15,15,3,6,6,15,20,-5
+Premier League,2026-27,Nott'm Forest,16,18,4,6,6,17,21,-4
 Premier League,2026-27,Sunderland,1,0,0,0,1,1,2,-1
 Premier League,2026-27,Sunderland,2,3,1,0,1,2,2,0
 Premier League,2026-27,Sunderland,3,4,1,1,1,3,3,0
@@ -257854,6 +257910,7 @@ Premier League,2026-27,Sunderland,12,9,2,3,7,8,19,-11
 Premier League,2026-27,Sunderland,13,9,2,3,8,9,21,-12
 Premier League,2026-27,Sunderland,14,12,3,3,8,10,21,-11
 Premier League,2026-27,Sunderland,15,13,3,4,8,12,23,-11
+Premier League,2026-27,Sunderland,16,14,3,5,8,14,25,-11
 Premier League,2026-27,Tottenham,1,0,0,0,1,0,3,-3
 Premier League,2026-27,Tottenham,2,0,0,0,2,0,5,-5
 Premier League,2026-27,Tottenham,3,1,0,1,2,0,5,-5
@@ -257869,6 +257926,7 @@ Premier League,2026-27,Tottenham,12,18,5,3,4,14,11,3
 Premier League,2026-27,Tottenham,13,19,5,4,4,15,12,3
 Premier League,2026-27,Tottenham,14,20,5,5,4,16,13,3
 Premier League,2026-27,Tottenham,15,20,5,5,5,16,15,1
+Premier League,2026-27,Tottenham,16,20,5,5,6,17,17,0
 Serie A,1929-30,Bologna,1,0,0,0,1,0,3,-3
 Serie A,1929-30,Bologna,2,1,0,1,1,2,5,-3
 Serie A,1929-30,Bologna,3,1,0,1,2,3,7,-4
@@ -316292,6 +316350,7 @@ Serie A,2026-27,Atalanta,12,15,4,3,5,21,24,-3
 Serie A,2026-27,Atalanta,13,18,5,3,5,23,25,-2
 Serie A,2026-27,Atalanta,14,19,5,4,5,25,27,-2
 Serie A,2026-27,Atalanta,15,22,6,4,5,28,27,1
+Serie A,2026-27,Atalanta,16,23,6,5,5,30,29,1
 Serie A,2026-27,Bologna,1,0,0,0,1,0,1,-1
 Serie A,2026-27,Bologna,2,0,0,0,2,0,2,-2
 Serie A,2026-27,Bologna,3,1,0,1,2,2,4,-2
@@ -316307,6 +316366,7 @@ Serie A,2026-27,Bologna,12,18,5,3,4,17,15,2
 Serie A,2026-27,Bologna,13,19,5,4,4,17,15,2
 Serie A,2026-27,Bologna,14,22,6,4,4,18,15,3
 Serie A,2026-27,Bologna,15,22,6,4,5,19,17,2
+Serie A,2026-27,Bologna,16,25,7,4,5,22,18,4
 Serie A,2026-27,Cagliari,1,3,1,0,0,1,0,1
 Serie A,2026-27,Cagliari,2,3,1,0,1,1,1,0
 Serie A,2026-27,Cagliari,3,6,2,0,1,2,1,1
@@ -316322,6 +316382,7 @@ Serie A,2026-27,Cagliari,12,16,5,1,6,10,17,-7
 Serie A,2026-27,Cagliari,13,16,5,1,7,10,18,-8
 Serie A,2026-27,Cagliari,14,16,5,1,8,11,21,-10
 Serie A,2026-27,Cagliari,15,17,5,2,8,11,21,-10
+Serie A,2026-27,Cagliari,16,17,5,2,9,11,22,-11
 Serie A,2026-27,Como,1,1,0,1,0,1,1,0
 Serie A,2026-27,Como,2,4,1,1,0,3,2,1
 Serie A,2026-27,Como,3,7,2,1,0,7,3,4
@@ -316337,6 +316398,7 @@ Serie A,2026-27,Como,12,26,8,2,2,20,10,10
 Serie A,2026-27,Como,13,29,9,2,2,23,10,13
 Serie A,2026-27,Como,14,29,9,2,3,23,12,11
 Serie A,2026-27,Como,15,32,10,2,3,25,13,12
+Serie A,2026-27,Como,16,33,10,3,3,26,14,12
 Serie A,2026-27,Fiorentina,1,0,0,0,1,0,4,-4
 Serie A,2026-27,Fiorentina,2,0,0,0,2,0,7,-7
 Serie A,2026-27,Fiorentina,3,0,0,0,3,1,9,-8
@@ -316352,6 +316414,7 @@ Serie A,2026-27,Fiorentina,12,9,2,3,7,17,28,-11
 Serie A,2026-27,Fiorentina,13,9,2,3,8,17,29,-12
 Serie A,2026-27,Fiorentina,14,12,3,3,8,20,30,-10
 Serie A,2026-27,Fiorentina,15,12,3,3,9,20,31,-11
+Serie A,2026-27,Fiorentina,16,12,3,3,10,21,34,-13
 Serie A,2026-27,Frosinone,1,0,0,0,1,0,1,-1
 Serie A,2026-27,Frosinone,2,3,1,0,1,3,1,2
 Serie A,2026-27,Frosinone,3,6,2,0,1,6,3,3
@@ -316367,6 +316430,7 @@ Serie A,2026-27,Frosinone,12,20,6,2,4,25,20,5
 Serie A,2026-27,Frosinone,13,23,7,2,4,28,20,8
 Serie A,2026-27,Frosinone,14,24,7,3,4,32,24,8
 Serie A,2026-27,Frosinone,15,27,8,3,4,35,26,9
+Serie A,2026-27,Frosinone,16,27,8,3,5,37,32,5
 Serie A,2026-27,Genoa,1,0,0,0,1,0,2,-2
 Serie A,2026-27,Genoa,2,0,0,0,2,0,3,-3
 Serie A,2026-27,Genoa,3,0,0,0,3,1,7,-6
@@ -316382,6 +316446,7 @@ Serie A,2026-27,Genoa,12,16,5,1,6,13,16,-3
 Serie A,2026-27,Genoa,13,16,5,1,7,13,20,-7
 Serie A,2026-27,Genoa,14,17,5,2,7,15,22,-7
 Serie A,2026-27,Genoa,15,17,5,2,8,15,25,-10
+Serie A,2026-27,Genoa,16,17,5,2,9,15,27,-12
 Serie A,2026-27,Inter,1,3,1,0,0,4,1,3
 Serie A,2026-27,Inter,2,6,2,0,0,5,1,4
 Serie A,2026-27,Inter,3,9,3,0,0,8,3,5
@@ -316397,6 +316462,7 @@ Serie A,2026-27,Inter,12,29,9,2,1,32,17,15
 Serie A,2026-27,Inter,13,32,10,2,1,36,17,19
 Serie A,2026-27,Inter,14,33,10,3,1,40,21,19
 Serie A,2026-27,Inter,15,34,10,4,1,43,24,19
+Serie A,2026-27,Inter,16,37,11,4,1,48,25,23
 Serie A,2026-27,Juventus,1,3,1,0,0,1,0,1
 Serie A,2026-27,Juventus,2,6,2,0,0,3,0,3
 Serie A,2026-27,Juventus,3,7,2,1,0,4,1,3
@@ -316412,6 +316478,7 @@ Serie A,2026-27,Juventus,12,21,6,3,3,19,12,7
 Serie A,2026-27,Juventus,13,21,6,3,4,19,15,4
 Serie A,2026-27,Juventus,14,24,7,3,4,23,15,8
 Serie A,2026-27,Juventus,15,24,7,3,5,24,17,7
+Serie A,2026-27,Juventus,16,27,8,3,5,27,17,10
 Serie A,2026-27,Lazio,1,3,1,0,0,1,0,1
 Serie A,2026-27,Lazio,2,6,2,0,0,2,0,2
 Serie A,2026-27,Lazio,3,9,3,0,0,4,1,3
@@ -316427,6 +316494,7 @@ Serie A,2026-27,Lazio,12,32,10,2,0,28,9,19
 Serie A,2026-27,Lazio,13,35,11,2,0,30,10,20
 Serie A,2026-27,Lazio,14,36,11,3,0,32,12,20
 Serie A,2026-27,Lazio,15,39,12,3,0,34,13,21
+Serie A,2026-27,Lazio,16,42,13,3,0,40,15,25
 Serie A,2026-27,Lecce,1,3,1,0,0,2,0,2
 Serie A,2026-27,Lecce,2,3,1,0,1,2,4,-2
 Serie A,2026-27,Lecce,3,3,1,0,2,2,5,-3
@@ -316442,6 +316510,7 @@ Serie A,2026-27,Lecce,12,10,3,1,8,12,25,-13
 Serie A,2026-27,Lecce,13,10,3,1,9,13,27,-14
 Serie A,2026-27,Lecce,14,13,4,1,9,14,27,-13
 Serie A,2026-27,Lecce,15,13,4,1,10,14,28,-14
+Serie A,2026-27,Lecce,16,13,4,1,11,15,33,-18
 Serie A,2026-27,Milan,1,3,1,0,0,2,1,1
 Serie A,2026-27,Milan,2,6,2,0,0,4,1,3
 Serie A,2026-27,Milan,3,7,2,1,0,5,2,3
@@ -316457,6 +316526,7 @@ Serie A,2026-27,Milan,12,27,8,3,1,28,14,14
 Serie A,2026-27,Milan,13,30,9,3,1,29,14,15
 Serie A,2026-27,Milan,14,33,10,3,1,30,14,16
 Serie A,2026-27,Milan,15,34,10,4,1,31,15,16
+Serie A,2026-27,Milan,16,35,10,5,1,32,16,16
 Serie A,2026-27,Monza,1,0,0,0,1,1,4,-3
 Serie A,2026-27,Monza,2,0,0,0,2,3,7,-4
 Serie A,2026-27,Monza,3,1,0,1,2,4,8,-4
@@ -316472,6 +316542,7 @@ Serie A,2026-27,Monza,12,10,3,1,8,20,25,-5
 Serie A,2026-27,Monza,13,10,3,1,9,20,29,-9
 Serie A,2026-27,Monza,14,13,4,1,9,22,29,-7
 Serie A,2026-27,Monza,15,16,5,1,9,24,30,-6
+Serie A,2026-27,Monza,16,19,6,1,9,26,31,-5
 Serie A,2026-27,Napoli,1,3,1,0,0,2,0,2
 Serie A,2026-27,Napoli,2,3,1,0,1,3,2,1
 Serie A,2026-27,Napoli,3,3,1,0,2,5,5,0
@@ -316487,6 +316558,7 @@ Serie A,2026-27,Napoli,12,18,5,3,4,19,14,5
 Serie A,2026-27,Napoli,13,19,5,4,4,19,14,5
 Serie A,2026-27,Napoli,14,19,5,4,5,19,15,4
 Serie A,2026-27,Napoli,15,20,5,5,5,20,16,4
+Serie A,2026-27,Napoli,16,21,5,6,5,22,18,4
 Serie A,2026-27,Parma,1,0,0,0,1,0,1,-1
 Serie A,2026-27,Parma,2,0,0,0,2,0,3,-3
 Serie A,2026-27,Parma,3,1,0,1,2,1,4,-3
@@ -316502,6 +316574,7 @@ Serie A,2026-27,Parma,12,8,2,2,8,10,22,-12
 Serie A,2026-27,Parma,13,8,2,2,9,10,25,-15
 Serie A,2026-27,Parma,14,8,2,2,10,10,26,-16
 Serie A,2026-27,Parma,15,11,3,2,10,11,26,-15
+Serie A,2026-27,Parma,16,11,3,2,11,12,30,-18
 Serie A,2026-27,Roma,1,3,1,0,0,4,0,4
 Serie A,2026-27,Roma,2,6,2,0,0,8,0,8
 Serie A,2026-27,Roma,3,9,3,0,0,10,1,9
@@ -316517,6 +316590,7 @@ Serie A,2026-27,Roma,12,30,9,3,0,36,11,25
 Serie A,2026-27,Roma,13,33,10,3,0,40,11,29
 Serie A,2026-27,Roma,14,33,10,3,1,40,12,28
 Serie A,2026-27,Roma,15,33,10,3,2,41,14,27
+Serie A,2026-27,Roma,16,33,10,3,3,41,17,24
 Serie A,2026-27,Sassuolo,1,0,0,0,1,1,2,-1
 Serie A,2026-27,Sassuolo,2,3,1,0,1,3,3,0
 Serie A,2026-27,Sassuolo,3,4,1,1,1,5,5,0
@@ -316532,6 +316606,7 @@ Serie A,2026-27,Sassuolo,12,8,2,2,8,16,31,-15
 Serie A,2026-27,Sassuolo,13,9,2,3,8,16,31,-15
 Serie A,2026-27,Sassuolo,14,9,2,3,9,17,33,-16
 Serie A,2026-27,Sassuolo,15,12,3,3,9,18,33,-15
+Serie A,2026-27,Sassuolo,16,15,4,3,9,22,34,-12
 Serie A,2026-27,Torino,1,0,0,0,1,1,2,-1
 Serie A,2026-27,Torino,2,0,0,0,2,2,4,-2
 Serie A,2026-27,Torino,3,3,1,0,2,4,5,-1
@@ -316547,6 +316622,7 @@ Serie A,2026-27,Torino,12,14,4,2,6,15,18,-3
 Serie A,2026-27,Torino,13,14,4,2,7,16,20,-4
 Serie A,2026-27,Torino,14,15,4,3,7,18,22,-4
 Serie A,2026-27,Torino,15,16,4,4,7,21,25,-4
+Serie A,2026-27,Torino,16,19,5,4,7,22,25,-3
 Serie A,2026-27,Udinese,1,1,0,1,0,1,1,0
 Serie A,2026-27,Udinese,2,4,1,1,0,4,3,1
 Serie A,2026-27,Udinese,3,4,1,1,1,5,5,0
@@ -316562,6 +316638,7 @@ Serie A,2026-27,Udinese,12,6,1,3,8,13,26,-13
 Serie A,2026-27,Udinese,13,9,2,3,8,14,26,-12
 Serie A,2026-27,Udinese,14,9,2,3,9,14,30,-16
 Serie A,2026-27,Udinese,15,9,2,3,10,16,33,-17
+Serie A,2026-27,Udinese,16,12,3,3,10,18,33,-15
 Serie A,2026-27,Venezia,1,0,0,0,1,0,2,-2
 Serie A,2026-27,Venezia,2,0,0,0,2,0,4,-4
 Serie A,2026-27,Venezia,3,0,0,0,3,2,7,-5
@@ -316577,3 +316654,4 @@ Serie A,2026-27,Venezia,12,6,2,0,10,8,25,-17
 Serie A,2026-27,Venezia,13,7,2,1,10,8,25,-17
 Serie A,2026-27,Venezia,14,10,3,1,10,10,26,-16
 Serie A,2026-27,Venezia,15,11,3,2,10,10,26,-16
+Serie A,2026-27,Venezia,16,11,3,2,11,11,28,-17
