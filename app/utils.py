@@ -118,8 +118,20 @@ def load_json(name: str) -> dict:
 
 
 def sort_leagues(leagues) -> list[str]:
-    """Sort league names with La Liga always first."""
-    return sorted(leagues, key=lambda x: (x != "La Liga", x))
+    """Sort league names with La Liga always first, following club_names.LEAGUE_ORDER."""
+    return club_names.sort_leagues(leagues)
+
+
+def calendar_season_note(leagues) -> None:
+    """Explain how calendar-year seasons are labelled when such a league is in view."""
+    if isinstance(leagues, str):
+        leagues = [leagues]
+    hit = [lg for lg in sort_leagues(leagues or []) if lg in club_names.CALENDAR_YEAR_LEAGUES]
+    if hit:
+        st.caption(
+            f"ℹ️ {', '.join(hit)} plays a calendar-year season. Its seasons are shown under the "
+            "YYYY-YY label that starts in the same year (the 2026 season appears as 2026-27)."
+        )
 
 
 def table_height(n_rows: int, max_rows: int = 30) -> int:
@@ -190,7 +202,7 @@ def add_crest_and_link_columns(
 
     - league_col_or_val may be either a column name present in df or a constant league string.
     - Supports both canonical league names (La Liga) and Transfermarkt labels (LaLiga).
-    - Non-Top-5 clubs receive None for crest/profile link rather than broken URLs.
+    - Clubs from uncovered leagues receive None for crest/profile link rather than broken URLs.
     """
     out = df.copy()
     has_league_col = league_col_or_val in out.columns

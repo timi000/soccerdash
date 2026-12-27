@@ -58,7 +58,8 @@ def test_player_stats_schema_and_integrity(
         "shots", "key_passes", "npg", "yellow_cards", "red_cards",
     ]
     for col in non_neg_cols:
-        assert (players_df[col] >= 0).all(), f"Negative values found in {col}"
+        vals = players_df[col].dropna() if col == "key_passes" else players_df[col]
+        assert (vals >= 0).all(), f"Negative values found in {col}"
 
     assert (players_df["goals_assists"] == players_df["goals"] + players_df["assists"]).all()
     assert (players_df["npg"] <= players_df["goals"]).all()

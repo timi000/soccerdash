@@ -1,7 +1,7 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import PROCESSED, data_gap, eur_m, page_header
+from utils import PROCESSED, data_gap, eur_m, page_header, sort_leagues
 
 page_header("📺 TV rights over time", "Domestic league TV money paid to each club, by season (seasons labelled start-end, e.g. 2024-25)")
 
@@ -17,7 +17,7 @@ SOURCES = {"user_csv": "user's CSV (club_tv_money backup)", "laliga": "LaLiga di
            "fernsehgelder": "fernsehgelder.de"}
 tv["source_label"] = tv.source.map(SOURCES).fillna(tv.source)
 
-leagues = sorted(tv.league.unique(), key=lambda x: (x != "La Liga", x))
+leagues = sort_leagues(tv.league.unique())
 league = st.selectbox("League", leagues, index=0, key="tv_league")
 lg = tv[tv.league == league]
 if league == "Eredivisie":

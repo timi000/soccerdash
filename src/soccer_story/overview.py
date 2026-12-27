@@ -6,10 +6,10 @@ import pandas as pd
 from soccer_story import entertainment as ent
 from soccer_story import matchday_tables as mdt
 from soccer_story import most_improved as mi
+from soccer_story.club_names import sort_leagues as _sort_leagues
 
-
-def _sort_leagues(leagues) -> list[str]:
-    return sorted(leagues, key=lambda x: (x != "La Liga", x))
+# Number of clubs in the relegation zone for leagues that differ from the default of three.
+RELEGATION_SLOTS = {"Brasileirão Série A": 4}
 
 
 def upcoming_matchday_fixtures(
@@ -56,7 +56,7 @@ def biggest_movers_snapshot(
     season: str = "2026-27",
     top_n: int = 5,
 ) -> tuple[pd.DataFrame, pd.DataFrame, int]:
-    """Return (top_risers, top_fallers, matchday) across all 5 leagues for season vs prior season."""
+    """Return (top_risers, top_fallers, matchday) across all leagues for season vs prior season."""
     leagues = _sort_leagues(matches["league"].dropna().unique().tolist())
     max_mds = [
         mdt.max_matchday(matches, lg, season, official_fixtures)
@@ -85,7 +85,11 @@ def tightest_races_snapshot(
     pbm: pd.DataFrame,
     season: str = "2026-27",
 ) -> dict:
-    """Compute title & relegation gaps plus 2026-27 Entertainment Index across all 5 leagues."""
+    """Compute title & relegation gaps plus 2026-27 Entertainment Index across all leagues.
+
+    Leagues whose season is already complete stay in races_df but are skipped for the
+    "right now" headline races while other leagues are still in progress.
+    """
     cur = tables[tables["season"].astype(str) == season].copy()
     leagues = _sort_leagues(cur["league"].dropna().unique().tolist())
 
@@ -102,6 +106,7 @@ def tightest_races_snapshot(
         ent_scores = {}
 
     rows = []
+    completed: list[str] = []
     for lg in leagues:
         sub = cur[cur["league"] == lg].sort_values("position").reset_index(drop=True)
         if len(sub) < 2:
@@ -111,6 +116,10 @@ def tightest_races_snapshot(
         title_gap = int(r1["pts"]) - int(r2["pts"])
 
         safe_pos = 17 if n_teams >= 20 else max(n_teams - 3, 2)
+        if lg in RELEGATION_SLOTS:
+            safe_pos = max(n_teams - RELEGATION_SLOTS[lg], 2)
+        if "played" in sub.columns and int(sub["played"].min()) >= 2 * (n_teams - 1):
+            completed.append(lg)
         rel_pos = safe_pos + 1
         safe_row = sub[sub["position"] == safe_pos]
         rel_row = sub[sub["position"] == rel_pos]
@@ -137,10 +146,13 @@ def tightest_races_snapshot(
     tightest_relegation = None
     most_entertaining = None
     if not races_df.empty:
-        tightest_title = races_df.sort_values(["Title Gap", "League"]).iloc[0].to_dict()
-        rel_valid = races_df.dropna(subset=["Relegation Gap"])
+        live = races_df[~races_df["League"].isin(completed)]
+        if live.empty:
+            live = races_df
+        tightest_title = live.sort_values("Title Gap", kind="stable").iloc[0].to_dict()
+        rel_valid = live.dropna(subset=["Relegation Gap"])
         if not rel_valid.empty:
-            tightest_relegation = rel_valid.sort_values(["Relegation Gap", "League"]).iloc[0].to_dict()
+            tightest_relegation = rel_valid.sort_values("Relegation Gap", kind="stable").iloc[0].to_dict()
         ent_valid = races_df.dropna(subset=["Entertainment (0–100)"])
         if not ent_valid.empty:
             most_entertaining = ent_valid.sort_values("Entertainment (0–100)", ascending=False).iloc[0].to_dict()
@@ -150,4 +162,5 @@ def tightest_races_snapshot(
         "tightest_title": tightest_title,
         "tightest_relegation": tightest_relegation,
         "most_entertaining": most_entertaining,
+        "completed_leagues": completed,
     }

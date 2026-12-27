@@ -12,7 +12,7 @@ def join_transfers_and_tables(
     league_tables: pd.DataFrame,
     completed_only: bool = True,
 ) -> tuple[pd.DataFrame, dict[str, int]]:
-    """Join top-5 league transfer spending with league_tables.csv and add rolling 3-year metrics.
+    """Join league transfer spending with league_tables.csv and add rolling 3-year metrics.
 
     Returns (joined_df, match_stats) where match_stats reports total transfer rows in
     overlapping league-seasons and how many matched cleanly.

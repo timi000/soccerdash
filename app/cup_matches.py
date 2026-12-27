@@ -19,10 +19,10 @@ if not (PROCESSED / "cup_matches.csv").exists():
 cup_df = load("cup_matches.csv")
 crests = load_json("club_crests.json")
 
-# Flat crest lookup across all 5 top leagues for cup fixtures
+# Flat crest lookup across the European leagues for cup fixtures
 _ALL_CRESTS: dict[str, str] = {}
-for _lg_map in (crests or {}).values():
-    if isinstance(_lg_map, dict):
+for _lg_name, _lg_map in (crests or {}).items():
+    if isinstance(_lg_map, dict) and _lg_name not in club_names.CALENDAR_YEAR_LEAGUES:
         for _team, _url in _lg_map.items():
             _ALL_CRESTS.setdefault(_team, _url)
 _CREST_MATCHER = club_names.build_team_matcher(_ALL_CRESTS.keys()) if _ALL_CRESTS else None

@@ -1,7 +1,7 @@
 """League table by matchday (Overall, Home, Away, 8-game Form) across all seasons."""
 import pandas as pd
 import streamlit as st
-from utils import add_crest_and_link_columns, data_gap, load, load_json, page_header, sort_leagues, table_height
+from utils import add_crest_and_link_columns, calendar_season_note, data_gap, load, load_json, page_header, sort_leagues, table_height
 
 from soccer_story import matchday_tables as mdt
 
@@ -55,6 +55,7 @@ matchday = c3.selectbox(
     help="Uses each club's first N league matches of the season (matching Performance after matchday), so Home P + Away P = Overall P.",
 )
 
+calendar_season_note(league)
 overall, home, away = _cached_tables(league, season, matchday)
 form8 = _cached_form(league, season, matchday, window=8)
 

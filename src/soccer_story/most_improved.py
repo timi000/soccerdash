@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import pandas as pd
 
+from soccer_story.club_names import sort_leagues
 from soccer_story.matchday_tables import tables_at_matchday
 
 
@@ -21,8 +22,10 @@ def completed_seasons(league_tables: pd.DataFrame, league: str | None = None) ->
     stats = sub.groupby(["league", "season"]).agg(
         n_teams=("team", "nunique"), max_played=("played", "max")
     ).reset_index()
-    full = stats[stats["max_played"] >= 0.6 * (2 * (stats["n_teams"] - 1))]
-    return sorted(full["season"].unique().tolist(), reverse=True)
+    done = stats["max_played"] >= 0.6 * (2 * (stats["n_teams"] - 1))
+    # Across leagues, a season counts as completed only once every league in it is done.
+    by_season = done.groupby(stats["season"]).all()
+    return sorted(by_season[by_season].index.tolist(), reverse=True)
 
 
 def same_matchday_yoy(
@@ -36,7 +39,7 @@ def same_matchday_yoy(
     """
     prev_s = previous_season(season)
     leagues = (
-        sorted(matches["league"].dropna().unique().tolist(), key=lambda x: (x != "La Liga", x))
+        sort_leagues(matches["league"].dropna().unique().tolist())
         if (not league or league == "All leagues")
         else [league]
     )
@@ -113,7 +116,7 @@ def full_season_yoy(
     """Compare final standings of `season` vs `previous_season(season)`."""
     prev_s = previous_season(season)
     leagues = (
-        sorted(league_tables["league"].dropna().unique().tolist(), key=lambda x: (x != "La Liga", x))
+        sort_leagues(league_tables["league"].dropna().unique().tolist())
         if (not league or league == "All leagues")
         else [league]
     )

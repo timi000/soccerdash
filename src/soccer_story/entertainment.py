@@ -1,4 +1,4 @@
-"""Fine-tuned 12-factor Entertainment Index for top-5 European leagues."""
+"""Fine-tuned 12-factor Entertainment Index across league seasons."""
 from __future__ import annotations
 
 from dataclasses import dataclass

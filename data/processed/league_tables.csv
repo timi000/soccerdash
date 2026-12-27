@@ -1,4 +1,304 @@
 league,season,position,team,played,w,d,l,gf,ga,gd,pts
+Brasileirão Série A,2012-13,1,Fluminense,38,22,11,5,61,33,28,77
+Brasileirão Série A,2012-13,2,Atlético Mineiro,38,20,12,6,64,37,27,72
+Brasileirão Série A,2012-13,3,Grêmio,38,20,11,7,56,33,23,71
+Brasileirão Série A,2012-13,4,São Paulo,38,20,6,12,59,37,22,66
+Brasileirão Série A,2012-13,5,Vasco da Gama,38,16,10,12,45,44,1,58
+Brasileirão Série A,2012-13,6,Corinthians,38,15,12,11,51,39,12,57
+Brasileirão Série A,2012-13,7,Botafogo,38,15,10,13,60,50,10,55
+Brasileirão Série A,2012-13,8,Santos,38,13,14,11,50,44,6,53
+Brasileirão Série A,2012-13,9,Internacional,38,13,13,12,44,40,4,52
+Brasileirão Série A,2012-13,10,Cruzeiro,38,15,7,16,47,51,-4,52
+Brasileirão Série A,2012-13,11,Flamengo,38,12,14,12,39,46,-7,50
+Brasileirão Série A,2012-13,12,Náutico,38,14,7,17,44,51,-7,49
+Brasileirão Série A,2012-13,13,Coritiba,38,14,6,18,53,60,-7,48
+Brasileirão Série A,2012-13,14,Ponte Preta,38,12,12,14,37,44,-7,48
+Brasileirão Série A,2012-13,15,Bahia,38,11,14,13,37,41,-4,47
+Brasileirão Série A,2012-13,16,Portuguesa,38,10,15,13,39,41,-2,45
+Brasileirão Série A,2012-13,17,Sport Recife,38,10,11,17,39,56,-17,41
+Brasileirão Série A,2012-13,18,Palmeiras,38,9,7,22,39,54,-15,34
+Brasileirão Série A,2012-13,19,Atlético Goianiense,38,7,9,22,37,67,-30,30
+Brasileirão Série A,2012-13,20,Figueirense,38,7,9,22,39,72,-33,30
+Brasileirão Série A,2013-14,1,Cruzeiro,38,23,7,8,77,37,40,76
+Brasileirão Série A,2013-14,2,Grêmio,38,18,11,9,42,35,7,65
+Brasileirão Série A,2013-14,3,Athletico Paranaense,38,18,10,10,65,49,16,64
+Brasileirão Série A,2013-14,4,Botafogo,38,17,10,11,55,41,14,61
+Brasileirão Série A,2013-14,5,Vitória,38,16,11,11,59,53,6,59
+Brasileirão Série A,2013-14,6,Goiás,38,16,11,11,48,44,4,59
+Brasileirão Série A,2013-14,7,Santos,38,15,12,11,51,38,13,57
+Brasileirão Série A,2013-14,8,Atlético Mineiro,38,15,12,11,49,38,11,57
+Brasileirão Série A,2013-14,9,Corinthians,38,11,17,10,27,22,5,50
+Brasileirão Série A,2013-14,10,São Paulo,38,14,8,16,39,40,-1,50
+Brasileirão Série A,2013-14,11,Flamengo,38,12,13,13,43,46,-3,49
+Brasileirão Série A,2013-14,12,Portuguesa,38,12,12,14,50,46,4,48
+Brasileirão Série A,2013-14,13,Internacional,38,11,15,12,51,52,-1,48
+Brasileirão Série A,2013-14,14,Coritiba,38,12,12,14,42,45,-3,48
+Brasileirão Série A,2013-14,15,Bahia,38,12,12,14,37,45,-8,48
+Brasileirão Série A,2013-14,16,Fluminense,38,12,10,16,43,47,-4,46
+Brasileirão Série A,2013-14,17,Criciúma,38,13,7,18,49,63,-14,46
+Brasileirão Série A,2013-14,18,Vasco da Gama,38,11,11,16,50,61,-11,44
+Brasileirão Série A,2013-14,19,Ponte Preta,38,9,10,19,37,55,-18,37
+Brasileirão Série A,2013-14,20,Náutico,38,5,5,28,22,79,-57,20
+Brasileirão Série A,2014-15,1,Cruzeiro,38,24,8,6,67,38,29,80
+Brasileirão Série A,2014-15,2,São Paulo,38,20,10,8,59,40,19,70
+Brasileirão Série A,2014-15,3,Corinthians,38,19,12,7,49,31,18,69
+Brasileirão Série A,2014-15,4,Internacional,38,21,6,11,53,41,12,69
+Brasileirão Série A,2014-15,5,Atlético Mineiro,38,17,11,10,51,38,13,62
+Brasileirão Série A,2014-15,6,Fluminense,38,17,10,11,61,42,19,61
+Brasileirão Série A,2014-15,7,Grêmio,38,17,10,11,36,24,12,61
+Brasileirão Série A,2014-15,8,Athletico Paranaense,38,15,9,14,43,42,1,54
+Brasileirão Série A,2014-15,9,Santos,38,15,8,15,42,35,7,53
+Brasileirão Série A,2014-15,10,Flamengo,38,14,10,14,46,47,-1,52
+Brasileirão Série A,2014-15,11,Sport Recife,38,14,10,14,36,46,-10,52
+Brasileirão Série A,2014-15,12,Goiás,38,13,8,17,38,40,-2,47
+Brasileirão Série A,2014-15,13,Coritiba,38,12,11,15,42,45,-3,47
+Brasileirão Série A,2014-15,14,Figueirense,38,13,8,17,37,47,-10,47
+Brasileirão Série A,2014-15,15,Chapecoense,38,11,10,17,39,44,-5,43
+Brasileirão Série A,2014-15,16,Palmeiras,38,11,7,20,34,59,-25,40
+Brasileirão Série A,2014-15,17,Vitória,38,10,8,20,37,54,-17,38
+Brasileirão Série A,2014-15,18,Bahia,38,9,10,19,31,43,-12,37
+Brasileirão Série A,2014-15,19,Botafogo,38,9,7,22,31,48,-17,34
+Brasileirão Série A,2014-15,20,Criciúma,38,7,11,20,28,56,-28,32
+Brasileirão Série A,2015-16,1,Corinthians,38,24,9,5,71,31,40,81
+Brasileirão Série A,2015-16,2,Atlético Mineiro,38,21,6,11,65,47,18,69
+Brasileirão Série A,2015-16,3,Grêmio,38,20,8,10,52,32,20,68
+Brasileirão Série A,2015-16,4,São Paulo,38,18,8,12,53,47,6,62
+Brasileirão Série A,2015-16,5,Internacional,38,17,9,12,39,38,1,60
+Brasileirão Série A,2015-16,6,Sport Recife,38,15,14,9,53,38,15,59
+Brasileirão Série A,2015-16,7,Santos,38,16,10,12,59,41,18,58
+Brasileirão Série A,2015-16,8,Cruzeiro,38,15,10,13,44,35,9,55
+Brasileirão Série A,2015-16,9,Palmeiras,38,15,8,15,60,51,9,53
+Brasileirão Série A,2015-16,10,Ponte Preta,38,13,12,13,41,40,1,51
+Brasileirão Série A,2015-16,11,Athletico Paranaense,38,14,9,15,43,48,-5,51
+Brasileirão Série A,2015-16,12,Flamengo,38,15,4,19,45,53,-8,49
+Brasileirão Série A,2015-16,13,Fluminense,38,14,5,19,40,49,-9,47
+Brasileirão Série A,2015-16,14,Chapecoense,38,12,11,15,34,44,-10,47
+Brasileirão Série A,2015-16,15,Coritiba,38,11,11,16,31,42,-11,44
+Brasileirão Série A,2015-16,16,Figueirense,38,11,10,17,36,50,-14,43
+Brasileirão Série A,2015-16,17,Avaí,38,11,9,18,38,60,-22,42
+Brasileirão Série A,2015-16,18,Vasco da Gama,38,10,11,17,28,54,-26,41
+Brasileirão Série A,2015-16,19,Goiás,38,10,8,20,39,49,-10,38
+Brasileirão Série A,2015-16,20,Joinville,38,7,10,21,26,48,-22,31
+Brasileirão Série A,2016-17,1,Palmeiras,38,24,8,6,62,32,30,80
+Brasileirão Série A,2016-17,2,Santos,38,22,5,11,59,35,24,71
+Brasileirão Série A,2016-17,3,Flamengo,38,20,11,7,52,35,17,71
+Brasileirão Série A,2016-17,4,Atlético Mineiro,37,17,11,9,61,50,11,62
+Brasileirão Série A,2016-17,5,Botafogo,38,17,8,13,43,39,4,59
+Brasileirão Série A,2016-17,6,Athletico Paranaense,38,17,6,15,38,32,6,57
+Brasileirão Série A,2016-17,7,Corinthians,38,15,10,13,48,42,6,55
+Brasileirão Série A,2016-17,8,Grêmio,38,14,11,13,41,44,-3,53
+Brasileirão Série A,2016-17,9,Ponte Preta,38,15,8,15,48,52,-4,53
+Brasileirão Série A,2016-17,10,São Paulo,38,14,10,14,44,36,8,52
+Brasileirão Série A,2016-17,11,Chapecoense,37,13,13,11,49,53,-4,52
+Brasileirão Série A,2016-17,12,Cruzeiro,38,14,9,15,48,49,-1,51
+Brasileirão Série A,2016-17,13,Fluminense,38,13,11,14,45,45,0,50
+Brasileirão Série A,2016-17,14,Sport Recife,38,13,8,17,49,55,-6,47
+Brasileirão Série A,2016-17,15,Coritiba,38,11,13,14,41,42,-1,46
+Brasileirão Série A,2016-17,16,Vitória,38,12,9,17,51,53,-2,45
+Brasileirão Série A,2016-17,17,Internacional,38,11,10,17,35,41,-6,43
+Brasileirão Série A,2016-17,18,Figueirense,38,8,13,17,30,50,-20,37
+Brasileirão Série A,2016-17,19,Santa Cruz,38,8,7,23,45,69,-24,31
+Brasileirão Série A,2016-17,20,América Mineiro,38,7,7,24,23,58,-35,28
+Brasileirão Série A,2017-18,1,Corinthians,38,21,9,8,50,30,20,72
+Brasileirão Série A,2017-18,2,Palmeiras,38,19,6,13,61,45,16,63
+Brasileirão Série A,2017-18,3,Santos,38,17,12,9,42,32,10,63
+Brasileirão Série A,2017-18,4,Grêmio,38,18,8,12,55,36,19,62
+Brasileirão Série A,2017-18,5,Cruzeiro,38,15,12,11,47,39,8,57
+Brasileirão Série A,2017-18,6,Flamengo,38,15,11,12,49,38,11,56
+Brasileirão Série A,2017-18,7,Vasco da Gama,38,15,11,12,40,47,-7,56
+Brasileirão Série A,2017-18,8,Atlético Mineiro,38,14,12,12,52,49,3,54
+Brasileirão Série A,2017-18,9,Chapecoense,38,15,9,14,47,49,-2,54
+Brasileirão Série A,2017-18,10,Botafogo,38,14,11,13,45,42,3,53
+Brasileirão Série A,2017-18,11,Athletico Paranaense,38,14,9,15,45,43,2,51
+Brasileirão Série A,2017-18,12,Bahia,38,13,11,14,50,48,2,50
+Brasileirão Série A,2017-18,13,São Paulo,38,13,11,14,48,49,-1,50
+Brasileirão Série A,2017-18,14,Fluminense,38,11,14,13,50,53,-3,47
+Brasileirão Série A,2017-18,15,Sport Recife,38,12,9,17,46,58,-12,45
+Brasileirão Série A,2017-18,16,Vitória,38,11,10,17,50,58,-8,43
+Brasileirão Série A,2017-18,17,Coritiba,38,11,10,17,42,51,-9,43
+Brasileirão Série A,2017-18,18,Avaí,38,10,13,15,29,48,-19,43
+Brasileirão Série A,2017-18,19,Ponte Preta,38,10,9,19,37,52,-15,39
+Brasileirão Série A,2017-18,20,Atlético Goianiense,38,9,9,20,38,56,-18,36
+Brasileirão Série A,2018-19,1,Palmeiras,38,23,11,4,64,26,38,80
+Brasileirão Série A,2018-19,2,Flamengo,38,21,9,8,59,29,30,72
+Brasileirão Série A,2018-19,3,Internacional,38,19,12,7,51,29,22,69
+Brasileirão Série A,2018-19,4,Grêmio,38,18,12,8,48,27,21,66
+Brasileirão Série A,2018-19,5,São Paulo,38,16,15,7,46,34,12,63
+Brasileirão Série A,2018-19,6,Atlético Mineiro,38,17,8,13,56,43,13,59
+Brasileirão Série A,2018-19,7,Athletico Paranaense,38,16,9,13,54,37,17,57
+Brasileirão Série A,2018-19,8,Cruzeiro,38,14,11,13,34,34,0,53
+Brasileirão Série A,2018-19,9,Botafogo,38,13,12,13,38,46,-8,51
+Brasileirão Série A,2018-19,10,Santos,38,13,11,14,46,40,6,50
+Brasileirão Série A,2018-19,11,Bahia,38,12,12,14,39,41,-2,48
+Brasileirão Série A,2018-19,12,Fluminense,38,12,9,17,32,46,-14,45
+Brasileirão Série A,2018-19,13,Corinthians,38,11,11,16,34,35,-1,44
+Brasileirão Série A,2018-19,14,Ceará,38,10,14,14,32,38,-6,44
+Brasileirão Série A,2018-19,15,Chapecoense,38,11,11,16,34,50,-16,44
+Brasileirão Série A,2018-19,16,Vasco da Gama,38,10,13,15,41,48,-7,43
+Brasileirão Série A,2018-19,17,Sport Recife,38,11,9,18,35,57,-22,42
+Brasileirão Série A,2018-19,18,América Mineiro,38,10,10,18,30,47,-17,40
+Brasileirão Série A,2018-19,19,Vitória,38,9,10,19,36,63,-27,37
+Brasileirão Série A,2018-19,20,Paraná,38,4,11,23,18,57,-39,23
+Brasileirão Série A,2019-20,1,Flamengo,38,28,6,4,86,37,49,90
+Brasileirão Série A,2019-20,2,Palmeiras,38,21,11,6,61,32,29,74
+Brasileirão Série A,2019-20,3,Santos,38,22,8,8,60,33,27,74
+Brasileirão Série A,2019-20,4,Grêmio,38,19,8,11,64,39,25,65
+Brasileirão Série A,2019-20,5,Athletico Paranaense,38,18,10,10,51,32,19,64
+Brasileirão Série A,2019-20,6,São Paulo,38,17,12,9,39,30,9,63
+Brasileirão Série A,2019-20,7,Internacional,38,16,9,13,44,39,5,57
+Brasileirão Série A,2019-20,8,Corinthians,38,14,14,10,42,34,8,56
+Brasileirão Série A,2019-20,9,Fortaleza,38,15,8,15,50,49,1,53
+Brasileirão Série A,2019-20,10,Goiás,38,15,7,16,46,64,-18,52
+Brasileirão Série A,2019-20,11,Bahia,38,12,13,13,44,43,1,49
+Brasileirão Série A,2019-20,12,Vasco da Gama,38,12,13,13,39,45,-6,49
+Brasileirão Série A,2019-20,13,Atlético Mineiro,38,13,9,16,45,49,-4,48
+Brasileirão Série A,2019-20,14,Fluminense,38,12,10,16,38,46,-8,46
+Brasileirão Série A,2019-20,15,Botafogo,38,13,4,21,31,45,-14,43
+Brasileirão Série A,2019-20,16,Ceará,38,10,9,19,36,41,-5,39
+Brasileirão Série A,2019-20,17,Cruzeiro,38,7,15,16,27,46,-19,36
+Brasileirão Série A,2019-20,18,Chapecoense,38,7,11,20,31,52,-21,32
+Brasileirão Série A,2019-20,19,CSA,38,8,8,22,24,58,-34,32
+Brasileirão Série A,2019-20,20,Avaí,38,3,11,24,18,62,-44,20
+Brasileirão Série A,2020-21,1,Flamengo,38,21,8,9,68,48,20,71
+Brasileirão Série A,2020-21,2,Internacional,38,20,10,8,61,35,26,70
+Brasileirão Série A,2020-21,3,Atlético Mineiro,38,20,8,10,64,45,19,68
+Brasileirão Série A,2020-21,4,São Paulo,38,18,12,8,59,41,18,66
+Brasileirão Série A,2020-21,5,Fluminense,38,18,10,10,55,42,13,64
+Brasileirão Série A,2020-21,6,Grêmio,38,14,17,7,53,40,13,59
+Brasileirão Série A,2020-21,7,Palmeiras,38,15,13,10,51,37,14,58
+Brasileirão Série A,2020-21,8,Santos,38,14,12,12,52,51,1,54
+Brasileirão Série A,2020-21,9,Red Bull Bragantino,38,13,14,11,50,40,10,53
+Brasileirão Série A,2020-21,10,Athletico Paranaense,38,15,8,15,38,36,2,53
+Brasileirão Série A,2020-21,11,Ceará,38,14,10,14,54,51,3,52
+Brasileirão Série A,2020-21,12,Corinthians,38,13,12,13,45,45,0,51
+Brasileirão Série A,2020-21,13,Atlético Goianiense,38,12,14,12,40,45,-5,50
+Brasileirão Série A,2020-21,14,Bahia,38,12,8,18,48,59,-11,44
+Brasileirão Série A,2020-21,15,Sport Recife,38,12,6,20,31,50,-19,42
+Brasileirão Série A,2020-21,16,Fortaleza,38,10,11,17,34,44,-10,41
+Brasileirão Série A,2020-21,17,Vasco da Gama,38,10,11,17,37,56,-19,41
+Brasileirão Série A,2020-21,18,Goiás,38,9,10,19,41,63,-22,37
+Brasileirão Série A,2020-21,19,Coritiba,38,7,10,21,31,54,-23,31
+Brasileirão Série A,2020-21,20,Botafogo,38,5,12,21,32,62,-30,27
+Brasileirão Série A,2021-22,1,Atlético Mineiro,38,26,6,6,67,34,33,84
+Brasileirão Série A,2021-22,2,Flamengo,38,21,8,9,69,36,33,71
+Brasileirão Série A,2021-22,3,Palmeiras,38,20,6,12,58,43,15,66
+Brasileirão Série A,2021-22,4,Fortaleza,38,17,7,14,44,45,-1,58
+Brasileirão Série A,2021-22,5,Corinthians,38,15,12,11,40,36,4,57
+Brasileirão Série A,2021-22,6,Red Bull Bragantino,38,14,14,10,55,46,9,56
+Brasileirão Série A,2021-22,7,Fluminense,38,15,9,14,38,38,0,54
+Brasileirão Série A,2021-22,8,América Mineiro,38,13,14,11,41,37,4,53
+Brasileirão Série A,2021-22,9,Atlético Goianiense,38,13,14,11,33,36,-3,53
+Brasileirão Série A,2021-22,10,Ceará,38,11,17,10,39,38,1,50
+Brasileirão Série A,2021-22,11,Santos,38,12,14,12,35,40,-5,50
+Brasileirão Série A,2021-22,12,Internacional,38,12,12,14,44,42,2,48
+Brasileirão Série A,2021-22,13,São Paulo,38,11,15,12,31,39,-8,48
+Brasileirão Série A,2021-22,14,Cuiabá,38,10,17,11,34,37,-3,47
+Brasileirão Série A,2021-22,15,Athletico Paranaense,38,13,8,17,41,45,-4,47
+Brasileirão Série A,2021-22,16,Juventude,38,11,13,14,36,44,-8,46
+Brasileirão Série A,2021-22,17,Grêmio,38,12,7,19,44,51,-7,43
+Brasileirão Série A,2021-22,18,Bahia,38,11,10,17,42,51,-9,43
+Brasileirão Série A,2021-22,19,Sport Recife,38,9,11,18,24,37,-13,38
+Brasileirão Série A,2021-22,20,Chapecoense,38,1,12,25,27,67,-40,15
+Brasileirão Série A,2022-23,1,Palmeiras,38,23,12,3,66,27,39,81
+Brasileirão Série A,2022-23,2,Internacional,38,20,13,5,58,31,27,73
+Brasileirão Série A,2022-23,3,Fluminense,38,21,7,10,63,41,22,70
+Brasileirão Série A,2022-23,4,Corinthians,38,18,11,9,44,36,8,65
+Brasileirão Série A,2022-23,5,Flamengo,38,18,8,12,60,39,21,62
+Brasileirão Série A,2022-23,6,Atlético Mineiro,38,15,13,10,45,37,8,58
+Brasileirão Série A,2022-23,7,Athletico Paranaense,38,16,10,12,48,48,0,58
+Brasileirão Série A,2022-23,8,Fortaleza,38,15,10,13,46,39,7,55
+Brasileirão Série A,2022-23,9,São Paulo,38,13,15,10,55,42,13,54
+Brasileirão Série A,2022-23,10,América Mineiro,38,15,8,15,40,40,0,53
+Brasileirão Série A,2022-23,11,Botafogo,38,15,8,15,41,43,-2,53
+Brasileirão Série A,2022-23,12,Santos,38,12,11,15,44,41,3,47
+Brasileirão Série A,2022-23,13,Goiás,38,11,13,14,40,53,-13,46
+Brasileirão Série A,2022-23,14,Red Bull Bragantino,38,11,11,16,49,59,-10,44
+Brasileirão Série A,2022-23,15,Coritiba,38,12,6,20,39,60,-21,42
+Brasileirão Série A,2022-23,16,Cuiabá,38,10,11,17,31,42,-11,41
+Brasileirão Série A,2022-23,17,Ceará,38,7,16,15,34,41,-7,37
+Brasileirão Série A,2022-23,18,Atlético Goianiense,38,8,12,18,39,57,-18,36
+Brasileirão Série A,2022-23,19,Avaí,38,9,8,21,34,60,-26,35
+Brasileirão Série A,2022-23,20,Juventude,38,3,13,22,29,69,-40,22
+Brasileirão Série A,2023-24,1,Palmeiras,38,20,10,8,64,33,31,70
+Brasileirão Série A,2023-24,2,Grêmio,38,21,5,12,63,56,7,68
+Brasileirão Série A,2023-24,3,Atlético Mineiro,38,19,9,10,52,32,20,66
+Brasileirão Série A,2023-24,4,Flamengo,38,19,9,10,56,42,14,66
+Brasileirão Série A,2023-24,5,Botafogo,38,18,10,10,58,37,21,64
+Brasileirão Série A,2023-24,6,Red Bull Bragantino,38,17,11,10,49,35,14,62
+Brasileirão Série A,2023-24,7,Athletico Paranaense,38,14,14,10,51,43,8,56
+Brasileirão Série A,2023-24,8,Fluminense,38,16,8,14,51,47,4,56
+Brasileirão Série A,2023-24,9,Internacional,38,15,10,13,46,45,1,55
+Brasileirão Série A,2023-24,10,Fortaleza,38,15,9,14,45,44,1,54
+Brasileirão Série A,2023-24,11,São Paulo,38,14,11,13,40,38,2,53
+Brasileirão Série A,2023-24,12,Cuiabá,38,14,9,15,40,39,1,51
+Brasileirão Série A,2023-24,13,Corinthians,38,12,14,12,47,48,-1,50
+Brasileirão Série A,2023-24,14,Cruzeiro,38,11,14,13,35,32,3,47
+Brasileirão Série A,2023-24,15,Vasco da Gama,38,12,9,17,41,51,-10,45
+Brasileirão Série A,2023-24,16,Bahia,38,12,8,18,50,53,-3,44
+Brasileirão Série A,2023-24,17,Santos,38,11,10,17,39,64,-25,43
+Brasileirão Série A,2023-24,18,Goiás,38,9,11,18,36,53,-17,38
+Brasileirão Série A,2023-24,19,Coritiba,38,8,6,24,41,73,-32,30
+Brasileirão Série A,2023-24,20,América Mineiro,38,5,9,24,42,81,-39,24
+Brasileirão Série A,2024-25,1,Botafogo,38,23,10,5,59,29,30,79
+Brasileirão Série A,2024-25,2,Palmeiras,38,22,7,9,60,33,27,73
+Brasileirão Série A,2024-25,3,Flamengo,38,20,10,8,61,42,19,70
+Brasileirão Série A,2024-25,4,Fortaleza,38,19,11,8,53,39,14,68
+Brasileirão Série A,2024-25,5,Internacional,38,18,11,9,53,36,17,65
+Brasileirão Série A,2024-25,6,São Paulo,38,17,8,13,53,43,10,59
+Brasileirão Série A,2024-25,7,Corinthians,38,15,11,12,54,45,9,56
+Brasileirão Série A,2024-25,8,Bahia,38,15,8,15,49,49,0,53
+Brasileirão Série A,2024-25,9,Cruzeiro,38,14,10,14,43,41,2,52
+Brasileirão Série A,2024-25,10,Vasco da Gama,38,14,8,16,43,56,-13,50
+Brasileirão Série A,2024-25,11,Atlético Mineiro,38,11,14,13,47,54,-7,47
+Brasileirão Série A,2024-25,12,Vitória,38,13,8,17,45,52,-7,47
+Brasileirão Série A,2024-25,13,Fluminense,38,12,10,16,33,39,-6,46
+Brasileirão Série A,2024-25,14,Grêmio,38,12,9,17,44,50,-6,45
+Brasileirão Série A,2024-25,15,Juventude,38,11,12,15,48,59,-11,45
+Brasileirão Série A,2024-25,16,Red Bull Bragantino,38,10,14,14,44,48,-4,44
+Brasileirão Série A,2024-25,17,Athletico Paranaense,38,11,9,18,40,46,-6,42
+Brasileirão Série A,2024-25,18,Criciúma,38,9,11,18,42,61,-19,38
+Brasileirão Série A,2024-25,19,Cuiabá,38,6,12,20,29,49,-20,30
+Brasileirão Série A,2024-25,20,Atlético Goianiense,38,7,9,22,29,58,-29,30
+Brasileirão Série A,2025-26,1,Flamengo,38,23,10,5,78,27,51,79
+Brasileirão Série A,2025-26,2,Palmeiras,38,23,7,8,66,33,33,76
+Brasileirão Série A,2025-26,3,Cruzeiro,38,19,13,6,55,31,24,70
+Brasileirão Série A,2025-26,4,Mirassol,38,18,13,7,63,39,24,67
+Brasileirão Série A,2025-26,5,Fluminense,38,19,7,12,50,39,11,64
+Brasileirão Série A,2025-26,6,Botafogo,38,17,12,9,58,38,20,63
+Brasileirão Série A,2025-26,7,Bahia,38,17,9,12,50,46,4,60
+Brasileirão Série A,2025-26,8,São Paulo,38,14,9,15,43,47,-4,51
+Brasileirão Série A,2025-26,9,Grêmio,38,13,10,15,47,50,-3,49
+Brasileirão Série A,2025-26,10,Atlético Mineiro,38,12,12,14,43,44,-1,48
+Brasileirão Série A,2025-26,11,Red Bull Bragantino,38,14,6,18,45,57,-12,48
+Brasileirão Série A,2025-26,12,Santos,38,12,11,15,45,50,-5,47
+Brasileirão Série A,2025-26,13,Corinthians,38,12,11,15,42,47,-5,47
+Brasileirão Série A,2025-26,14,Vasco da Gama,38,13,6,19,55,60,-5,45
+Brasileirão Série A,2025-26,15,Vitória,38,11,12,15,35,52,-17,45
+Brasileirão Série A,2025-26,16,Internacional,38,11,11,16,44,57,-13,44
+Brasileirão Série A,2025-26,17,Ceará,38,11,10,17,34,40,-6,43
+Brasileirão Série A,2025-26,18,Fortaleza,38,11,10,17,43,58,-15,43
+Brasileirão Série A,2025-26,19,Juventude,38,9,8,21,35,69,-34,35
+Brasileirão Série A,2025-26,20,Sport Recife,38,2,11,25,28,75,-47,17
+Brasileirão Série A,2026-27,1,Flamengo,38,24,10,4,76,33,43,82
+Brasileirão Série A,2026-27,2,Palmeiras,38,21,12,5,65,30,35,75
+Brasileirão Série A,2026-27,3,Cruzeiro,38,22,6,10,63,52,11,72
+Brasileirão Série A,2026-27,4,Fluminense,38,18,9,11,58,45,13,63
+Brasileirão Série A,2026-27,5,Bahia,38,16,12,10,54,48,6,60
+Brasileirão Série A,2026-27,6,Athletico Paranaense,38,16,10,12,57,51,6,58
+Brasileirão Série A,2026-27,7,Santos,38,15,11,12,58,53,5,56
+Brasileirão Série A,2026-27,8,Red Bull Bragantino,38,15,8,15,48,43,5,53
+Brasileirão Série A,2026-27,9,Vasco da Gama,38,15,8,15,52,52,0,53
+Brasileirão Série A,2026-27,10,Atlético Mineiro,38,14,10,14,46,45,1,52
+Brasileirão Série A,2026-27,11,São Paulo,38,13,10,15,44,43,1,49
+Brasileirão Série A,2026-27,12,Corinthians,38,12,11,15,47,44,3,47
+Brasileirão Série A,2026-27,13,Coritiba,38,12,11,15,44,55,-11,47
+Brasileirão Série A,2026-27,14,Mirassol,38,11,11,16,42,50,-8,44
+Brasileirão Série A,2026-27,15,Grêmio,38,11,11,16,42,50,-8,44
+Brasileirão Série A,2026-27,16,Vitória,38,12,8,18,44,60,-16,44
+Brasileirão Série A,2026-27,17,Botafogo,38,11,10,17,48,64,-16,43
+Brasileirão Série A,2026-27,18,Internacional,38,10,11,17,44,52,-8,41
+Brasileirão Série A,2026-27,19,Remo,38,7,11,20,42,67,-25,32
+Brasileirão Série A,2026-27,20,Chapecoense,38,5,10,23,37,74,-37,25
 Bundesliga,1963-64,1,FC Koln,30,17,11,2,78,40,38,62
 Bundesliga,1963-64,2,Frankfurter SG Eintracht,30,16,7,7,65,41,24,55
 Bundesliga,1963-64,3,Meidericher SV,30,13,13,4,60,36,24,52
@@ -1139,8 +1439,8 @@ Bundesliga,2026-27,5,RB Leipzig,14,8,1,5,38,23,15,25
 Bundesliga,2026-27,6,Augsburg,14,6,3,5,34,27,7,21
 Bundesliga,2026-27,7,Elversberg,14,6,2,6,27,28,-1,20
 Bundesliga,2026-27,8,Ein Frankfurt,14,5,5,4,23,29,-6,20
-Bundesliga,2026-27,9,Hoffenheim,14,6,1,7,25,25,0,19
-Bundesliga,2026-27,10,Werder Bremen,14,5,4,5,25,25,0,19
+Bundesliga,2026-27,9,Werder Bremen,14,5,4,5,25,25,0,19
+Bundesliga,2026-27,10,Hoffenheim,14,6,1,7,25,25,0,19
 Bundesliga,2026-27,11,FC Koln,14,4,5,5,22,20,2,17
 Bundesliga,2026-27,12,Mainz,14,5,2,7,27,30,-3,17
 Bundesliga,2026-27,13,Stuttgart,14,5,2,7,22,25,-3,17
@@ -1149,6 +1449,618 @@ Bundesliga,2026-27,15,Paderborn,14,3,4,7,19,24,-5,13
 Bundesliga,2026-27,16,Schalke 04,14,3,4,7,11,22,-11,13
 Bundesliga,2026-27,17,Union Berlin,14,1,4,9,12,37,-25,7
 Bundesliga,2026-27,18,M'gladbach,14,1,3,10,19,36,-17,6
+Eredivisie,1993-94,1,Ajax,34,26,2,6,86,26,60,80
+Eredivisie,1993-94,2,Feyenoord,34,19,13,2,61,27,34,70
+Eredivisie,1993-94,3,PSV Eindhoven,34,17,10,7,60,36,24,61
+Eredivisie,1993-94,4,Vitesse,34,17,6,11,63,37,26,57
+Eredivisie,1993-94,5,Twente,34,15,9,10,57,43,14,54
+Eredivisie,1993-94,6,Roda JC,34,15,8,11,55,40,15,53
+Eredivisie,1993-94,7,NAC Breda,34,14,10,10,61,52,9,52
+Eredivisie,1993-94,8,Willem II,34,15,7,12,48,42,6,52
+Eredivisie,1993-94,9,Sparta Rotterdam,34,12,8,14,58,57,1,44
+Eredivisie,1993-94,10,MVV Maastricht,34,11,10,13,49,58,-9,43
+Eredivisie,1993-94,11,Volendam,34,13,4,17,46,55,-9,43
+Eredivisie,1993-94,12,Go Ahead Eagles,34,10,8,16,44,57,-13,38
+Eredivisie,1993-94,13,Heerenveen,34,9,10,15,35,61,-26,37
+Eredivisie,1993-94,14,Groningen,34,9,8,17,42,65,-23,35
+Eredivisie,1993-94,15,Utrecht,34,9,8,17,40,63,-23,35
+Eredivisie,1993-94,16,RKC Waalwijk,34,8,9,17,38,56,-18,33
+Eredivisie,1993-94,17,VVV Venlo,34,7,11,16,30,62,-32,32
+Eredivisie,1993-94,18,Cambuur,34,6,7,21,28,64,-36,25
+Eredivisie,1994-95,1,Ajax,34,27,7,0,106,28,78,88
+Eredivisie,1994-95,2,Roda JC,34,22,10,2,70,28,42,76
+Eredivisie,1994-95,3,PSV Eindhoven,34,20,7,7,85,46,39,67
+Eredivisie,1994-95,4,Feyenoord,34,19,5,10,66,56,10,62
+Eredivisie,1994-95,5,Twente,34,17,8,9,66,50,16,59
+Eredivisie,1994-95,6,Vitesse,34,14,12,8,55,44,11,54
+Eredivisie,1994-95,7,Willem II,34,13,8,13,44,48,-4,47
+Eredivisie,1994-95,8,RKC Waalwijk,34,11,11,12,46,49,-3,44
+Eredivisie,1994-95,9,Heerenveen,34,12,6,16,47,60,-13,42
+Eredivisie,1994-95,10,NAC Breda,34,11,7,16,54,60,-6,40
+Eredivisie,1994-95,11,Volendam,34,8,13,13,37,55,-18,37
+Eredivisie,1994-95,12,Utrecht,34,8,11,15,43,60,-17,35
+Eredivisie,1994-95,13,NEC Nijmegen,34,9,7,18,48,60,-12,34
+Eredivisie,1994-95,14,Groningen,34,8,10,16,49,64,-15,34
+Eredivisie,1994-95,15,Sparta Rotterdam,34,8,10,16,42,58,-16,34
+Eredivisie,1994-95,16,MVV Maastricht,34,7,9,18,41,71,-30,30
+Eredivisie,1994-95,17,Go Ahead Eagles,34,7,9,18,42,77,-35,30
+Eredivisie,1994-95,18,Dordrecht,34,5,10,19,40,67,-27,25
+Eredivisie,1995-96,1,Ajax,34,26,5,3,97,24,73,83
+Eredivisie,1995-96,2,PSV Eindhoven,34,24,5,5,97,25,72,77
+Eredivisie,1995-96,3,Feyenoord,34,18,9,7,66,36,30,63
+Eredivisie,1995-96,4,Roda JC,34,15,12,7,51,35,16,57
+Eredivisie,1995-96,5,Vitesse,34,15,8,11,48,44,4,53
+Eredivisie,1995-96,6,Sparta Rotterdam,34,14,11,9,53,53,0,53
+Eredivisie,1995-96,7,Heerenveen,34,14,11,9,66,68,-2,53
+Eredivisie,1995-96,8,NAC Breda,34,14,10,10,58,44,14,52
+Eredivisie,1995-96,9,Groningen,34,12,13,9,48,45,3,49
+Eredivisie,1995-96,10,Twente,34,14,6,14,46,55,-9,48
+Eredivisie,1995-96,11,RKC Waalwijk,34,11,11,12,44,44,0,44
+Eredivisie,1995-96,12,Willem II,34,9,12,13,53,59,-6,39
+Eredivisie,1995-96,13,Fortuna Sittard,34,6,13,15,27,54,-27,31
+Eredivisie,1995-96,14,De Graafschap,34,6,11,17,37,66,-29,29
+Eredivisie,1995-96,15,Utrecht,34,6,10,18,27,59,-32,28
+Eredivisie,1995-96,16,Volendam,34,6,9,19,29,65,-36,27
+Eredivisie,1995-96,17,NEC Nijmegen,34,6,7,21,33,73,-40,25
+Eredivisie,1995-96,18,Go Ahead Eagles,34,5,7,22,40,71,-31,22
+Eredivisie,1996-97,1,PSV Eindhoven,34,24,5,5,90,26,64,77
+Eredivisie,1996-97,2,Feyenoord,34,22,7,5,67,34,33,73
+Eredivisie,1996-97,3,Twente,34,20,5,9,60,33,27,65
+Eredivisie,1996-97,4,Ajax,34,17,10,7,55,31,24,61
+Eredivisie,1996-97,5,Vitesse,34,15,10,9,53,41,12,55
+Eredivisie,1996-97,6,Roda JC,34,16,7,11,56,47,9,55
+Eredivisie,1996-97,7,Heerenveen,34,13,11,10,58,47,11,50
+Eredivisie,1996-97,8,De Graafschap,34,13,6,15,52,55,-3,45
+Eredivisie,1996-97,9,NAC Breda,34,10,10,14,41,54,-13,40
+Eredivisie,1996-97,10,Groningen,34,9,12,13,43,56,-13,39
+Eredivisie,1996-97,11,Fortuna Sittard,34,9,12,13,36,52,-16,39
+Eredivisie,1996-97,12,Utrecht,34,8,14,12,42,52,-10,38
+Eredivisie,1996-97,13,Sparta Rotterdam,34,11,5,18,40,56,-16,38
+Eredivisie,1996-97,14,Volendam,34,9,11,14,36,55,-19,38
+Eredivisie,1996-97,15,Willem II,34,9,8,17,34,51,-17,35
+Eredivisie,1996-97,16,RKC Waalwijk,34,9,7,18,39,61,-22,34
+Eredivisie,1996-97,17,NEC Nijmegen,34,7,11,16,35,61,-26,32
+Eredivisie,1996-97,18,AZ Alkmaar,34,6,7,21,27,52,-25,25
+Eredivisie,1997-98,1,Ajax,34,29,2,3,112,22,90,89
+Eredivisie,1997-98,2,PSV Eindhoven,34,21,9,4,95,44,51,72
+Eredivisie,1997-98,3,Vitesse,34,21,7,6,85,48,37,70
+Eredivisie,1997-98,4,Feyenoord,34,18,7,9,62,40,22,61
+Eredivisie,1997-98,5,Willem II,34,17,4,13,66,58,8,55
+Eredivisie,1997-98,6,Heerenveen,34,16,7,11,56,59,-3,55
+Eredivisie,1997-98,7,Fortuna Sittard,34,14,6,14,51,53,-2,48
+Eredivisie,1997-98,8,NEC Nijmegen,34,14,2,18,40,57,-17,44
+Eredivisie,1997-98,9,Twente,34,11,10,13,41,42,-1,43
+Eredivisie,1997-98,10,Utrecht,34,13,4,17,56,64,-8,43
+Eredivisie,1997-98,11,De Graafschap,34,11,9,14,45,49,-4,42
+Eredivisie,1997-98,12,NAC Breda,34,12,6,16,41,49,-8,42
+Eredivisie,1997-98,13,Sparta Rotterdam,34,10,11,13,50,59,-9,41
+Eredivisie,1997-98,14,Roda JC,34,10,8,16,44,45,-1,38
+Eredivisie,1997-98,15,MVV Maastricht,34,9,5,20,35,75,-40,32
+Eredivisie,1997-98,16,RKC Waalwijk,34,8,7,19,48,71,-23,31
+Eredivisie,1997-98,17,Groningen,34,7,10,17,42,65,-23,31
+Eredivisie,1997-98,18,Volendam,34,5,6,23,33,102,-69,21
+Eredivisie,1998-99,1,Feyenoord,34,25,5,4,76,38,38,80
+Eredivisie,1998-99,2,Willem II,34,20,5,9,69,46,23,65
+Eredivisie,1998-99,3,PSV Eindhoven,34,17,10,7,87,55,32,61
+Eredivisie,1998-99,4,Vitesse,34,18,7,9,61,44,17,61
+Eredivisie,1998-99,5,Roda JC,34,17,9,8,59,40,19,60
+Eredivisie,1998-99,6,Ajax,34,16,9,9,73,41,32,57
+Eredivisie,1998-99,7,Heerenveen,34,14,12,8,53,41,12,54
+Eredivisie,1998-99,8,Twente,34,13,13,8,51,45,6,52
+Eredivisie,1998-99,9,AZ Alkmaar,34,12,12,10,52,60,-8,48
+Eredivisie,1998-99,10,Fortuna Sittard,34,12,8,14,49,56,-7,44
+Eredivisie,1998-99,11,NEC Nijmegen,34,10,9,15,42,56,-14,39
+Eredivisie,1998-99,12,Utrecht,34,10,8,16,54,64,-10,38
+Eredivisie,1998-99,13,De Graafschap,34,8,12,14,40,57,-17,36
+Eredivisie,1998-99,14,MVV Maastricht,34,7,11,16,42,63,-21,32
+Eredivisie,1998-99,15,Cambuur,34,7,11,16,37,64,-27,32
+Eredivisie,1998-99,16,RKC Waalwijk,34,6,9,19,41,62,-21,27
+Eredivisie,1998-99,17,Sparta Rotterdam,34,7,5,22,37,71,-34,26
+Eredivisie,1998-99,18,NAC Breda,34,4,11,19,41,61,-20,23
+Eredivisie,1999-00,1,PSV Eindhoven,34,27,3,4,105,24,81,84
+Eredivisie,1999-00,2,Heerenveen,34,21,5,8,65,36,29,68
+Eredivisie,1999-00,3,Feyenoord,34,18,10,6,66,42,24,64
+Eredivisie,1999-00,4,Vitesse,34,18,9,7,67,43,24,63
+Eredivisie,1999-00,5,Ajax,34,18,7,9,72,51,21,61
+Eredivisie,1999-00,6,Twente,34,16,12,6,57,37,20,60
+Eredivisie,1999-00,7,AZ Alkmaar,34,17,4,13,69,59,10,55
+Eredivisie,1999-00,8,Roda JC,34,16,7,11,62,53,9,55
+Eredivisie,1999-00,9,Willem II,34,13,9,12,55,65,-10,48
+Eredivisie,1999-00,10,Utrecht,34,14,4,16,55,61,-6,46
+Eredivisie,1999-00,11,RKC Waalwijk,34,12,6,16,44,67,-23,42
+Eredivisie,1999-00,12,Fortuna Sittard,34,10,8,16,47,54,-7,38
+Eredivisie,1999-00,13,Sparta Rotterdam,34,11,4,19,48,75,-27,37
+Eredivisie,1999-00,14,De Graafschap,34,8,9,17,41,60,-19,33
+Eredivisie,1999-00,15,NEC Nijmegen,34,7,6,21,35,62,-27,27
+Eredivisie,1999-00,16,MVV Maastricht,34,6,7,21,38,68,-30,25
+Eredivisie,1999-00,17,Cambuur,34,6,7,21,35,66,-31,25
+Eredivisie,1999-00,18,Den Bosch,34,4,11,19,36,74,-38,23
+Eredivisie,2000-01,1,PSV Eindhoven,34,25,8,1,73,23,50,83
+Eredivisie,2000-01,2,Feyenoord,34,21,3,10,67,37,30,66
+Eredivisie,2000-01,3,Ajax,34,18,7,9,85,43,42,61
+Eredivisie,2000-01,4,Roda JC,34,17,8,9,59,41,18,59
+Eredivisie,2000-01,5,Utrecht,34,17,8,9,58,43,15,59
+Eredivisie,2000-01,6,Vitesse,34,16,11,7,56,43,13,59
+Eredivisie,2000-01,7,RKC Waalwijk,34,16,11,7,48,36,12,59
+Eredivisie,2000-01,8,Willem II,34,14,9,11,60,50,10,51
+Eredivisie,2000-01,9,NAC Breda,34,13,10,11,41,40,1,49
+Eredivisie,2000-01,10,Heerenveen,34,11,14,9,51,42,9,47
+Eredivisie,2000-01,11,Twente,34,10,11,13,47,60,-13,41
+Eredivisie,2000-01,12,NEC Nijmegen,34,9,13,12,42,53,-11,40
+Eredivisie,2000-01,13,AZ Alkmaar,34,9,8,17,45,63,-18,35
+Eredivisie,2000-01,14,Groningen,34,8,9,17,36,56,-20,33
+Eredivisie,2000-01,15,De Graafschap,34,9,4,21,44,66,-22,31
+Eredivisie,2000-01,16,Fortuna Sittard,34,8,7,19,31,64,-33,31
+Eredivisie,2000-01,17,Sparta Rotterdam,34,6,7,21,42,72,-30,25
+Eredivisie,2000-01,18,Roosendaal,34,4,2,28,37,90,-53,14
+Eredivisie,2001-02,1,Ajax,34,22,7,5,73,34,39,73
+Eredivisie,2001-02,2,PSV Eindhoven,34,20,8,6,77,32,45,68
+Eredivisie,2001-02,3,Feyenoord,34,19,7,8,68,29,39,64
+Eredivisie,2001-02,4,Heerenveen,34,17,9,8,57,27,30,60
+Eredivisie,2001-02,5,Vitesse,34,16,12,6,45,34,11,60
+Eredivisie,2001-02,6,NAC Breda,34,15,9,10,55,52,3,54
+Eredivisie,2001-02,7,Utrecht,34,14,9,11,60,51,9,51
+Eredivisie,2001-02,8,RKC Waalwijk,34,14,6,14,49,44,5,48
+Eredivisie,2001-02,9,NEC Nijmegen,34,13,6,15,38,59,-21,45
+Eredivisie,2001-02,10,AZ Alkmaar,34,12,7,15,43,45,-2,43
+Eredivisie,2001-02,11,Willem II,34,10,13,11,54,61,-7,43
+Eredivisie,2001-02,12,Twente,34,10,12,12,41,41,0,42
+Eredivisie,2001-02,13,Roda JC,34,11,8,15,33,45,-12,41
+Eredivisie,2001-02,14,De Graafschap,34,10,7,17,43,55,-12,37
+Eredivisie,2001-02,15,Groningen,34,10,7,17,40,59,-19,37
+Eredivisie,2001-02,16,Den Bosch,34,8,9,17,40,55,-15,33
+Eredivisie,2001-02,17,Sparta Rotterdam,34,4,12,18,26,75,-49,24
+Eredivisie,2001-02,18,Fortuna Sittard,34,3,8,23,27,71,-44,17
+Eredivisie,2002-03,1,PSV Eindhoven,34,26,6,2,87,20,67,84
+Eredivisie,2002-03,2,Ajax,34,26,5,3,96,32,64,83
+Eredivisie,2002-03,3,Feyenoord,34,25,5,4,89,39,50,80
+Eredivisie,2002-03,4,NAC Breda,34,13,13,8,42,31,11,52
+Eredivisie,2002-03,5,NEC Nijmegen,34,14,9,11,41,40,1,51
+Eredivisie,2002-03,6,Roda JC,34,14,8,12,58,54,4,50
+Eredivisie,2002-03,7,Heerenveen,34,13,8,13,61,55,6,47
+Eredivisie,2002-03,8,Utrecht,34,12,11,11,49,49,0,47
+Eredivisie,2002-03,9,RKC Waalwijk,34,14,4,16,44,51,-7,46
+Eredivisie,2002-03,10,AZ Alkmaar,34,12,8,14,50,69,-19,44
+Eredivisie,2002-03,11,Willem II,34,11,9,14,48,51,-3,42
+Eredivisie,2002-03,12,Twente,34,10,11,13,36,45,-9,41
+Eredivisie,2002-03,13,Roosendaal,34,10,6,18,33,54,-21,36
+Eredivisie,2002-03,14,Vitesse,34,8,9,17,37,51,-14,33
+Eredivisie,2002-03,15,Groningen,34,7,11,16,28,44,-16,32
+Eredivisie,2002-03,16,PEC Zwolle,34,8,8,18,31,62,-31,32
+Eredivisie,2002-03,17,Excelsior,34,5,8,21,38,72,-34,23
+Eredivisie,2002-03,18,De Graafschap,34,6,5,23,35,84,-49,23
+Eredivisie,2003-04,1,Ajax,34,25,5,4,79,31,48,80
+Eredivisie,2003-04,2,PSV Eindhoven,34,23,5,6,92,30,62,74
+Eredivisie,2003-04,3,Feyenoord,34,20,8,6,71,38,33,68
+Eredivisie,2003-04,4,Heerenveen,34,17,7,10,45,35,10,58
+Eredivisie,2003-04,5,AZ Alkmaar,34,17,6,11,65,42,23,57
+Eredivisie,2003-04,6,Roda JC,34,14,11,9,60,41,19,53
+Eredivisie,2003-04,7,Willem II,34,13,10,11,47,54,-7,49
+Eredivisie,2003-04,8,Twente,34,15,3,16,56,53,3,48
+Eredivisie,2003-04,9,NAC Breda,34,12,10,12,58,55,3,46
+Eredivisie,2003-04,10,Utrecht,34,13,7,14,42,52,-10,46
+Eredivisie,2003-04,11,RKC Waalwijk,34,10,10,14,47,55,-8,40
+Eredivisie,2003-04,12,Roosendaal,34,10,10,14,34,47,-13,40
+Eredivisie,2003-04,13,Groningen,34,9,10,15,38,53,-15,37
+Eredivisie,2003-04,14,NEC Nijmegen,34,10,4,20,44,62,-18,34
+Eredivisie,2003-04,15,ADO Den Haag,34,9,7,18,36,61,-25,34
+Eredivisie,2003-04,16,Vitesse,34,4,16,14,39,56,-17,28
+Eredivisie,2003-04,17,Volendam,34,7,6,21,31,79,-48,27
+Eredivisie,2003-04,18,PEC Zwolle,34,5,11,18,27,67,-40,26
+Eredivisie,2004-05,1,PSV Eindhoven,34,27,6,1,89,18,71,87
+Eredivisie,2004-05,2,Ajax,34,24,5,5,74,33,41,77
+Eredivisie,2004-05,3,AZ Alkmaar,34,19,7,8,71,41,30,64
+Eredivisie,2004-05,4,Feyenoord,34,19,5,10,90,51,39,62
+Eredivisie,2004-05,5,Heerenveen,34,18,6,10,64,52,12,60
+Eredivisie,2004-05,6,Twente,34,15,9,10,48,38,10,54
+Eredivisie,2004-05,7,Vitesse,34,16,6,12,53,49,4,54
+Eredivisie,2004-05,8,Roda JC,34,13,8,13,60,55,5,47
+Eredivisie,2004-05,9,RKC Waalwijk,34,13,8,13,44,51,-7,47
+Eredivisie,2004-05,10,Willem II,34,13,6,15,44,56,-12,45
+Eredivisie,2004-05,11,Utrecht,34,12,8,14,40,43,-3,44
+Eredivisie,2004-05,12,Groningen,34,11,7,16,50,58,-8,40
+Eredivisie,2004-05,13,NEC Nijmegen,34,9,10,15,41,47,-6,37
+Eredivisie,2004-05,14,ADO Den Haag,34,10,6,18,44,59,-15,36
+Eredivisie,2004-05,15,NAC Breda,34,9,8,17,43,67,-24,35
+Eredivisie,2004-05,16,Roosendaal,34,10,2,22,38,77,-39,32
+Eredivisie,2004-05,17,De Graafschap,34,4,7,23,32,78,-46,19
+Eredivisie,2004-05,18,Den Bosch,34,5,4,25,23,75,-52,19
+Eredivisie,2005-06,1,PSV Eindhoven,34,26,6,2,71,23,48,84
+Eredivisie,2005-06,2,AZ Alkmaar,34,23,5,6,78,32,46,74
+Eredivisie,2005-06,3,Feyenoord,34,21,8,5,79,34,45,71
+Eredivisie,2005-06,4,Ajax,34,18,6,10,66,41,25,60
+Eredivisie,2005-06,5,Groningen,34,16,8,10,46,43,3,56
+Eredivisie,2005-06,6,Utrecht,34,16,7,11,48,44,4,55
+Eredivisie,2005-06,7,Heerenveen,34,14,8,12,63,58,5,50
+Eredivisie,2005-06,8,Roda JC,34,15,5,14,57,54,3,50
+Eredivisie,2005-06,9,Twente,34,13,8,13,44,36,8,47
+Eredivisie,2005-06,10,NEC Nijmegen,34,13,8,13,43,43,0,47
+Eredivisie,2005-06,11,Vitesse,34,13,5,16,52,54,-2,44
+Eredivisie,2005-06,12,RKC Waalwijk,34,11,6,17,48,58,-10,39
+Eredivisie,2005-06,13,Heracles,34,11,6,17,35,58,-23,39
+Eredivisie,2005-06,14,Sparta Rotterdam,34,10,7,17,34,50,-16,37
+Eredivisie,2005-06,15,ADO Den Haag,34,10,5,19,36,62,-26,35
+Eredivisie,2005-06,16,NAC Breda,34,8,9,17,45,66,-21,33
+Eredivisie,2005-06,17,Willem II,34,7,7,20,45,66,-21,28
+Eredivisie,2005-06,18,Roosendaal,34,1,6,27,22,90,-68,9
+Eredivisie,2006-07,1,PSV Eindhoven,34,23,6,5,75,25,50,75
+Eredivisie,2006-07,2,Ajax,34,23,6,5,84,35,49,75
+Eredivisie,2006-07,3,AZ Alkmaar,34,21,9,4,83,31,52,72
+Eredivisie,2006-07,4,Twente,34,19,9,6,67,37,30,66
+Eredivisie,2006-07,5,Heerenveen,34,16,7,11,60,43,17,55
+Eredivisie,2006-07,6,Roda JC,34,15,9,10,47,36,11,54
+Eredivisie,2006-07,7,Feyenoord,34,15,8,11,56,66,-10,53
+Eredivisie,2006-07,8,Groningen,34,15,6,13,54,54,0,51
+Eredivisie,2006-07,9,Utrecht,34,13,9,12,41,44,-3,48
+Eredivisie,2006-07,10,NEC Nijmegen,34,12,8,14,36,44,-8,44
+Eredivisie,2006-07,11,NAC Breda,34,12,7,15,43,54,-11,43
+Eredivisie,2006-07,12,Vitesse,34,10,8,16,50,55,-5,38
+Eredivisie,2006-07,13,Sparta Rotterdam,34,10,7,17,40,66,-26,37
+Eredivisie,2006-07,14,Heracles,34,7,11,16,32,64,-32,32
+Eredivisie,2006-07,15,Willem II,34,8,7,19,31,64,-33,31
+Eredivisie,2006-07,16,Excelsior,34,8,6,20,43,65,-22,30
+Eredivisie,2006-07,17,RKC Waalwijk,34,6,9,19,33,60,-27,27
+Eredivisie,2006-07,18,ADO Den Haag,34,3,8,23,40,72,-32,17
+Eredivisie,2007-08,1,PSV Eindhoven,34,21,9,4,65,24,41,72
+Eredivisie,2007-08,2,Ajax,34,20,9,5,94,45,49,69
+Eredivisie,2007-08,3,NAC Breda,34,19,6,9,48,40,8,63
+Eredivisie,2007-08,4,Twente,34,17,11,6,52,32,20,62
+Eredivisie,2007-08,5,Heerenveen,34,18,6,10,88,48,40,60
+Eredivisie,2007-08,6,Feyenoord,34,18,6,10,64,41,23,60
+Eredivisie,2007-08,7,Groningen,34,15,6,13,53,54,-1,51
+Eredivisie,2007-08,8,NEC Nijmegen,34,14,7,13,49,50,-1,49
+Eredivisie,2007-08,9,Roda JC,34,12,11,11,55,55,0,47
+Eredivisie,2007-08,10,Utrecht,34,13,7,14,59,55,4,46
+Eredivisie,2007-08,11,AZ Alkmaar,34,11,10,13,48,53,-5,43
+Eredivisie,2007-08,12,Vitesse,34,12,7,15,46,55,-9,43
+Eredivisie,2007-08,13,Sparta Rotterdam,34,9,7,18,52,76,-24,34
+Eredivisie,2007-08,14,Heracles,34,8,8,18,34,64,-30,32
+Eredivisie,2007-08,15,Willem II,34,8,7,19,40,49,-9,31
+Eredivisie,2007-08,16,De Graafschap,34,7,9,18,33,64,-31,30
+Eredivisie,2007-08,17,VVV Venlo,34,7,8,19,44,76,-32,29
+Eredivisie,2007-08,18,Excelsior,34,7,6,21,32,75,-43,27
+Eredivisie,2008-09,1,AZ Alkmaar,34,25,5,4,66,22,44,80
+Eredivisie,2008-09,2,Twente,34,20,9,5,62,31,31,69
+Eredivisie,2008-09,3,Ajax,34,21,5,8,74,41,33,68
+Eredivisie,2008-09,4,PSV Eindhoven,34,19,8,7,71,33,38,65
+Eredivisie,2008-09,5,Heerenveen,34,17,9,8,66,57,9,60
+Eredivisie,2008-09,6,Groningen,34,17,5,12,53,36,17,56
+Eredivisie,2008-09,7,Feyenoord,34,12,9,13,54,46,8,45
+Eredivisie,2008-09,8,NAC Breda,34,13,6,15,44,54,-10,45
+Eredivisie,2008-09,9,Utrecht,34,11,11,12,41,44,-3,44
+Eredivisie,2008-09,10,Vitesse,34,11,10,13,41,48,-7,43
+Eredivisie,2008-09,11,NEC Nijmegen,34,9,15,10,41,40,1,42
+Eredivisie,2008-09,12,Willem II,34,10,7,17,35,58,-23,37
+Eredivisie,2008-09,13,Sparta Rotterdam,34,9,8,17,46,66,-20,35
+Eredivisie,2008-09,14,ADO Den Haag,34,8,8,18,41,58,-17,32
+Eredivisie,2008-09,15,Heracles,34,7,11,16,35,53,-18,32
+Eredivisie,2008-09,16,Roda JC,34,7,9,18,38,58,-20,30
+Eredivisie,2008-09,17,De Graafschap,34,7,9,18,24,58,-34,30
+Eredivisie,2008-09,18,Volendam,34,7,8,19,38,67,-29,29
+Eredivisie,2009-10,1,Twente,34,27,5,2,63,23,40,86
+Eredivisie,2009-10,2,Ajax,34,27,4,3,106,20,86,85
+Eredivisie,2009-10,3,PSV Eindhoven,34,23,9,2,72,29,43,78
+Eredivisie,2009-10,4,Feyenoord,34,17,12,5,54,31,23,63
+Eredivisie,2009-10,5,AZ Alkmaar,34,19,5,10,64,34,30,62
+Eredivisie,2009-10,6,Heracles,34,17,5,12,54,49,5,56
+Eredivisie,2009-10,7,Utrecht,34,14,11,9,39,33,6,53
+Eredivisie,2009-10,8,Groningen,34,14,7,13,48,47,1,49
+Eredivisie,2009-10,9,Roda JC,34,14,5,15,56,60,-4,47
+Eredivisie,2009-10,10,NAC Breda,34,12,10,12,42,49,-7,46
+Eredivisie,2009-10,11,Heerenveen,34,11,4,19,44,64,-20,37
+Eredivisie,2009-10,12,VVV Venlo,34,8,11,15,43,57,-14,35
+Eredivisie,2009-10,13,NEC Nijmegen,34,8,9,17,35,59,-24,33
+Eredivisie,2009-10,14,Vitesse,34,8,8,18,38,62,-24,32
+Eredivisie,2009-10,15,ADO Den Haag,34,7,9,18,38,59,-21,30
+Eredivisie,2009-10,16,Sparta Rotterdam,34,6,8,20,30,66,-36,26
+Eredivisie,2009-10,17,Willem II,34,7,2,25,36,70,-34,23
+Eredivisie,2009-10,18,RKC Waalwijk,34,5,0,29,30,80,-50,15
+Eredivisie,2010-11,1,Ajax,34,22,7,5,72,30,42,73
+Eredivisie,2010-11,2,Twente,34,21,8,5,65,34,31,71
+Eredivisie,2010-11,3,PSV Eindhoven,34,20,9,5,79,34,45,69
+Eredivisie,2010-11,4,AZ Alkmaar,34,17,8,9,55,44,11,59
+Eredivisie,2010-11,5,Groningen,34,17,6,11,65,52,13,57
+Eredivisie,2010-11,6,Roda JC,34,14,13,7,65,50,15,55
+Eredivisie,2010-11,7,ADO Den Haag,34,16,6,12,63,55,8,54
+Eredivisie,2010-11,8,Heracles,34,14,7,13,65,56,9,49
+Eredivisie,2010-11,9,Utrecht,34,13,8,13,55,51,4,47
+Eredivisie,2010-11,10,Feyenoord,34,12,8,14,53,54,-1,44
+Eredivisie,2010-11,11,NEC Nijmegen,34,10,13,11,57,56,1,43
+Eredivisie,2010-11,12,Heerenveen,34,10,11,13,60,54,6,41
+Eredivisie,2010-11,13,NAC Breda,34,12,5,17,44,60,-16,41
+Eredivisie,2010-11,14,De Graafschap,34,9,11,14,31,56,-25,38
+Eredivisie,2010-11,15,Vitesse,34,9,8,17,42,61,-19,35
+Eredivisie,2010-11,16,Excelsior,34,10,5,19,45,66,-21,35
+Eredivisie,2010-11,17,VVV Venlo,34,6,3,25,34,76,-42,21
+Eredivisie,2010-11,18,Willem II,34,3,6,25,37,98,-61,15
+Eredivisie,2011-12,1,Ajax,34,23,7,4,93,36,57,76
+Eredivisie,2011-12,2,Feyenoord,34,21,7,6,70,37,33,70
+Eredivisie,2011-12,3,PSV Eindhoven,34,21,6,7,87,47,40,69
+Eredivisie,2011-12,4,AZ Alkmaar,34,19,8,7,64,35,29,65
+Eredivisie,2011-12,5,Heerenveen,34,18,10,6,79,59,20,64
+Eredivisie,2011-12,6,Twente,34,17,9,8,82,46,36,60
+Eredivisie,2011-12,7,Vitesse,34,15,8,11,48,43,5,53
+Eredivisie,2011-12,8,NEC Nijmegen,34,13,6,15,42,45,-3,45
+Eredivisie,2011-12,9,RKC Waalwijk,34,13,6,15,40,49,-9,45
+Eredivisie,2011-12,10,Roda JC,34,14,2,18,55,70,-15,44
+Eredivisie,2011-12,11,Utrecht,34,11,10,13,55,58,-3,43
+Eredivisie,2011-12,12,Heracles,34,11,7,16,52,62,-10,40
+Eredivisie,2011-12,13,NAC Breda,34,10,8,16,45,54,-9,38
+Eredivisie,2011-12,14,Groningen,34,10,7,17,41,61,-20,37
+Eredivisie,2011-12,15,ADO Den Haag,34,8,8,18,38,67,-29,32
+Eredivisie,2011-12,16,VVV Venlo,34,9,4,21,42,78,-36,31
+Eredivisie,2011-12,17,De Graafschap,34,6,6,22,36,74,-38,24
+Eredivisie,2011-12,18,Excelsior,34,4,7,23,28,76,-48,19
+Eredivisie,2012-13,1,Ajax,34,22,10,2,83,31,52,76
+Eredivisie,2012-13,2,PSV Eindhoven,34,22,3,9,103,43,60,69
+Eredivisie,2012-13,3,Feyenoord,34,21,6,7,64,38,26,69
+Eredivisie,2012-13,4,Vitesse,34,19,7,8,68,42,26,64
+Eredivisie,2012-13,5,Utrecht,34,19,6,9,55,41,14,63
+Eredivisie,2012-13,6,Twente,34,17,11,6,60,33,27,62
+Eredivisie,2012-13,7,Groningen,34,12,7,15,36,53,-17,43
+Eredivisie,2012-13,8,Heerenveen,34,11,9,14,50,63,-13,42
+Eredivisie,2012-13,9,ADO Den Haag,34,9,13,12,49,63,-14,40
+Eredivisie,2012-13,10,AZ Alkmaar,34,10,9,15,56,54,2,39
+Eredivisie,2012-13,11,PEC Zwolle,34,10,9,15,42,55,-13,39
+Eredivisie,2012-13,12,Heracles,34,9,11,14,58,71,-13,38
+Eredivisie,2012-13,13,NAC Breda,34,10,8,16,40,56,-16,38
+Eredivisie,2012-13,14,RKC Waalwijk,34,9,10,15,39,48,-9,37
+Eredivisie,2012-13,15,NEC Nijmegen,34,10,7,17,44,66,-22,37
+Eredivisie,2012-13,16,Roda JC,34,7,12,15,51,69,-18,33
+Eredivisie,2012-13,17,VVV Venlo,34,6,10,18,33,62,-29,28
+Eredivisie,2012-13,18,Willem II,34,5,8,21,33,76,-43,23
+Eredivisie,2013-14,1,Ajax,34,20,11,3,69,28,41,71
+Eredivisie,2013-14,2,Feyenoord,34,20,7,7,76,40,36,67
+Eredivisie,2013-14,3,Twente,34,17,12,5,72,37,35,63
+Eredivisie,2013-14,4,PSV Eindhoven,34,18,5,11,60,45,15,59
+Eredivisie,2013-14,5,Heerenveen,34,16,9,9,72,51,21,57
+Eredivisie,2013-14,6,Vitesse,34,15,10,9,65,49,16,55
+Eredivisie,2013-14,7,Groningen,34,14,9,11,57,53,4,51
+Eredivisie,2013-14,8,AZ Alkmaar,34,13,8,13,54,50,4,47
+Eredivisie,2013-14,9,ADO Den Haag,34,12,7,15,45,64,-19,43
+Eredivisie,2013-14,10,Utrecht,34,11,8,15,46,65,-19,41
+Eredivisie,2013-14,11,PEC Zwolle,34,9,13,12,47,49,-2,40
+Eredivisie,2013-14,12,Cambuur,34,10,9,15,40,50,-10,39
+Eredivisie,2013-14,13,Go Ahead Eagles,34,10,8,16,45,69,-24,38
+Eredivisie,2013-14,14,Heracles,34,10,7,17,45,59,-14,37
+Eredivisie,2013-14,15,NAC Breda,34,8,11,15,43,54,-11,35
+Eredivisie,2013-14,16,RKC Waalwijk,34,7,11,16,44,64,-20,32
+Eredivisie,2013-14,17,NEC Nijmegen,34,5,15,14,54,82,-28,30
+Eredivisie,2013-14,18,Roda JC,34,7,8,19,44,69,-25,29
+Eredivisie,2014-15,1,PSV Eindhoven,34,29,1,4,92,31,61,88
+Eredivisie,2014-15,2,Ajax,34,21,8,5,69,29,40,71
+Eredivisie,2014-15,3,AZ Alkmaar,34,19,5,10,63,56,7,62
+Eredivisie,2014-15,4,Feyenoord,34,17,8,9,56,39,17,59
+Eredivisie,2014-15,5,Vitesse,34,16,10,8,66,43,23,58
+Eredivisie,2014-15,6,PEC Zwolle,34,16,5,13,59,43,16,53
+Eredivisie,2014-15,7,Heerenveen,34,13,11,10,53,46,7,50
+Eredivisie,2014-15,8,Twente,34,13,10,11,56,51,5,49
+Eredivisie,2014-15,9,Groningen,34,11,13,10,49,53,-4,46
+Eredivisie,2014-15,10,Willem II,34,13,7,14,46,50,-4,46
+Eredivisie,2014-15,11,Utrecht,34,11,8,15,60,62,-2,41
+Eredivisie,2014-15,12,Cambuur,34,11,8,15,46,56,-10,41
+Eredivisie,2014-15,13,ADO Den Haag,34,9,10,15,44,53,-9,37
+Eredivisie,2014-15,14,Heracles,34,11,4,19,47,64,-17,37
+Eredivisie,2014-15,15,Excelsior,34,6,14,14,47,63,-16,32
+Eredivisie,2014-15,16,NAC Breda,34,6,10,18,36,68,-32,28
+Eredivisie,2014-15,17,Go Ahead Eagles,34,7,6,21,29,59,-30,27
+Eredivisie,2014-15,18,Dordrecht,34,4,8,22,24,76,-52,20
+Eredivisie,2015-16,1,PSV Eindhoven,34,26,6,2,88,32,56,84
+Eredivisie,2015-16,2,Ajax,34,25,7,2,81,21,60,82
+Eredivisie,2015-16,3,Feyenoord,34,19,6,9,62,40,22,63
+Eredivisie,2015-16,4,AZ Alkmaar,34,18,5,11,70,53,17,59
+Eredivisie,2015-16,5,Utrecht,34,15,8,11,57,48,9,53
+Eredivisie,2015-16,6,Heracles,34,14,9,11,47,49,-2,51
+Eredivisie,2015-16,7,Groningen,34,14,8,12,41,48,-7,50
+Eredivisie,2015-16,8,PEC Zwolle,34,14,6,14,56,54,2,48
+Eredivisie,2015-16,9,Vitesse,34,12,10,12,55,38,17,46
+Eredivisie,2015-16,10,NEC Nijmegen,34,13,7,14,37,42,-5,46
+Eredivisie,2015-16,11,ADO Den Haag,34,10,13,11,48,49,-1,43
+Eredivisie,2015-16,12,Twente,34,12,7,15,49,64,-15,43
+Eredivisie,2015-16,13,Heerenveen,34,11,9,14,46,61,-15,42
+Eredivisie,2015-16,14,Roda JC,34,8,10,16,34,55,-21,34
+Eredivisie,2015-16,15,Excelsior,34,7,9,18,34,60,-26,30
+Eredivisie,2015-16,16,Willem II,34,6,11,17,35,53,-18,29
+Eredivisie,2015-16,17,De Graafschap,34,5,8,21,39,66,-27,23
+Eredivisie,2015-16,18,Cambuur,34,3,9,22,33,79,-46,18
+Eredivisie,2016-17,1,Feyenoord,34,26,4,4,86,25,61,82
+Eredivisie,2016-17,2,Ajax,34,25,6,3,79,23,56,81
+Eredivisie,2016-17,3,PSV Eindhoven,34,22,10,2,68,23,45,76
+Eredivisie,2016-17,4,Utrecht,34,18,8,8,54,38,16,62
+Eredivisie,2016-17,5,Vitesse,34,15,6,13,51,40,11,51
+Eredivisie,2016-17,6,AZ Alkmaar,34,12,13,9,56,52,4,49
+Eredivisie,2016-17,7,Twente,34,12,9,13,48,50,-2,45
+Eredivisie,2016-17,8,Groningen,34,10,13,11,55,51,4,43
+Eredivisie,2016-17,9,Heerenveen,34,12,7,15,54,53,1,43
+Eredivisie,2016-17,10,Heracles,34,12,7,15,53,55,-2,43
+Eredivisie,2016-17,11,ADO Den Haag,34,11,5,18,37,59,-22,38
+Eredivisie,2016-17,12,Excelsior,34,9,10,15,43,60,-17,37
+Eredivisie,2016-17,13,Willem II,34,9,9,16,29,44,-15,36
+Eredivisie,2016-17,14,PEC Zwolle,34,9,8,17,39,67,-28,35
+Eredivisie,2016-17,15,Sparta Rotterdam,34,9,7,18,42,61,-19,34
+Eredivisie,2016-17,16,NEC Nijmegen,34,9,7,18,32,59,-27,34
+Eredivisie,2016-17,17,Roda JC,34,7,12,15,26,51,-25,33
+Eredivisie,2016-17,18,Go Ahead Eagles,34,6,5,23,32,73,-41,23
+Eredivisie,2017-18,1,PSV Eindhoven,34,26,5,3,87,39,48,83
+Eredivisie,2017-18,2,Ajax,34,25,4,5,89,33,56,79
+Eredivisie,2017-18,3,AZ Alkmaar,34,22,5,7,72,38,34,71
+Eredivisie,2017-18,4,Feyenoord,34,20,6,8,76,39,37,66
+Eredivisie,2017-18,5,Utrecht,34,14,12,8,58,53,5,54
+Eredivisie,2017-18,6,Vitesse,34,13,10,11,63,47,16,49
+Eredivisie,2017-18,7,ADO Den Haag,34,13,8,13,45,53,-8,47
+Eredivisie,2017-18,8,Heerenveen,34,12,10,12,48,53,-5,46
+Eredivisie,2017-18,9,PEC Zwolle,34,12,8,14,42,54,-12,44
+Eredivisie,2017-18,10,Heracles,34,11,9,14,50,64,-14,42
+Eredivisie,2017-18,11,Excelsior,34,11,7,16,41,56,-15,40
+Eredivisie,2017-18,12,Groningen,34,8,14,12,50,50,0,38
+Eredivisie,2017-18,13,Willem II,34,10,7,17,50,63,-13,37
+Eredivisie,2017-18,14,NAC Breda,34,9,7,18,41,57,-16,34
+Eredivisie,2017-18,15,VVV Venlo,34,7,13,14,35,54,-19,34
+Eredivisie,2017-18,16,Roda JC,34,8,6,20,42,69,-27,30
+Eredivisie,2017-18,17,Sparta Rotterdam,34,7,6,21,34,75,-41,27
+Eredivisie,2017-18,18,Twente,34,5,9,20,37,63,-26,24
+Eredivisie,2018-19,1,Ajax,34,28,2,4,119,32,87,86
+Eredivisie,2018-19,2,PSV Eindhoven,34,26,5,3,98,26,72,83
+Eredivisie,2018-19,3,Feyenoord,34,20,5,9,75,41,34,65
+Eredivisie,2018-19,4,AZ Alkmaar,34,17,7,10,64,43,21,58
+Eredivisie,2018-19,5,Vitesse,34,14,11,9,70,51,19,53
+Eredivisie,2018-19,6,Utrecht,34,15,8,11,60,51,9,53
+Eredivisie,2018-19,7,Heracles,34,15,3,16,61,68,-7,48
+Eredivisie,2018-19,8,Groningen,34,13,6,15,39,41,-2,45
+Eredivisie,2018-19,9,ADO Den Haag,34,12,9,13,58,63,-5,45
+Eredivisie,2018-19,10,Willem II,34,13,5,16,58,72,-14,44
+Eredivisie,2018-19,11,Heerenveen,34,10,11,13,64,73,-9,41
+Eredivisie,2018-19,12,VVV Venlo,34,11,8,15,47,63,-16,41
+Eredivisie,2018-19,13,PEC Zwolle,34,11,6,17,44,57,-13,39
+Eredivisie,2018-19,14,FC Emmen,34,10,8,16,41,72,-31,38
+Eredivisie,2018-19,15,Fortuna Sittard,34,9,7,18,50,80,-30,34
+Eredivisie,2018-19,16,Excelsior,34,9,6,19,46,79,-33,33
+Eredivisie,2018-19,17,De Graafschap,34,8,5,21,38,75,-37,29
+Eredivisie,2018-19,18,NAC Breda,34,5,8,21,29,74,-45,23
+Eredivisie,2019-20,1,Ajax,25,18,2,5,68,23,45,56
+Eredivisie,2019-20,2,AZ Alkmaar,25,18,2,5,54,17,37,56
+Eredivisie,2019-20,3,Feyenoord,25,14,8,3,50,35,15,50
+Eredivisie,2019-20,4,PSV Eindhoven,26,14,7,5,54,28,26,49
+Eredivisie,2019-20,5,Willem II,26,13,5,8,37,34,3,44
+Eredivisie,2019-20,6,Utrecht,25,12,5,8,50,34,16,41
+Eredivisie,2019-20,7,Vitesse,26,12,5,9,45,35,10,41
+Eredivisie,2019-20,8,Heracles,26,10,6,10,40,34,6,36
+Eredivisie,2019-20,9,Groningen,26,10,5,11,27,26,1,35
+Eredivisie,2019-20,10,Heerenveen,26,8,9,9,41,41,0,33
+Eredivisie,2019-20,11,Sparta Rotterdam,26,9,6,11,41,45,-4,33
+Eredivisie,2019-20,12,FC Emmen,26,9,5,12,32,45,-13,32
+Eredivisie,2019-20,13,VVV Venlo,26,8,4,14,24,51,-27,28
+Eredivisie,2019-20,14,Twente,26,7,6,13,34,46,-12,27
+Eredivisie,2019-20,15,PEC Zwolle,26,7,5,14,37,55,-18,26
+Eredivisie,2019-20,16,Fortuna Sittard,26,6,8,12,29,52,-23,26
+Eredivisie,2019-20,17,ADO Den Haag,26,4,7,15,25,54,-29,19
+Eredivisie,2019-20,18,RKC Waalwijk,26,4,3,19,27,60,-33,15
+Eredivisie,2020-21,1,Ajax,34,28,4,2,102,23,79,88
+Eredivisie,2020-21,2,PSV Eindhoven,34,21,9,4,74,35,39,72
+Eredivisie,2020-21,3,AZ Alkmaar,34,21,8,5,75,41,34,71
+Eredivisie,2020-21,4,Vitesse,34,18,7,9,52,38,14,61
+Eredivisie,2020-21,5,Feyenoord,34,16,11,7,64,36,28,59
+Eredivisie,2020-21,6,Utrecht,34,13,14,7,52,41,11,53
+Eredivisie,2020-21,7,Groningen,34,14,8,12,40,37,3,50
+Eredivisie,2020-21,8,Sparta Rotterdam,34,13,8,13,49,48,1,47
+Eredivisie,2020-21,9,Heracles,34,12,8,14,42,53,-11,44
+Eredivisie,2020-21,10,Twente,34,10,11,13,48,50,-2,41
+Eredivisie,2020-21,11,Fortuna Sittard,34,12,5,17,50,58,-8,41
+Eredivisie,2020-21,12,Heerenveen,34,9,12,13,43,49,-6,39
+Eredivisie,2020-21,13,PEC Zwolle,34,9,11,14,44,53,-9,38
+Eredivisie,2020-21,14,Willem II,34,8,7,19,40,68,-28,31
+Eredivisie,2020-21,15,RKC Waalwijk,34,7,9,18,33,55,-22,30
+Eredivisie,2020-21,16,FC Emmen,34,7,9,18,40,68,-28,30
+Eredivisie,2020-21,17,VVV Venlo,34,6,5,23,43,91,-48,23
+Eredivisie,2020-21,18,ADO Den Haag,34,4,10,20,29,76,-47,22
+Eredivisie,2021-22,1,Ajax,34,26,5,3,98,19,79,83
+Eredivisie,2021-22,2,PSV Eindhoven,34,26,3,5,86,42,44,81
+Eredivisie,2021-22,3,Feyenoord,34,22,5,7,76,34,42,71
+Eredivisie,2021-22,4,Twente,34,20,8,6,55,37,18,68
+Eredivisie,2021-22,5,AZ Alkmaar,34,18,7,9,64,44,20,61
+Eredivisie,2021-22,6,Vitesse,34,15,6,13,42,51,-9,51
+Eredivisie,2021-22,7,Utrecht,34,12,11,11,51,46,5,47
+Eredivisie,2021-22,8,Heerenveen,34,11,8,15,37,50,-13,41
+Eredivisie,2021-22,9,Cambuur,34,11,6,17,53,70,-17,39
+Eredivisie,2021-22,10,RKC Waalwijk,34,9,11,14,40,51,-11,38
+Eredivisie,2021-22,11,NEC Nijmegen,34,10,8,16,38,52,-14,38
+Eredivisie,2021-22,12,Groningen,34,9,9,16,41,55,-14,36
+Eredivisie,2021-22,13,Go Ahead Eagles,34,10,6,18,37,51,-14,36
+Eredivisie,2021-22,14,Sparta Rotterdam,34,8,11,15,30,48,-18,35
+Eredivisie,2021-22,15,Fortuna Sittard,34,10,5,19,36,67,-31,35
+Eredivisie,2021-22,16,Heracles,34,9,7,18,33,49,-16,34
+Eredivisie,2021-22,17,Willem II,34,9,6,19,32,57,-25,33
+Eredivisie,2021-22,18,PEC Zwolle,34,7,6,21,26,52,-26,27
+Eredivisie,2022-23,1,Feyenoord,34,25,7,2,81,30,51,82
+Eredivisie,2022-23,2,PSV Eindhoven,34,23,6,5,89,40,49,75
+Eredivisie,2022-23,3,Ajax,34,20,9,5,86,38,48,69
+Eredivisie,2022-23,4,AZ Alkmaar,34,20,7,7,68,35,33,67
+Eredivisie,2022-23,5,Twente,34,18,10,6,66,27,39,64
+Eredivisie,2022-23,6,Sparta Rotterdam,34,17,8,9,60,37,23,59
+Eredivisie,2022-23,7,Utrecht,34,15,9,10,55,50,5,54
+Eredivisie,2022-23,8,Heerenveen,34,12,10,12,44,50,-6,46
+Eredivisie,2022-23,9,RKC Waalwijk,34,11,8,15,50,64,-14,41
+Eredivisie,2022-23,10,Vitesse,34,10,10,14,45,50,-5,40
+Eredivisie,2022-23,11,Go Ahead Eagles,34,10,10,14,46,56,-10,40
+Eredivisie,2022-23,12,NEC Nijmegen,34,8,15,11,42,45,-3,39
+Eredivisie,2022-23,13,Fortuna Sittard,34,10,6,18,39,62,-23,36
+Eredivisie,2022-23,14,Volendam,34,10,6,18,42,71,-29,36
+Eredivisie,2022-23,15,Excelsior,34,9,5,20,32,71,-39,32
+Eredivisie,2022-23,16,FC Emmen,34,6,10,18,33,65,-32,28
+Eredivisie,2022-23,17,Cambuur,34,5,4,25,26,69,-43,19
+Eredivisie,2022-23,18,Groningen,34,4,6,24,31,75,-44,18
+Eredivisie,2023-24,1,PSV Eindhoven,34,29,4,1,111,21,90,91
+Eredivisie,2023-24,2,Feyenoord,34,26,6,2,92,26,66,84
+Eredivisie,2023-24,3,Twente,34,21,6,7,69,36,33,69
+Eredivisie,2023-24,4,AZ Alkmaar,34,19,8,7,70,39,31,65
+Eredivisie,2023-24,5,Ajax,34,15,11,8,74,61,13,56
+Eredivisie,2023-24,6,NEC Nijmegen,34,14,11,9,68,51,17,53
+Eredivisie,2023-24,7,Utrecht,34,13,11,10,49,47,2,50
+Eredivisie,2023-24,8,Sparta Rotterdam,34,14,7,13,51,48,3,49
+Eredivisie,2023-24,9,Go Ahead Eagles,34,12,10,12,47,46,1,46
+Eredivisie,2023-24,10,Fortuna Sittard,34,9,11,14,37,56,-19,38
+Eredivisie,2023-24,11,Heerenveen,34,10,7,17,53,70,-17,37
+Eredivisie,2023-24,12,PEC Zwolle,34,9,9,16,45,67,-22,36
+Eredivisie,2023-24,13,Almere City,34,7,13,14,33,59,-26,34
+Eredivisie,2023-24,14,Heracles,34,9,6,19,41,74,-33,33
+Eredivisie,2023-24,15,RKC Waalwijk,34,7,8,19,38,56,-18,29
+Eredivisie,2023-24,16,Excelsior,34,6,11,17,50,73,-23,29
+Eredivisie,2023-24,17,Vitesse,34,6,6,22,30,74,-44,24
+Eredivisie,2023-24,18,Volendam,34,4,7,23,34,88,-54,19
+Eredivisie,2024-25,1,PSV Eindhoven,34,25,4,5,103,39,64,79
+Eredivisie,2024-25,2,Ajax,34,24,6,4,67,32,35,78
+Eredivisie,2024-25,3,Feyenoord,34,20,8,6,76,38,38,68
+Eredivisie,2024-25,4,Utrecht,34,18,10,6,62,45,17,64
+Eredivisie,2024-25,5,AZ Alkmaar,34,16,9,9,58,37,21,57
+Eredivisie,2024-25,6,Twente,34,15,9,10,62,49,13,54
+Eredivisie,2024-25,7,Go Ahead Eagles,34,14,9,11,57,55,2,51
+Eredivisie,2024-25,8,NEC Nijmegen,34,12,7,15,51,46,5,43
+Eredivisie,2024-25,9,Heerenveen,34,12,7,15,42,57,-15,43
+Eredivisie,2024-25,10,PEC Zwolle,34,10,11,13,43,51,-8,41
+Eredivisie,2024-25,11,Fortuna Sittard,34,11,8,15,37,54,-17,41
+Eredivisie,2024-25,12,Sparta Rotterdam,34,9,12,13,39,43,-4,39
+Eredivisie,2024-25,13,Groningen,34,10,9,15,40,53,-13,39
+Eredivisie,2024-25,14,Heracles,34,9,11,14,42,63,-21,38
+Eredivisie,2024-25,15,NAC Breda,34,8,9,17,34,58,-24,33
+Eredivisie,2024-25,16,Willem II,34,6,8,20,34,56,-22,26
+Eredivisie,2024-25,17,RKC Waalwijk,34,6,7,21,44,74,-30,25
+Eredivisie,2024-25,18,Almere City,34,4,10,20,23,64,-41,22
+Eredivisie,2025-26,1,PSV Eindhoven,34,27,3,4,101,45,56,84
+Eredivisie,2025-26,2,Feyenoord,34,19,8,7,70,44,26,65
+Eredivisie,2025-26,3,NEC Nijmegen,34,16,11,7,77,53,24,59
+Eredivisie,2025-26,4,Twente,34,15,13,6,59,40,19,58
+Eredivisie,2025-26,5,Ajax,34,14,14,6,62,41,21,56
+Eredivisie,2025-26,6,Utrecht,34,15,8,11,55,42,13,53
+Eredivisie,2025-26,7,AZ Alkmaar,34,14,10,10,58,51,7,52
+Eredivisie,2025-26,8,Heerenveen,34,14,9,11,57,53,4,51
+Eredivisie,2025-26,9,Groningen,34,14,6,14,49,45,4,48
+Eredivisie,2025-26,10,Sparta Rotterdam,34,12,7,15,40,62,-22,43
+Eredivisie,2025-26,11,Fortuna Sittard,34,11,6,17,49,63,-14,39
+Eredivisie,2025-26,12,Go Ahead Eagles,34,8,14,12,54,53,1,38
+Eredivisie,2025-26,13,Excelsior,34,10,8,16,43,56,-13,38
+Eredivisie,2025-26,14,Telstar,34,9,10,15,49,55,-6,37
+Eredivisie,2025-26,15,PEC Zwolle,34,9,10,15,44,71,-27,37
+Eredivisie,2025-26,16,Volendam,34,8,8,18,35,55,-20,32
+Eredivisie,2025-26,17,NAC Breda,34,6,11,17,35,58,-23,29
+Eredivisie,2025-26,18,Heracles,34,5,4,25,35,85,-50,19
+Eredivisie,2026-27,1,PSV Eindhoven,17,13,2,2,55,18,37,41
+Eredivisie,2026-27,2,Ajax,17,10,6,1,42,17,25,36
+Eredivisie,2026-27,3,Heerenveen,17,10,4,3,34,19,15,34
+Eredivisie,2026-27,4,Twente,16,10,3,3,39,17,22,33
+Eredivisie,2026-27,5,AZ Alkmaar,17,9,3,5,34,22,12,30
+Eredivisie,2026-27,6,Feyenoord,17,7,5,5,45,32,13,26
+Eredivisie,2026-27,7,Fortuna Sittard,17,6,6,5,23,25,-2,24
+Eredivisie,2026-27,8,NEC Nijmegen,17,6,5,6,28,26,2,23
+Eredivisie,2026-27,9,Groningen,17,6,5,6,40,39,1,23
+Eredivisie,2026-27,10,Go Ahead Eagles,17,5,6,6,27,37,-10,21
+Eredivisie,2026-27,11,Excelsior,16,6,2,8,23,34,-11,20
+Eredivisie,2026-27,12,Cambuur,17,5,4,8,33,37,-4,19
+Eredivisie,2026-27,13,Utrecht,17,5,4,8,28,44,-16,19
+Eredivisie,2026-27,14,PEC Zwolle,17,4,5,8,17,29,-12,17
+Eredivisie,2026-27,15,Sparta Rotterdam,16,4,4,8,26,40,-14,16
+Eredivisie,2026-27,16,Telstar,17,3,5,9,23,34,-11,14
+Eredivisie,2026-27,17,ADO Den Haag,16,2,4,10,19,35,-16,10
+Eredivisie,2026-27,18,Willem II,17,1,5,11,14,45,-31,8
 La Liga,1928-29,1,Barcelona,18,11,3,4,37,23,14,36
 La Liga,1928-29,2,Real Madrid,18,11,1,6,40,27,13,34
 La Liga,1928-29,3,Athletic Club,18,8,4,6,43,33,10,28
@@ -4827,10 +5739,10 @@ Premier League,1907-08,11,Nott'm Forest,38,13,11,14,59,62,-3,50
 Premier League,1907-08,12,Chelsea,38,14,8,16,53,62,-9,50
 Premier League,1907-08,13,Bristol City,38,12,12,14,58,61,-3,48
 Premier League,1907-08,14,Preston North End,38,12,12,14,47,53,-6,48
-Premier League,1907-08,15,Blackburn,38,12,12,14,51,63,-12,48
-Premier League,1907-08,16,Arsenal,38,12,12,14,51,63,-12,48
-Premier League,1907-08,17,Bolton,38,14,5,19,52,58,-6,47
-Premier League,1907-08,18,Sheffield United,38,12,11,15,52,58,-6,47
+Premier League,1907-08,15,Arsenal,38,12,12,14,51,63,-12,48
+Premier League,1907-08,16,Blackburn,38,12,12,14,51,63,-12,48
+Premier League,1907-08,17,Sheffield United,38,12,11,15,52,58,-6,47
+Premier League,1907-08,18,Bolton,38,14,5,19,52,58,-6,47
 Premier League,1907-08,19,Notts County,38,13,8,17,39,51,-12,47
 Premier League,1907-08,20,Birmingham,38,9,12,17,40,60,-20,39
 Premier League,1908-09,1,Newcastle,38,24,5,9,65,41,24,77
@@ -7124,6 +8036,584 @@ Premier League,2026-27,17,Fulham,16,2,7,7,15,23,-8,13
 Premier League,2026-27,18,Crystal Palace,16,3,3,10,22,38,-16,12
 Premier League,2026-27,19,Ipswich,16,3,3,10,18,35,-17,12
 Premier League,2026-27,20,Man United,16,2,5,9,21,35,-14,11
+Primeira Liga,1994-95,1,Porto,34,29,4,1,72,15,57,91
+Primeira Liga,1994-95,2,Sporting CP,34,22,9,3,57,22,35,75
+Primeira Liga,1994-95,3,Benfica,34,22,5,7,61,28,33,71
+Primeira Liga,1994-95,4,Vitória de Guimarães,34,16,10,8,54,43,11,58
+Primeira Liga,1994-95,5,Farense,34,16,5,13,44,38,6,53
+Primeira Liga,1994-95,6,Leiria,34,13,10,11,41,44,-3,49
+Primeira Liga,1994-95,7,Tirsense,34,14,6,14,35,34,1,48
+Primeira Liga,1994-95,8,Marítimo,34,12,11,11,41,45,-4,47
+Primeira Liga,1994-95,9,Boavista,34,12,8,14,40,49,-9,44
+Primeira Liga,1994-95,10,Braga,34,11,10,13,34,42,-8,43
+Primeira Liga,1994-95,11,Salgueiros,34,11,7,16,43,50,-7,40
+Primeira Liga,1994-95,12,Belenenses,34,10,7,17,30,39,-9,37
+Primeira Liga,1994-95,13,Chaves,34,10,7,17,33,49,-16,37
+Primeira Liga,1994-95,14,Gil Vicente,34,7,13,14,30,40,-10,34
+Primeira Liga,1994-95,15,Est Amadora,34,6,14,14,27,40,-13,32
+Primeira Liga,1994-95,16,União da Madeira,34,7,10,17,30,54,-24,31
+Primeira Liga,1994-95,17,Beira Mar,34,8,5,21,33,54,-21,29
+Primeira Liga,1994-95,18,Vitória de Setúbal,34,3,13,18,25,44,-19,22
+Primeira Liga,1995-96,1,Porto,34,26,6,2,84,20,64,84
+Primeira Liga,1995-96,2,Benfica,34,22,7,5,57,27,30,73
+Primeira Liga,1995-96,3,Sporting CP,34,19,10,5,69,27,42,67
+Primeira Liga,1995-96,4,Boavista,34,19,8,7,59,28,31,65
+Primeira Liga,1995-96,5,Vitória de Guimarães,34,19,5,10,55,39,16,62
+Primeira Liga,1995-96,6,Belenenses,34,14,9,11,53,33,20,51
+Primeira Liga,1995-96,7,Leiria,34,14,5,15,38,50,-12,47
+Primeira Liga,1995-96,8,Braga,34,12,9,13,44,47,-3,45
+Primeira Liga,1995-96,9,Marítimo,34,12,7,15,39,53,-14,43
+Primeira Liga,1995-96,10,Farense,34,10,6,18,36,45,-9,36
+Primeira Liga,1995-96,11,Salgueiros,34,7,15,12,39,49,-10,36
+Primeira Liga,1995-96,12,Gil Vicente,34,9,9,16,31,49,-18,36
+Primeira Liga,1995-96,13,Est Amadora,34,7,14,13,35,50,-15,35
+Primeira Liga,1995-96,14,Chaves,34,9,7,18,38,56,-18,34
+Primeira Liga,1995-96,15,Leca,34,9,7,18,29,55,-26,34
+Primeira Liga,1995-96,16,Felgueiras,34,8,9,17,29,47,-18,33
+Primeira Liga,1995-96,17,Campomaiorense,34,10,3,21,32,69,-37,33
+Primeira Liga,1995-96,18,Tirsense,34,7,10,17,30,53,-23,31
+Primeira Liga,1996-97,1,Porto,34,27,4,3,80,24,56,85
+Primeira Liga,1996-97,2,Sporting CP,34,22,6,6,55,19,36,72
+Primeira Liga,1996-97,3,Benfica,34,17,7,10,49,30,19,58
+Primeira Liga,1996-97,4,Braga,34,15,10,9,39,40,-1,55
+Primeira Liga,1996-97,5,Vitória de Guimarães,34,15,8,11,51,46,5,53
+Primeira Liga,1996-97,6,Salgueiros,34,14,10,10,49,48,1,52
+Primeira Liga,1996-97,7,Boavista,34,12,13,9,62,39,23,49
+Primeira Liga,1996-97,8,Est Amadora,34,12,11,11,39,38,1,47
+Primeira Liga,1996-97,9,Marítimo,34,13,8,13,39,38,1,47
+Primeira Liga,1996-97,10,Chaves,34,12,10,12,39,45,-6,46
+Primeira Liga,1996-97,11,Farense,34,10,12,12,34,34,0,42
+Primeira Liga,1996-97,12,Vitória de Setúbal,34,10,10,14,38,42,-4,40
+Primeira Liga,1996-97,13,Belenenses,34,10,10,14,37,50,-13,40
+Primeira Liga,1996-97,14,Leca,34,9,9,16,33,42,-9,36
+Primeira Liga,1996-97,15,Rio Ave,34,8,11,15,35,42,-7,35
+Primeira Liga,1996-97,16,Espinho,34,9,6,19,27,56,-29,33
+Primeira Liga,1996-97,17,Leiria,34,8,6,20,25,53,-28,30
+Primeira Liga,1996-97,18,Gil Vicente,34,4,7,23,29,74,-45,19
+Primeira Liga,1997-98,1,Porto,34,24,5,5,75,38,37,77
+Primeira Liga,1997-98,2,Benfica,34,20,8,6,62,29,33,68
+Primeira Liga,1997-98,3,Vitória de Guimarães,34,17,8,9,42,25,17,59
+Primeira Liga,1997-98,4,Sporting CP,34,15,11,8,45,33,12,56
+Primeira Liga,1997-98,5,Marítimo,34,16,8,10,44,35,9,56
+Primeira Liga,1997-98,6,Boavista,34,15,10,9,54,31,23,55
+Primeira Liga,1997-98,7,Est Amadora,34,14,8,12,42,41,1,50
+Primeira Liga,1997-98,8,Salgueiros,34,13,10,11,48,44,4,49
+Primeira Liga,1997-98,9,Rio Ave,34,12,10,12,43,43,0,46
+Primeira Liga,1997-98,10,Braga,34,11,12,11,48,49,-1,45
+Primeira Liga,1997-98,11,Campomaiorense,34,11,7,16,53,58,-5,40
+Primeira Liga,1997-98,12,Leca,34,10,8,16,29,52,-23,38
+Primeira Liga,1997-98,13,Vitória de Setúbal,34,10,7,17,38,43,-5,37
+Primeira Liga,1997-98,14,Farense,34,8,13,13,41,50,-9,37
+Primeira Liga,1997-98,15,Académica,34,8,12,14,27,41,-14,36
+Primeira Liga,1997-98,16,Chaves,34,10,5,19,31,55,-24,35
+Primeira Liga,1997-98,17,Varzim,34,6,11,17,26,51,-25,29
+Primeira Liga,1997-98,18,Belenenses,34,5,9,20,22,52,-30,24
+Primeira Liga,1998-99,1,Porto,34,24,7,3,85,26,59,79
+Primeira Liga,1998-99,2,Boavista,34,20,11,3,57,29,28,71
+Primeira Liga,1998-99,3,Benfica,34,19,8,7,71,29,42,65
+Primeira Liga,1998-99,4,Sporting CP,34,17,12,5,64,32,32,63
+Primeira Liga,1998-99,5,Vitória de Setúbal,34,15,8,11,37,38,-1,53
+Primeira Liga,1998-99,6,Leiria,34,14,10,10,36,29,7,52
+Primeira Liga,1998-99,7,Vitória de Guimarães,34,14,8,12,53,41,12,50
+Primeira Liga,1998-99,8,Est Amadora,34,11,12,11,33,40,-7,45
+Primeira Liga,1998-99,9,Braga,34,10,12,12,38,50,-12,42
+Primeira Liga,1998-99,10,Marítimo,34,10,11,13,44,45,-1,41
+Primeira Liga,1998-99,11,Farense,34,10,9,15,39,54,-15,39
+Primeira Liga,1998-99,12,Salgueiros,34,7,17,10,45,55,-10,38
+Primeira Liga,1998-99,13,Campomaiorense,34,10,7,17,41,51,-10,37
+Primeira Liga,1998-99,14,Alverca,34,8,11,15,36,50,-14,35
+Primeira Liga,1998-99,15,Rio Ave,34,8,11,15,26,47,-21,35
+Primeira Liga,1998-99,16,Beira Mar,34,6,15,13,36,53,-17,33
+Primeira Liga,1998-99,17,Chaves,34,5,10,19,39,70,-31,25
+Primeira Liga,1998-99,18,Académica,34,4,9,21,30,71,-41,21
+Primeira Liga,1999-00,1,Sporting CP,34,23,8,3,57,22,35,77
+Primeira Liga,1999-00,2,Porto,34,22,7,5,66,26,40,73
+Primeira Liga,1999-00,3,Benfica,34,21,6,7,58,33,25,69
+Primeira Liga,1999-00,4,Boavista,34,16,7,11,40,31,9,55
+Primeira Liga,1999-00,5,Gil Vicente,34,14,11,9,48,34,14,53
+Primeira Liga,1999-00,6,Marítimo,34,13,11,10,42,36,6,50
+Primeira Liga,1999-00,7,Vitória de Guimarães,34,14,6,14,48,43,5,48
+Primeira Liga,1999-00,8,Est Amadora,34,10,15,9,40,35,5,45
+Primeira Liga,1999-00,9,Braga,34,12,7,15,44,45,-1,43
+Primeira Liga,1999-00,10,Leiria,34,10,12,12,31,35,-4,42
+Primeira Liga,1999-00,11,Alverca,34,11,8,15,39,48,-9,41
+Primeira Liga,1999-00,12,Belenenses,34,9,13,12,36,38,-2,40
+Primeira Liga,1999-00,13,Campomaiorense,34,10,6,18,31,51,-20,36
+Primeira Liga,1999-00,14,Farense,34,8,11,15,35,60,-25,35
+Primeira Liga,1999-00,15,Salgueiros,34,9,7,18,30,49,-19,34
+Primeira Liga,1999-00,16,Rio Ave,34,8,9,17,34,54,-20,33
+Primeira Liga,1999-00,17,Vitória de Setúbal,34,9,6,19,25,49,-24,33
+Primeira Liga,1999-00,18,Santa Clara,34,7,10,17,35,50,-15,31
+Primeira Liga,2000-01,1,Boavista,34,23,8,3,63,22,41,77
+Primeira Liga,2000-01,2,Porto,34,24,4,6,73,27,46,76
+Primeira Liga,2000-01,3,Sporting CP,34,19,5,10,56,37,19,62
+Primeira Liga,2000-01,4,Braga,34,16,9,9,58,48,10,57
+Primeira Liga,2000-01,5,Leiria,34,15,11,8,46,41,5,56
+Primeira Liga,2000-01,6,Benfica,34,15,9,10,54,44,10,54
+Primeira Liga,2000-01,7,Belenenses,34,14,10,10,43,36,7,52
+Primeira Liga,2000-01,8,Beira Mar,34,14,7,13,45,49,-4,49
+Primeira Liga,2000-01,9,Paços de Ferreira,34,12,12,10,47,39,8,48
+Primeira Liga,2000-01,10,Marítimo,34,12,7,15,34,37,-3,43
+Primeira Liga,2000-01,11,Alverca,34,12,7,15,45,52,-7,43
+Primeira Liga,2000-01,12,Salgueiros,34,13,4,17,41,55,-14,43
+Primeira Liga,2000-01,13,Farense,34,10,9,15,37,47,-10,39
+Primeira Liga,2000-01,14,Gil Vicente,34,10,7,17,34,41,-7,37
+Primeira Liga,2000-01,15,Vitória de Guimarães,34,9,9,16,41,49,-8,36
+Primeira Liga,2000-01,16,Campomaiorense,34,7,11,16,29,58,-29,32
+Primeira Liga,2000-01,17,Aves,34,4,10,20,31,68,-37,22
+Primeira Liga,2000-01,18,Est Amadora,34,4,7,23,30,57,-27,19
+Primeira Liga,2001-02,1,Sporting CP,34,22,9,3,74,25,49,75
+Primeira Liga,2001-02,2,Boavista,34,21,7,6,53,20,33,70
+Primeira Liga,2001-02,3,Porto,34,21,5,8,66,34,32,68
+Primeira Liga,2001-02,4,Benfica,34,17,12,5,66,37,29,63
+Primeira Liga,2001-02,5,Belenenses,34,17,6,11,54,44,10,57
+Primeira Liga,2001-02,6,Marítimo,34,17,5,12,48,35,13,56
+Primeira Liga,2001-02,7,Leiria,34,15,10,9,52,35,17,55
+Primeira Liga,2001-02,8,Paços de Ferreira,34,12,10,12,41,44,-3,46
+Primeira Liga,2001-02,9,Braga,34,10,12,12,43,43,0,42
+Primeira Liga,2001-02,10,Vitória de Guimarães,34,11,9,14,35,41,-6,42
+Primeira Liga,2001-02,11,Beira Mar,34,10,9,15,48,56,-8,39
+Primeira Liga,2001-02,12,Vitória de Setúbal,34,9,11,14,40,46,-6,38
+Primeira Liga,2001-02,13,Gil Vicente,34,10,8,16,42,56,-14,38
+Primeira Liga,2001-02,14,Santa Clara,34,9,10,15,32,46,-14,37
+Primeira Liga,2001-02,15,Varzim,34,8,8,18,27,55,-28,32
+Primeira Liga,2001-02,16,Salgueiros,34,8,6,20,29,71,-42,30
+Primeira Liga,2001-02,17,Farense,34,7,7,20,29,63,-34,28
+Primeira Liga,2001-02,18,Alverca,34,7,6,21,39,67,-28,27
+Primeira Liga,2002-03,1,Porto,34,27,5,2,73,26,47,86
+Primeira Liga,2002-03,2,Benfica,34,23,6,5,74,27,47,75
+Primeira Liga,2002-03,3,Sporting CP,34,17,8,9,52,38,14,59
+Primeira Liga,2002-03,4,Vitória de Guimarães,34,14,8,12,47,46,1,50
+Primeira Liga,2002-03,5,Leiria,34,13,10,11,49,47,2,49
+Primeira Liga,2002-03,6,Paços de Ferreira,34,12,9,13,40,47,-7,45
+Primeira Liga,2002-03,7,Gil Vicente,34,13,5,16,42,53,-11,44
+Primeira Liga,2002-03,8,Marítimo,34,13,5,16,36,48,-12,44
+Primeira Liga,2002-03,9,Boavista,34,10,13,11,32,31,1,43
+Primeira Liga,2002-03,10,Belenenses,34,11,10,13,47,48,-1,43
+Primeira Liga,2002-03,11,Nacional,34,9,13,12,40,46,-6,40
+Primeira Liga,2002-03,12,Moreirense,34,9,12,13,42,46,-4,39
+Primeira Liga,2002-03,13,Beira Mar,34,10,9,15,43,50,-7,39
+Primeira Liga,2002-03,14,Braga,34,8,14,12,34,47,-13,38
+Primeira Liga,2002-03,15,Académica,34,8,13,13,38,48,-10,37
+Primeira Liga,2002-03,16,Varzim,34,10,6,18,38,51,-13,36
+Primeira Liga,2002-03,17,Santa Clara,34,8,11,15,39,54,-15,35
+Primeira Liga,2002-03,18,Vitória de Setúbal,34,6,13,15,40,53,-13,31
+Primeira Liga,2003-04,1,Porto,34,25,7,2,63,19,44,82
+Primeira Liga,2003-04,2,Benfica,34,22,8,4,62,28,34,74
+Primeira Liga,2003-04,3,Sporting CP,34,23,4,7,60,33,27,73
+Primeira Liga,2003-04,4,Nacional,34,17,5,12,56,35,21,56
+Primeira Liga,2003-04,5,Braga,34,15,9,10,36,38,-2,54
+Primeira Liga,2003-04,6,Rio Ave,34,12,12,10,42,37,5,48
+Primeira Liga,2003-04,7,Marítimo,34,12,12,10,35,33,2,48
+Primeira Liga,2003-04,8,Boavista,34,12,11,11,32,31,1,47
+Primeira Liga,2003-04,9,Moreirense,34,12,10,12,33,33,0,46
+Primeira Liga,2003-04,10,Leiria,34,11,12,11,43,45,-2,45
+Primeira Liga,2003-04,11,Beira Mar,34,11,8,15,36,45,-9,41
+Primeira Liga,2003-04,12,Gil Vicente,34,10,10,14,43,40,3,40
+Primeira Liga,2003-04,13,Académica,34,11,5,18,40,42,-2,38
+Primeira Liga,2003-04,14,Vitória de Guimarães,34,9,10,15,31,40,-9,37
+Primeira Liga,2003-04,15,Alverca,34,10,5,19,33,49,-16,35
+Primeira Liga,2003-04,16,Belenenses,34,8,11,15,35,54,-19,35
+Primeira Liga,2003-04,17,Paços de Ferreira,34,8,4,22,27,53,-26,28
+Primeira Liga,2003-04,18,Est Amadora,34,4,5,25,22,74,-52,17
+Primeira Liga,2004-05,1,Benfica,34,19,8,7,51,31,20,65
+Primeira Liga,2004-05,2,Porto,34,17,11,6,39,26,13,62
+Primeira Liga,2004-05,3,Sporting CP,34,18,7,9,66,36,30,61
+Primeira Liga,2004-05,4,Braga,34,16,10,8,45,28,17,58
+Primeira Liga,2004-05,5,Vitória de Guimarães,34,15,9,10,38,29,9,54
+Primeira Liga,2004-05,6,Boavista,34,13,11,10,39,43,-4,50
+Primeira Liga,2004-05,7,Marítimo,34,12,13,9,39,32,7,49
+Primeira Liga,2004-05,8,Rio Ave,34,10,17,7,35,35,0,47
+Primeira Liga,2004-05,9,Belenenses,34,13,7,14,38,34,4,46
+Primeira Liga,2004-05,10,Vitória de Setúbal,34,11,11,12,46,45,1,44
+Primeira Liga,2004-05,11,Penafiel,34,13,4,17,39,53,-14,43
+Primeira Liga,2004-05,12,Nacional,34,12,5,17,46,48,-2,41
+Primeira Liga,2004-05,13,Gil Vicente,34,11,7,16,34,40,-6,40
+Primeira Liga,2004-05,14,Leiria,34,8,14,12,29,36,-7,38
+Primeira Liga,2004-05,15,Académica,34,9,11,14,29,41,-12,38
+Primeira Liga,2004-05,16,Moreirense,34,7,13,14,30,43,-13,34
+Primeira Liga,2004-05,17,Estoril,34,8,6,20,38,55,-17,30
+Primeira Liga,2004-05,18,Beira Mar,34,6,12,16,30,56,-26,30
+Primeira Liga,2005-06,1,Porto,34,24,7,3,54,16,38,79
+Primeira Liga,2005-06,2,Sporting CP,34,22,6,6,50,24,26,72
+Primeira Liga,2005-06,3,Benfica,34,20,7,7,51,29,22,67
+Primeira Liga,2005-06,4,Braga,34,17,7,10,38,22,16,58
+Primeira Liga,2005-06,5,Nacional,34,14,10,10,40,32,8,52
+Primeira Liga,2005-06,6,Boavista,34,12,14,8,37,29,8,50
+Primeira Liga,2005-06,7,Leiria,34,13,8,13,44,42,2,47
+Primeira Liga,2005-06,8,Vitória de Setúbal,34,14,4,16,28,33,-5,46
+Primeira Liga,2005-06,9,Est Amadora,34,12,9,13,31,33,-2,45
+Primeira Liga,2005-06,10,Marítimo,34,10,14,10,38,37,1,44
+Primeira Liga,2005-06,11,Paços de Ferreira,34,11,9,14,38,49,-11,42
+Primeira Liga,2005-06,12,Gil Vicente,34,11,7,16,37,42,-5,40
+Primeira Liga,2005-06,13,Belenenses,34,11,6,17,40,42,-2,39
+Primeira Liga,2005-06,14,Académica,34,10,9,15,37,48,-11,39
+Primeira Liga,2005-06,15,Naval,34,11,6,17,35,48,-13,39
+Primeira Liga,2005-06,16,Vitória de Guimarães,34,8,10,16,28,41,-13,34
+Primeira Liga,2005-06,17,Rio Ave,34,8,10,16,34,53,-19,34
+Primeira Liga,2005-06,18,Penafiel,34,2,9,23,21,61,-40,15
+Primeira Liga,2006-07,1,Porto,30,22,3,5,65,20,45,69
+Primeira Liga,2006-07,2,Sporting CP,30,20,8,2,54,15,39,68
+Primeira Liga,2006-07,3,Benfica,30,20,7,3,55,20,35,67
+Primeira Liga,2006-07,4,Braga,30,14,8,8,35,30,5,50
+Primeira Liga,2006-07,5,Belenenses,30,15,4,11,36,29,7,49
+Primeira Liga,2006-07,6,Paços de Ferreira,30,10,12,8,31,36,-5,42
+Primeira Liga,2006-07,7,Leiria,30,10,11,9,25,27,-2,41
+Primeira Liga,2006-07,8,Nacional,30,11,6,13,41,38,3,39
+Primeira Liga,2006-07,9,Boavista,30,8,11,11,32,34,-2,35
+Primeira Liga,2006-07,10,Est Amadora,30,9,8,13,23,36,-13,35
+Primeira Liga,2006-07,11,Naval,30,7,11,12,28,37,-9,32
+Primeira Liga,2006-07,12,Marítimo,30,8,8,14,30,44,-14,32
+Primeira Liga,2006-07,13,Académica,30,6,8,16,28,46,-18,26
+Primeira Liga,2006-07,14,Vitória de Setúbal,30,5,9,16,21,45,-24,24
+Primeira Liga,2006-07,15,Beira Mar,30,4,11,15,28,55,-27,23
+Primeira Liga,2006-07,16,Aves,30,5,7,18,22,42,-20,22
+Primeira Liga,2007-08,1,Porto,30,24,3,3,60,13,47,75
+Primeira Liga,2007-08,2,Sporting CP,30,16,7,7,46,28,18,55
+Primeira Liga,2007-08,3,Vitória de Guimarães,30,15,8,7,35,31,4,53
+Primeira Liga,2007-08,4,Benfica,30,13,13,4,45,21,24,52
+Primeira Liga,2007-08,5,Marítimo,30,14,4,12,39,28,11,46
+Primeira Liga,2007-08,6,Belenenses,30,12,10,8,37,31,6,46
+Primeira Liga,2007-08,7,Vitória de Setúbal,30,11,12,7,37,33,4,45
+Primeira Liga,2007-08,8,Braga,30,10,11,9,32,34,-2,41
+Primeira Liga,2007-08,9,Boavista,30,8,12,10,32,41,-9,36
+Primeira Liga,2007-08,10,Nacional,30,9,8,13,23,28,-5,35
+Primeira Liga,2007-08,11,Académica,30,6,14,10,31,38,-7,32
+Primeira Liga,2007-08,12,Est Amadora,30,6,13,11,29,41,-12,31
+Primeira Liga,2007-08,13,Naval,30,8,7,15,24,47,-23,31
+Primeira Liga,2007-08,14,Leixões,30,4,14,12,27,37,-10,26
+Primeira Liga,2007-08,15,Paços de Ferreira,30,6,7,17,31,49,-18,25
+Primeira Liga,2007-08,16,Leiria,30,3,7,20,25,53,-28,16
+Primeira Liga,2008-09,1,Porto,30,21,7,2,61,18,43,70
+Primeira Liga,2008-09,2,Sporting CP,30,20,6,4,45,20,25,66
+Primeira Liga,2008-09,3,Benfica,30,17,8,5,54,32,22,59
+Primeira Liga,2008-09,4,Nacional,30,15,7,8,47,32,15,52
+Primeira Liga,2008-09,5,Braga,30,13,11,6,38,21,17,50
+Primeira Liga,2008-09,6,Leixões,30,12,9,9,30,31,-1,45
+Primeira Liga,2008-09,7,Académica,30,10,9,11,28,32,-4,39
+Primeira Liga,2008-09,8,Vitória de Guimarães,30,10,8,12,32,36,-4,38
+Primeira Liga,2008-09,9,Marítimo,30,9,10,11,35,36,-1,37
+Primeira Liga,2008-09,10,Paços de Ferreira,30,9,7,14,37,42,-5,34
+Primeira Liga,2008-09,11,Est Amadora,30,8,10,12,26,38,-12,34
+Primeira Liga,2008-09,12,Rio Ave,30,8,6,16,20,35,-15,30
+Primeira Liga,2008-09,13,Naval,30,7,8,15,25,39,-14,29
+Primeira Liga,2008-09,14,Vitória de Setúbal,30,7,5,18,21,46,-25,26
+Primeira Liga,2008-09,15,Belenenses,30,5,9,16,28,52,-24,24
+Primeira Liga,2008-09,16,Trofense,30,5,8,17,25,42,-17,23
+Primeira Liga,2009-10,1,Benfica,30,24,4,2,78,20,58,76
+Primeira Liga,2009-10,2,Braga,30,22,5,3,48,20,28,71
+Primeira Liga,2009-10,3,Porto,30,21,5,4,70,26,44,68
+Primeira Liga,2009-10,4,Sporting CP,30,13,9,8,42,26,16,48
+Primeira Liga,2009-10,5,Marítimo,30,11,8,11,42,43,-1,41
+Primeira Liga,2009-10,6,Vitória de Guimarães,30,11,8,11,31,34,-3,41
+Primeira Liga,2009-10,7,Nacional,30,10,9,11,36,46,-10,39
+Primeira Liga,2009-10,8,Naval,30,10,6,14,20,35,-15,36
+Primeira Liga,2009-10,9,Paços de Ferreira,30,8,11,11,32,37,-5,35
+Primeira Liga,2009-10,10,Leiria,30,9,8,13,35,41,-6,35
+Primeira Liga,2009-10,11,Académica,30,8,9,13,37,42,-5,33
+Primeira Liga,2009-10,12,Rio Ave,30,6,13,11,22,33,-11,31
+Primeira Liga,2009-10,13,Olhanense,30,5,14,11,31,46,-15,29
+Primeira Liga,2009-10,14,Vitória de Setúbal,30,5,10,15,29,57,-28,25
+Primeira Liga,2009-10,15,Belenenses,30,4,11,15,23,44,-21,23
+Primeira Liga,2009-10,16,Leixões,30,5,6,19,25,51,-26,21
+Primeira Liga,2010-11,1,Porto,30,27,3,0,73,16,57,84
+Primeira Liga,2010-11,2,Benfica,30,20,3,7,61,31,30,63
+Primeira Liga,2010-11,3,Sporting CP,30,13,9,8,41,31,10,48
+Primeira Liga,2010-11,4,Braga,30,13,7,10,45,33,12,46
+Primeira Liga,2010-11,5,Vitória de Guimarães,30,12,7,11,36,37,-1,43
+Primeira Liga,2010-11,6,Nacional,30,11,9,10,28,31,-3,42
+Primeira Liga,2010-11,7,Paços de Ferreira,30,10,11,9,35,42,-7,41
+Primeira Liga,2010-11,8,Rio Ave,30,10,8,12,35,33,2,38
+Primeira Liga,2010-11,9,Marítimo,30,9,8,13,33,32,1,35
+Primeira Liga,2010-11,10,Leiria,30,9,8,13,25,38,-13,35
+Primeira Liga,2010-11,11,Olhanense,30,7,13,10,24,34,-10,34
+Primeira Liga,2010-11,12,Vitória de Setúbal,30,8,10,12,29,42,-13,34
+Primeira Liga,2010-11,13,Beira Mar,30,7,12,11,32,36,-4,33
+Primeira Liga,2010-11,14,Académica,30,7,9,14,32,48,-16,30
+Primeira Liga,2010-11,15,Portimonense,30,6,7,17,29,49,-20,25
+Primeira Liga,2010-11,16,Naval,30,5,8,17,26,51,-25,23
+Primeira Liga,2011-12,1,Porto,30,23,6,1,69,19,50,75
+Primeira Liga,2011-12,2,Benfica,30,21,6,3,66,27,39,69
+Primeira Liga,2011-12,3,Braga,30,19,5,6,59,29,30,62
+Primeira Liga,2011-12,4,Sporting CP,30,18,5,7,47,26,21,59
+Primeira Liga,2011-12,5,Marítimo,30,14,8,8,41,38,3,50
+Primeira Liga,2011-12,6,Vitória de Guimarães,30,14,3,13,40,40,0,45
+Primeira Liga,2011-12,7,Nacional,30,13,5,12,48,50,-2,44
+Primeira Liga,2011-12,8,Olhanense,30,9,12,9,36,38,-2,39
+Primeira Liga,2011-12,9,Gil Vicente,30,8,10,12,31,42,-11,34
+Primeira Liga,2011-12,10,Paços de Ferreira,30,8,7,15,35,53,-18,31
+Primeira Liga,2011-12,11,Vitória de Setúbal,30,8,6,16,24,49,-25,30
+Primeira Liga,2011-12,12,Académica,30,7,8,15,27,38,-11,29
+Primeira Liga,2011-12,13,Beira Mar,30,8,5,17,26,38,-12,29
+Primeira Liga,2011-12,14,Rio Ave,30,7,7,16,33,42,-9,28
+Primeira Liga,2011-12,15,Feirense,30,5,9,16,27,49,-22,24
+Primeira Liga,2011-12,16,Leiria,30,5,4,21,25,56,-31,19
+Primeira Liga,2012-13,1,Porto,30,24,6,0,70,14,56,78
+Primeira Liga,2012-13,2,Benfica,30,24,5,1,77,20,57,77
+Primeira Liga,2012-13,3,Paços de Ferreira,30,14,12,4,42,29,13,54
+Primeira Liga,2012-13,4,Braga,30,16,4,10,60,44,16,52
+Primeira Liga,2012-13,5,Estoril,30,13,6,11,47,37,10,45
+Primeira Liga,2012-13,6,Sporting CP,30,11,9,10,36,36,0,42
+Primeira Liga,2012-13,7,Rio Ave,30,12,6,12,35,42,-7,42
+Primeira Liga,2012-13,8,Nacional,30,11,7,12,45,51,-6,40
+Primeira Liga,2012-13,9,Vitória de Guimarães,30,11,7,12,36,47,-11,40
+Primeira Liga,2012-13,10,Marítimo,30,9,11,10,34,45,-11,38
+Primeira Liga,2012-13,11,Académica,30,6,10,14,33,45,-12,28
+Primeira Liga,2012-13,12,Vitória de Setúbal,30,7,5,18,30,55,-25,26
+Primeira Liga,2012-13,13,Olhanense,30,5,10,15,26,42,-16,25
+Primeira Liga,2012-13,14,Gil Vicente,30,6,7,17,31,54,-23,25
+Primeira Liga,2012-13,15,Moreirense,30,5,9,16,30,51,-21,24
+Primeira Liga,2012-13,16,Beira Mar,30,5,8,17,35,55,-20,23
+Primeira Liga,2013-14,1,Benfica,30,23,5,2,58,18,40,74
+Primeira Liga,2013-14,2,Sporting CP,30,20,7,3,54,20,34,67
+Primeira Liga,2013-14,3,Porto,30,19,4,7,57,25,32,61
+Primeira Liga,2013-14,4,Estoril,30,15,9,6,42,26,16,54
+Primeira Liga,2013-14,5,Nacional,30,11,12,7,43,33,10,45
+Primeira Liga,2013-14,6,Marítimo,30,11,8,11,40,44,-4,41
+Primeira Liga,2013-14,7,Vitória de Setúbal,30,10,9,11,41,41,0,39
+Primeira Liga,2013-14,8,Braga,30,10,7,13,39,37,2,37
+Primeira Liga,2013-14,9,Académica,30,9,10,11,25,35,-10,37
+Primeira Liga,2013-14,10,Vitória de Guimarães,30,10,5,15,30,35,-5,35
+Primeira Liga,2013-14,11,Rio Ave,30,8,8,14,21,35,-14,32
+Primeira Liga,2013-14,12,Arouca,30,8,7,15,28,42,-14,31
+Primeira Liga,2013-14,13,Gil Vicente,30,8,7,15,23,37,-14,31
+Primeira Liga,2013-14,14,Belenenses,30,6,10,14,19,33,-14,28
+Primeira Liga,2013-14,15,Olhanense,30,6,6,18,21,49,-28,24
+Primeira Liga,2013-14,16,Paços de Ferreira,30,6,6,18,28,59,-31,24
+Primeira Liga,2014-15,1,Benfica,34,27,4,3,86,16,70,85
+Primeira Liga,2014-15,2,Porto,34,25,7,2,74,13,61,82
+Primeira Liga,2014-15,3,Sporting CP,34,22,10,2,67,29,38,76
+Primeira Liga,2014-15,4,Braga,34,17,7,10,55,28,27,58
+Primeira Liga,2014-15,5,Vitória de Guimarães,34,15,10,9,50,35,15,55
+Primeira Liga,2014-15,6,Belenenses,34,12,12,10,34,35,-1,48
+Primeira Liga,2014-15,7,Nacional,34,13,8,13,45,46,-1,47
+Primeira Liga,2014-15,8,Paços de Ferreira,34,12,11,11,40,45,-5,47
+Primeira Liga,2014-15,9,Marítimo,34,12,8,14,46,45,1,44
+Primeira Liga,2014-15,10,Rio Ave,34,10,13,11,38,42,-4,43
+Primeira Liga,2014-15,11,Moreirense,34,11,10,13,33,42,-9,43
+Primeira Liga,2014-15,12,Estoril,34,9,13,12,38,56,-18,40
+Primeira Liga,2014-15,13,Boavista,34,9,7,18,27,50,-23,34
+Primeira Liga,2014-15,14,Académica,34,4,17,13,26,46,-20,29
+Primeira Liga,2014-15,15,Vitória de Setúbal,34,7,8,19,24,56,-32,29
+Primeira Liga,2014-15,16,Arouca,34,7,7,20,26,50,-24,28
+Primeira Liga,2014-15,17,Gil Vicente,34,4,11,19,25,60,-35,23
+Primeira Liga,2014-15,18,Penafiel,34,5,7,22,29,69,-40,22
+Primeira Liga,2015-16,1,Benfica,34,29,1,4,88,22,66,88
+Primeira Liga,2015-16,2,Sporting CP,34,27,5,2,79,21,58,86
+Primeira Liga,2015-16,3,Porto,34,23,4,7,67,30,37,73
+Primeira Liga,2015-16,4,Braga,34,16,10,8,54,35,19,58
+Primeira Liga,2015-16,5,Arouca,34,13,15,6,47,38,9,54
+Primeira Liga,2015-16,6,Rio Ave,34,14,8,12,44,44,0,50
+Primeira Liga,2015-16,7,Paços de Ferreira,34,13,10,11,43,42,1,49
+Primeira Liga,2015-16,8,Estoril,34,13,8,13,40,41,-1,47
+Primeira Liga,2015-16,9,Belenenses,34,10,11,13,44,66,-22,41
+Primeira Liga,2015-16,10,Vitória de Guimarães,34,9,13,12,45,53,-8,40
+Primeira Liga,2015-16,11,Nacional,34,10,8,16,40,56,-16,38
+Primeira Liga,2015-16,12,Moreirense,34,9,9,16,38,54,-16,36
+Primeira Liga,2015-16,13,Marítimo,34,10,5,19,45,63,-18,35
+Primeira Liga,2015-16,14,Boavista,34,8,9,17,24,41,-17,33
+Primeira Liga,2015-16,15,Tondela,34,8,6,20,34,54,-20,30
+Primeira Liga,2015-16,16,Vitória de Setúbal,34,6,12,16,40,61,-21,30
+Primeira Liga,2015-16,17,União da Madeira,34,7,8,19,27,50,-23,29
+Primeira Liga,2015-16,18,Académica,34,5,10,19,32,60,-28,25
+Primeira Liga,2016-17,1,Benfica,34,25,7,2,72,18,54,82
+Primeira Liga,2016-17,2,Porto,34,22,10,2,71,19,52,76
+Primeira Liga,2016-17,3,Sporting CP,34,21,7,6,68,36,32,70
+Primeira Liga,2016-17,4,Vitória de Guimarães,34,18,8,8,50,39,11,62
+Primeira Liga,2016-17,5,Braga,34,15,9,10,51,36,15,54
+Primeira Liga,2016-17,6,Marítimo,34,13,11,10,34,32,2,50
+Primeira Liga,2016-17,7,Rio Ave,34,14,7,13,41,39,2,49
+Primeira Liga,2016-17,8,Feirense,34,14,6,14,31,45,-14,48
+Primeira Liga,2016-17,9,Boavista,34,10,13,11,33,36,-3,43
+Primeira Liga,2016-17,10,Estoril,34,10,8,16,36,42,-6,38
+Primeira Liga,2016-17,11,Chaves,34,8,14,12,35,42,-7,38
+Primeira Liga,2016-17,12,Vitória de Setúbal,34,10,8,16,30,39,-9,38
+Primeira Liga,2016-17,13,Paços de Ferreira,34,8,12,14,32,45,-13,36
+Primeira Liga,2016-17,14,Belenenses,34,9,9,16,27,45,-18,36
+Primeira Liga,2016-17,15,Moreirense,34,8,9,17,33,48,-15,33
+Primeira Liga,2016-17,16,Tondela,34,8,8,18,29,52,-23,32
+Primeira Liga,2016-17,17,Arouca,34,9,5,20,33,57,-24,32
+Primeira Liga,2016-17,18,Nacional,34,4,9,21,22,58,-36,21
+Primeira Liga,2017-18,1,Porto,34,28,4,2,82,18,64,88
+Primeira Liga,2017-18,2,Benfica,34,25,6,3,80,22,58,81
+Primeira Liga,2017-18,3,Sporting CP,34,24,6,4,63,24,39,78
+Primeira Liga,2017-18,4,Braga,34,24,3,7,74,29,45,75
+Primeira Liga,2017-18,5,Rio Ave,34,15,6,13,40,42,-2,51
+Primeira Liga,2017-18,6,Chaves,34,13,8,13,47,55,-8,47
+Primeira Liga,2017-18,7,Marítimo,34,13,8,13,36,49,-13,47
+Primeira Liga,2017-18,8,Boavista,34,13,6,15,35,44,-9,45
+Primeira Liga,2017-18,9,Vitória de Guimarães,34,13,4,17,45,56,-11,43
+Primeira Liga,2017-18,10,Portimonense,34,10,8,16,52,60,-8,38
+Primeira Liga,2017-18,11,Tondela,34,10,8,16,41,50,-9,38
+Primeira Liga,2017-18,12,Belenenses,34,9,10,15,33,46,-13,37
+Primeira Liga,2017-18,13,Aves,34,9,7,18,36,51,-15,34
+Primeira Liga,2017-18,14,Moreirense,34,8,8,18,29,50,-21,32
+Primeira Liga,2017-18,15,Vitória de Setúbal,34,7,11,16,39,62,-23,32
+Primeira Liga,2017-18,16,Feirense,34,9,4,21,32,48,-16,31
+Primeira Liga,2017-18,17,Paços de Ferreira,34,7,9,18,33,59,-26,30
+Primeira Liga,2017-18,18,Estoril,34,8,6,20,29,61,-32,30
+Primeira Liga,2018-19,1,Benfica,34,28,3,3,103,31,72,87
+Primeira Liga,2018-19,2,Porto,34,27,4,3,74,20,54,85
+Primeira Liga,2018-19,3,Sporting CP,34,23,5,6,72,33,39,74
+Primeira Liga,2018-19,4,Braga,34,21,4,9,56,37,19,67
+Primeira Liga,2018-19,5,Vitória de Guimarães,34,15,7,12,46,34,12,52
+Primeira Liga,2018-19,6,Moreirense,34,16,4,14,39,44,-5,52
+Primeira Liga,2018-19,7,Rio Ave,34,12,9,13,50,52,-2,45
+Primeira Liga,2018-19,8,Boavista,34,13,5,16,34,40,-6,44
+Primeira Liga,2018-19,9,Belenenses,34,10,13,11,42,51,-9,43
+Primeira Liga,2018-19,10,Santa Clara,34,11,9,14,43,45,-2,42
+Primeira Liga,2018-19,11,Portimonense,34,11,6,17,44,59,-15,39
+Primeira Liga,2018-19,12,Marítimo,34,12,3,19,26,44,-18,39
+Primeira Liga,2018-19,13,Vitória de Setúbal,34,8,12,14,28,39,-11,36
+Primeira Liga,2018-19,14,Aves,34,10,6,18,35,49,-14,36
+Primeira Liga,2018-19,15,Tondela,34,9,8,17,40,54,-14,35
+Primeira Liga,2018-19,16,Chaves,34,8,8,18,34,57,-23,32
+Primeira Liga,2018-19,17,Nacional,34,7,7,20,33,73,-40,28
+Primeira Liga,2018-19,18,Feirense,34,3,11,20,27,64,-37,20
+Primeira Liga,2019-20,1,Porto,34,26,4,4,74,22,52,82
+Primeira Liga,2019-20,2,Benfica,34,24,5,5,71,26,45,77
+Primeira Liga,2019-20,3,Braga,34,18,6,10,61,40,21,60
+Primeira Liga,2019-20,4,Sporting CP,34,18,6,10,49,34,15,60
+Primeira Liga,2019-20,5,Rio Ave,34,15,10,9,48,36,12,55
+Primeira Liga,2019-20,6,Famalicão,34,14,12,8,53,51,2,54
+Primeira Liga,2019-20,7,Vitória de Guimarães,34,13,11,10,53,38,15,50
+Primeira Liga,2019-20,8,Moreirense,34,10,13,11,42,44,-2,43
+Primeira Liga,2019-20,9,Gil Vicente,34,11,10,13,40,44,-4,43
+Primeira Liga,2019-20,10,Santa Clara,34,11,10,13,36,41,-5,43
+Primeira Liga,2019-20,11,Marítimo,34,9,12,13,34,42,-8,39
+Primeira Liga,2019-20,12,Boavista,34,10,9,15,28,39,-11,39
+Primeira Liga,2019-20,13,Paços de Ferreira,34,11,6,17,36,52,-16,39
+Primeira Liga,2019-20,14,Tondela,34,9,9,16,30,44,-14,36
+Primeira Liga,2019-20,15,Belenenses,34,9,8,17,27,54,-27,35
+Primeira Liga,2019-20,16,Vitória de Setúbal,34,7,13,14,27,43,-16,34
+Primeira Liga,2019-20,17,Portimonense,34,7,12,15,30,45,-15,33
+Primeira Liga,2019-20,18,Aves,34,5,2,27,24,68,-44,17
+Primeira Liga,2020-21,1,Sporting CP,34,26,7,1,65,20,45,85
+Primeira Liga,2020-21,2,Porto,34,24,8,2,74,29,45,80
+Primeira Liga,2020-21,3,Benfica,34,23,7,4,69,27,42,76
+Primeira Liga,2020-21,4,Braga,34,19,7,8,53,33,20,64
+Primeira Liga,2020-21,5,Paços de Ferreira,34,15,8,11,40,41,-1,53
+Primeira Liga,2020-21,6,Santa Clara,34,13,7,14,44,36,8,46
+Primeira Liga,2020-21,7,Moreirense,34,10,13,11,37,43,-6,43
+Primeira Liga,2020-21,8,Vitória de Guimarães,34,12,7,15,37,44,-7,43
+Primeira Liga,2020-21,9,Famalicão,34,10,10,14,40,48,-8,40
+Primeira Liga,2020-21,10,Belenenses,34,9,13,12,25,35,-10,40
+Primeira Liga,2020-21,11,Gil Vicente,34,11,6,17,33,42,-9,39
+Primeira Liga,2020-21,12,Boavista,34,8,12,14,39,49,-10,36
+Primeira Liga,2020-21,13,Tondela,34,10,6,18,36,57,-21,36
+Primeira Liga,2020-21,14,Portimonense,34,9,8,17,34,41,-7,35
+Primeira Liga,2020-21,15,Marítimo,34,10,5,19,27,47,-20,35
+Primeira Liga,2020-21,16,Rio Ave,34,7,13,14,25,40,-15,34
+Primeira Liga,2020-21,17,Farense,34,7,10,17,31,48,-17,31
+Primeira Liga,2020-21,18,Nacional,34,6,7,21,30,59,-29,25
+Primeira Liga,2021-22,1,Porto,34,29,4,1,86,22,64,91
+Primeira Liga,2021-22,2,Sporting CP,34,27,4,3,73,23,50,85
+Primeira Liga,2021-22,3,Benfica,34,23,5,6,78,30,48,74
+Primeira Liga,2021-22,4,Braga,34,19,8,7,52,31,21,65
+Primeira Liga,2021-22,5,Gil Vicente,34,13,12,9,47,42,5,51
+Primeira Liga,2021-22,6,Vitória de Guimarães,34,13,9,12,50,41,9,48
+Primeira Liga,2021-22,7,Santa Clara,34,9,13,12,38,54,-16,40
+Primeira Liga,2021-22,8,Famalicão,34,9,12,13,45,51,-6,39
+Primeira Liga,2021-22,9,Estoril,34,9,12,13,36,43,-7,39
+Primeira Liga,2021-22,10,Marítimo,34,9,11,14,39,44,-5,38
+Primeira Liga,2021-22,11,Boavista,34,7,17,10,39,52,-13,38
+Primeira Liga,2021-22,12,Portimonense,34,10,8,16,31,45,-14,38
+Primeira Liga,2021-22,13,Paços de Ferreira,34,9,11,14,29,44,-15,38
+Primeira Liga,2021-22,14,Vizela,34,7,12,15,37,58,-21,33
+Primeira Liga,2021-22,15,Arouca,34,7,10,17,30,54,-24,31
+Primeira Liga,2021-22,16,Moreirense,34,7,8,19,33,51,-18,29
+Primeira Liga,2021-22,17,Tondela,34,7,7,20,41,67,-26,28
+Primeira Liga,2021-22,18,Belenenses,34,5,11,18,23,55,-32,26
+Primeira Liga,2022-23,1,Benfica,34,28,3,3,82,20,62,87
+Primeira Liga,2022-23,2,Porto,34,27,4,3,73,22,51,85
+Primeira Liga,2022-23,3,Braga,34,25,3,6,75,30,45,78
+Primeira Liga,2022-23,4,Sporting CP,34,23,5,6,71,32,39,74
+Primeira Liga,2022-23,5,Arouca,34,15,9,10,36,37,-1,54
+Primeira Liga,2022-23,6,Vitória de Guimarães,34,16,5,13,34,39,-5,53
+Primeira Liga,2022-23,7,Chaves,34,12,10,12,35,40,-5,46
+Primeira Liga,2022-23,8,Famalicão,34,13,5,16,39,47,-8,44
+Primeira Liga,2022-23,9,Boavista,34,12,8,14,43,54,-11,44
+Primeira Liga,2022-23,10,Casa Pia,34,11,8,15,31,40,-9,41
+Primeira Liga,2022-23,11,Vizela,34,11,7,16,34,38,-4,40
+Primeira Liga,2022-23,12,Rio Ave,34,10,10,14,36,43,-7,40
+Primeira Liga,2022-23,13,Gil Vicente,34,10,7,17,32,41,-9,37
+Primeira Liga,2022-23,14,Estoril,34,10,5,19,33,49,-16,35
+Primeira Liga,2022-23,15,Portimonense,34,10,4,20,25,48,-23,34
+Primeira Liga,2022-23,16,Marítimo,34,7,5,22,32,63,-31,26
+Primeira Liga,2022-23,17,Paços de Ferreira,34,6,5,23,26,62,-36,23
+Primeira Liga,2022-23,18,Santa Clara,34,5,7,22,26,58,-32,22
+Primeira Liga,2023-24,1,Sporting CP,34,29,3,2,96,29,67,90
+Primeira Liga,2023-24,2,Benfica,34,25,5,4,77,28,49,80
+Primeira Liga,2023-24,3,Porto,34,22,6,6,63,27,36,72
+Primeira Liga,2023-24,4,Braga,34,21,5,8,71,50,21,68
+Primeira Liga,2023-24,5,Vitória de Guimarães,34,19,6,9,52,38,14,63
+Primeira Liga,2023-24,6,Moreirense,34,16,7,11,36,35,1,55
+Primeira Liga,2023-24,7,Arouca,34,13,7,14,54,50,4,46
+Primeira Liga,2023-24,8,Famalicão,34,10,12,12,37,41,-4,42
+Primeira Liga,2023-24,9,Casa Pia,34,10,8,16,38,50,-12,38
+Primeira Liga,2023-24,10,Farense,34,10,7,17,46,51,-5,37
+Primeira Liga,2023-24,11,Rio Ave,34,6,19,9,38,43,-5,37
+Primeira Liga,2023-24,12,Gil Vicente,34,9,9,16,42,52,-10,36
+Primeira Liga,2023-24,13,Estoril,34,9,6,19,49,58,-9,33
+Primeira Liga,2023-24,14,Estrela,34,7,12,15,33,53,-20,33
+Primeira Liga,2023-24,15,Boavista,34,7,11,16,39,62,-23,32
+Primeira Liga,2023-24,16,Portimonense,34,8,8,18,39,72,-33,32
+Primeira Liga,2023-24,17,Vizela,34,5,11,18,36,66,-30,26
+Primeira Liga,2023-24,18,Chaves,34,5,8,21,31,72,-41,23
+Primeira Liga,2024-25,1,Sporting CP,34,25,7,2,88,27,61,82
+Primeira Liga,2024-25,2,Benfica,34,25,5,4,84,28,56,80
+Primeira Liga,2024-25,3,Porto,34,22,5,7,65,30,35,71
+Primeira Liga,2024-25,4,Braga,34,19,9,6,55,30,25,66
+Primeira Liga,2024-25,5,Santa Clara,34,17,6,11,36,32,4,57
+Primeira Liga,2024-25,6,Vitória de Guimarães,34,14,12,8,47,37,10,54
+Primeira Liga,2024-25,7,Famalicão,34,12,11,11,44,39,5,47
+Primeira Liga,2024-25,8,Estoril,34,12,10,12,48,53,-5,46
+Primeira Liga,2024-25,9,Casa Pia,34,12,9,13,39,44,-5,45
+Primeira Liga,2024-25,10,Moreirense,34,10,10,14,42,50,-8,40
+Primeira Liga,2024-25,11,Arouca,34,9,11,14,35,49,-14,38
+Primeira Liga,2024-25,12,Rio Ave,34,9,11,14,39,55,-16,38
+Primeira Liga,2024-25,13,Gil Vicente,34,8,10,16,34,47,-13,34
+Primeira Liga,2024-25,14,Nacional,34,9,7,18,32,50,-18,34
+Primeira Liga,2024-25,15,Estrela,34,7,8,19,24,50,-26,29
+Primeira Liga,2024-25,16,Farense,34,6,9,19,25,46,-21,27
+Primeira Liga,2024-25,17,AVS,34,5,12,17,25,60,-35,27
+Primeira Liga,2024-25,18,Boavista,34,6,6,22,24,59,-35,24
+Primeira Liga,2025-26,1,Porto,34,28,4,2,66,18,48,88
+Primeira Liga,2025-26,2,Sporting CP,34,25,7,2,89,24,65,82
+Primeira Liga,2025-26,3,Benfica,34,23,11,0,74,25,49,80
+Primeira Liga,2025-26,4,Braga,34,16,11,7,64,36,28,59
+Primeira Liga,2025-26,5,Famalicão,34,15,11,8,42,29,13,56
+Primeira Liga,2025-26,6,Gil Vicente,34,13,11,10,47,38,9,50
+Primeira Liga,2025-26,7,Moreirense,34,12,7,15,37,49,-12,43
+Primeira Liga,2025-26,8,Vitória de Guimarães,34,12,6,16,39,51,-12,42
+Primeira Liga,2025-26,9,Arouca,34,12,6,16,47,64,-17,42
+Primeira Liga,2025-26,10,Estoril,34,10,9,15,54,57,-3,39
+Primeira Liga,2025-26,11,Alverca,34,10,9,15,35,52,-17,39
+Primeira Liga,2025-26,12,Santa Clara,34,9,9,16,32,41,-9,36
+Primeira Liga,2025-26,13,Rio Ave,34,8,12,14,35,57,-22,36
+Primeira Liga,2025-26,14,Nacional,34,9,7,18,37,45,-8,34
+Primeira Liga,2025-26,15,Estrela,34,6,12,16,38,56,-18,30
+Primeira Liga,2025-26,16,Casa Pia,34,6,12,16,31,57,-26,30
+Primeira Liga,2025-26,17,Tondela,34,6,10,18,27,55,-28,28
+Primeira Liga,2025-26,18,AVS,34,3,12,19,27,67,-40,21
+Primeira Liga,2026-27,1,Porto,15,14,1,0,38,12,26,43
+Primeira Liga,2026-27,2,Benfica,15,13,1,1,46,14,32,40
+Primeira Liga,2026-27,3,Sporting CP,15,10,3,2,34,16,18,33
+Primeira Liga,2026-27,4,Santa Clara,15,7,5,3,21,13,8,26
+Primeira Liga,2026-27,5,Braga,15,7,3,5,22,19,3,24
+Primeira Liga,2026-27,6,Gil Vicente,15,7,3,5,15,14,1,24
+Primeira Liga,2026-27,7,Arouca,15,6,5,4,17,13,4,23
+Primeira Liga,2026-27,8,Académico de Viseu,15,6,3,6,20,22,-2,21
+Primeira Liga,2026-27,9,Alverca,15,5,3,7,21,21,0,18
+Primeira Liga,2026-27,10,Famalicão,15,4,5,6,23,25,-2,17
+Primeira Liga,2026-27,11,Nacional,15,5,2,8,15,25,-10,17
+Primeira Liga,2026-27,12,Moreirense,15,4,4,7,18,27,-9,16
+Primeira Liga,2026-27,13,Vitória de Guimarães,15,3,6,6,15,15,0,15
+Primeira Liga,2026-27,14,Estrela,15,3,6,6,22,27,-5,15
+Primeira Liga,2026-27,15,Rio Ave,15,3,3,9,15,32,-17,12
+Primeira Liga,2026-27,16,Casa Pia,15,2,5,8,10,25,-15,11
+Primeira Liga,2026-27,17,Marítimo,14,2,3,9,14,29,-15,9
+Primeira Liga,2026-27,18,Estoril,14,1,3,10,9,26,-17,6
 Serie A,1929-30,1,Inter,34,22,6,6,85,38,47,72
 Serie A,1929-30,2,Genova 1893 Circolo del Calcio,34,20,8,6,63,39,24,68
 Serie A,1929-30,3,Juventus,34,19,7,8,56,31,25,64
@@ -8860,3 +10350,605 @@ Serie A,2026-27,17,Fiorentina,16,3,3,10,21,34,-13,12
 Serie A,2026-27,18,Udinese,16,3,3,10,18,33,-15,12
 Serie A,2026-27,19,Venezia,16,3,2,11,11,28,-17,11
 Serie A,2026-27,20,Parma,16,3,2,11,12,30,-18,11
+Süper Lig,1994-95,1,Beşiktaş,34,24,7,3,80,26,54,79
+Süper Lig,1994-95,2,Trabzonspor,34,23,7,4,80,28,52,76
+Süper Lig,1994-95,3,Galatasaray,34,21,6,7,76,38,38,69
+Süper Lig,1994-95,4,Fenerbahçe,34,20,7,7,78,35,43,67
+Süper Lig,1994-95,5,Gençlerbirliği,34,17,8,9,60,45,15,59
+Süper Lig,1994-95,6,Bursaspor,34,13,12,9,47,39,8,51
+Süper Lig,1994-95,7,Gaziantepspor,34,14,6,14,50,50,0,48
+Süper Lig,1994-95,8,Samsunspor,34,12,9,13,54,60,-6,45
+Süper Lig,1994-95,9,Kocaelispor,34,12,8,14,57,60,-3,44
+Süper Lig,1994-95,10,Altay,34,11,11,12,44,57,-13,44
+Süper Lig,1994-95,11,Kayseri,34,12,6,16,62,70,-8,42
+Süper Lig,1994-95,12,Vanspor,34,11,6,17,38,50,-12,39
+Süper Lig,1994-95,13,Antalyaspor,34,10,8,16,39,46,-7,38
+Süper Lig,1994-95,14,Ankaragücü,34,10,8,16,39,57,-18,38
+Süper Lig,1994-95,15,Denizlispor,34,8,11,15,42,55,-13,35
+Süper Lig,1994-95,16,Zeytinburnu,34,7,9,18,35,74,-39,30
+Süper Lig,1994-95,17,P. Ofisi,34,8,5,21,38,73,-35,29
+Süper Lig,1994-95,18,Ad. Demirspor,34,3,6,25,25,81,-56,15
+Süper Lig,1995-96,1,Fenerbahçe,34,26,6,2,68,19,49,84
+Süper Lig,1995-96,2,Trabzonspor,34,26,4,4,79,24,55,82
+Süper Lig,1995-96,3,Beşiktaş,34,22,3,9,74,46,28,69
+Süper Lig,1995-96,4,Galatasaray,34,21,5,8,66,38,28,68
+Süper Lig,1995-96,5,Kocaelispor,34,16,11,7,61,43,18,59
+Süper Lig,1995-96,6,Gaziantepspor,34,14,7,13,42,43,-1,49
+Süper Lig,1995-96,7,Antalyaspor,34,13,6,15,45,55,-10,45
+Süper Lig,1995-96,8,Samsunspor,34,12,7,15,46,46,0,43
+Süper Lig,1995-96,9,Bursaspor,34,10,11,13,56,48,8,41
+Süper Lig,1995-96,10,Gençlerbirliği,34,10,11,13,41,48,-7,41
+Süper Lig,1995-96,11,Ankaragücü,34,10,7,17,36,56,-20,37
+Süper Lig,1995-96,12,Altay,34,9,9,16,35,56,-21,36
+Süper Lig,1995-96,13,Istanbulspor,34,8,11,15,46,57,-11,35
+Süper Lig,1995-96,14,Vanspor,34,8,11,15,32,50,-18,35
+Süper Lig,1995-96,15,Denizlispor,34,8,10,16,38,50,-12,34
+Süper Lig,1995-96,16,Kayseri,34,7,11,16,41,60,-19,32
+Süper Lig,1995-96,17,Eskisehirspor,34,10,2,22,40,68,-28,32
+Süper Lig,1995-96,18,Karsiyaka,34,7,6,21,26,65,-39,27
+Süper Lig,1996-97,1,Galatasaray,34,25,7,2,90,30,60,82
+Süper Lig,1996-97,2,Beşiktaş,34,22,8,4,88,26,62,74
+Süper Lig,1996-97,3,Fenerbahçe,34,22,7,5,79,25,54,73
+Süper Lig,1996-97,4,Trabzonspor,34,22,6,6,72,33,39,72
+Süper Lig,1996-97,5,Bursaspor,34,17,8,9,55,37,18,59
+Süper Lig,1996-97,6,Istanbulspor,34,16,7,11,56,43,13,55
+Süper Lig,1996-97,7,Kocaelispor,34,12,12,10,37,34,3,48
+Süper Lig,1996-97,8,Gaziantepspor,34,13,8,13,38,50,-12,47
+Süper Lig,1996-97,9,Samsunspor,34,12,9,13,49,52,-3,45
+Süper Lig,1996-97,10,Antalyaspor,34,13,6,15,38,49,-11,45
+Süper Lig,1996-97,11,Gençlerbirliği,34,11,6,17,36,49,-13,39
+Süper Lig,1996-97,12,Ankaragücü,34,10,8,16,39,52,-13,38
+Süper Lig,1996-97,13,Vanspor,34,10,7,17,31,50,-19,37
+Süper Lig,1996-97,14,Altay,34,9,10,15,30,60,-30,37
+Süper Lig,1996-97,15,Dardanelspor,34,10,6,18,35,65,-30,36
+Süper Lig,1996-97,16,Sariyer,34,9,7,18,41,54,-13,34
+Süper Lig,1996-97,17,Denizlispor,34,5,5,24,36,80,-44,20
+Süper Lig,1996-97,18,Zeytinburnu,34,2,5,27,25,86,-61,11
+Süper Lig,1997-98,1,Galatasaray,34,23,6,5,86,43,43,75
+Süper Lig,1997-98,2,Fenerbahçe,34,21,8,5,59,25,34,71
+Süper Lig,1997-98,3,Trabzonspor,34,19,9,6,68,42,26,66
+Süper Lig,1997-98,4,Istanbulspor,34,14,12,8,60,42,18,54
+Süper Lig,1997-98,5,Samsunspor,34,14,7,13,42,42,0,49
+Süper Lig,1997-98,6,Beşiktaş,34,13,9,12,56,41,15,48
+Süper Lig,1997-98,7,Altay,34,12,11,11,45,52,-7,47
+Süper Lig,1997-98,8,Bursaspor,34,12,9,13,46,50,-4,45
+Süper Lig,1997-98,9,Karabukspor,34,13,5,16,34,50,-16,44
+Süper Lig,1997-98,10,Kocaelispor,34,12,7,15,46,46,0,43
+Süper Lig,1997-98,11,Dardanelspor,34,10,11,13,37,40,-3,41
+Süper Lig,1997-98,12,Antalyaspor,34,10,11,13,51,55,-4,41
+Süper Lig,1997-98,13,Ankaragücü,34,11,8,15,40,47,-7,41
+Süper Lig,1997-98,14,Gaziantepspor,34,9,11,14,39,42,-3,38
+Süper Lig,1997-98,15,Gençlerbirliği,34,9,11,14,42,46,-4,38
+Süper Lig,1997-98,16,Kayseri,34,11,5,18,42,60,-18,38
+Süper Lig,1997-98,17,Sekerspor,34,9,9,16,41,67,-26,36
+Süper Lig,1997-98,18,Vanspor,34,5,9,20,26,70,-44,24
+Süper Lig,1998-99,1,Galatasaray,34,23,9,2,85,30,55,78
+Süper Lig,1998-99,2,Beşiktaş,34,23,8,3,58,27,31,77
+Süper Lig,1998-99,3,Fenerbahçe,34,22,6,6,84,29,55,72
+Süper Lig,1998-99,4,Trabzonspor,34,17,7,10,48,37,11,58
+Süper Lig,1998-99,5,Kocaelispor,34,14,8,12,44,37,7,50
+Süper Lig,1998-99,6,Antalyaspor,34,14,7,13,46,47,-1,49
+Süper Lig,1998-99,7,Gaziantepspor,34,12,12,10,51,48,3,48
+Süper Lig,1998-99,8,Gençlerbirliği,34,12,10,12,49,47,2,46
+Süper Lig,1998-99,9,Istanbulspor,34,12,7,15,48,55,-7,43
+Süper Lig,1998-99,10,Samsunspor,34,11,8,15,38,53,-15,41
+Süper Lig,1998-99,11,Altay,34,11,7,16,46,59,-13,40
+Süper Lig,1998-99,12,Bursaspor,34,11,6,17,51,69,-18,39
+Süper Lig,1998-99,13,Erzurumspor,34,10,9,15,40,64,-24,39
+Süper Lig,1998-99,14,Ankaragücü,34,10,8,16,45,55,-10,38
+Süper Lig,1998-99,15,Adanaspor,34,10,8,16,37,53,-16,38
+Süper Lig,1998-99,16,Sakaryaspor,34,9,8,17,44,52,-8,35
+Süper Lig,1998-99,17,Dardanelspor,34,8,8,18,35,49,-14,32
+Süper Lig,1998-99,18,Karabukspor,34,5,8,21,26,64,-38,23
+Süper Lig,1999-00,1,Galatasaray,34,24,7,3,77,23,54,79
+Süper Lig,1999-00,2,Beşiktaş,34,23,6,5,74,27,47,75
+Süper Lig,1999-00,3,Gaziantepspor,34,17,11,6,49,27,22,62
+Süper Lig,1999-00,4,Fenerbahçe,34,17,10,7,59,44,15,61
+Süper Lig,1999-00,5,Gençlerbirliği,34,16,8,10,57,47,10,56
+Süper Lig,1999-00,6,Trabzonspor,34,15,8,11,47,41,6,53
+Süper Lig,1999-00,7,Samsunspor,34,16,4,14,51,43,8,52
+Süper Lig,1999-00,8,Denizlispor,34,13,8,13,55,57,-2,47
+Süper Lig,1999-00,9,Adanaspor,34,13,6,15,51,55,-4,45
+Süper Lig,1999-00,10,Bursaspor,34,12,6,16,51,63,-12,42
+Süper Lig,1999-00,11,Antalyaspor,34,11,8,15,42,58,-16,41
+Süper Lig,1999-00,12,Kocaelispor,34,11,7,16,44,58,-14,40
+Süper Lig,1999-00,13,Ankaragücü,34,9,12,13,45,56,-11,39
+Süper Lig,1999-00,14,Erzurumspor,34,10,8,16,40,61,-21,38
+Süper Lig,1999-00,15,Istanbulspor,34,8,13,13,38,43,-5,37
+Süper Lig,1999-00,16,Altay,34,10,7,17,34,43,-9,37
+Süper Lig,1999-00,17,Göztepe,34,7,5,22,26,54,-28,26
+Süper Lig,1999-00,18,Vanspor,34,4,6,24,38,78,-40,18
+Süper Lig,2000-01,1,Fenerbahçe,34,24,4,6,82,39,43,76
+Süper Lig,2000-01,2,Galatasaray,34,23,4,7,77,35,42,73
+Süper Lig,2000-01,3,Gaziantepspor,34,20,8,6,67,40,27,68
+Süper Lig,2000-01,4,Beşiktaş,34,19,7,8,68,48,20,64
+Süper Lig,2000-01,5,Trabzonspor,34,17,7,10,69,52,17,58
+Süper Lig,2000-01,6,Ankaragücü,34,16,8,10,65,59,6,56
+Süper Lig,2000-01,7,Yozgatspor,34,13,10,11,55,46,9,49
+Süper Lig,2000-01,8,Rizespor,34,13,7,14,45,43,2,46
+Süper Lig,2000-01,9,Gençlerbirliği,34,14,4,16,44,53,-9,46
+Süper Lig,2000-01,10,Samsunspor,34,12,9,13,52,53,-1,45
+Süper Lig,2000-01,11,Denizlispor,34,12,9,13,53,56,-3,45
+Süper Lig,2000-01,12,Kocaelispor,34,11,11,12,57,57,0,44
+Süper Lig,2000-01,13,Istanbulspor,34,12,8,14,47,58,-11,44
+Süper Lig,2000-01,14,Bursaspor,34,11,7,16,55,60,-5,40
+Süper Lig,2000-01,15,Antalyaspor,34,9,9,16,45,64,-19,36
+Süper Lig,2000-01,16,Siirt Jet-PA,34,6,6,22,47,81,-34,24
+Süper Lig,2000-01,17,Erzurumspor,34,5,6,23,36,80,-44,21
+Süper Lig,2000-01,18,Adanaspor,34,2,10,22,51,91,-40,16
+Süper Lig,2001-02,1,Galatasaray,34,24,6,4,75,31,44,78
+Süper Lig,2001-02,2,Fenerbahçe,34,24,3,7,70,31,39,75
+Süper Lig,2001-02,3,Beşiktaş,34,18,8,8,69,39,30,62
+Süper Lig,2001-02,4,Ankaragücü,34,15,8,11,72,58,14,53
+Süper Lig,2001-02,5,Denizlispor,34,12,12,10,65,52,13,48
+Süper Lig,2001-02,6,Gaziantepspor,34,13,9,12,57,52,5,48
+Süper Lig,2001-02,7,Gençlerbirliği,34,11,12,11,47,51,-4,45
+Süper Lig,2001-02,8,Göztepe,34,12,9,13,38,56,-18,45
+Süper Lig,2001-02,9,Istanbulspor,34,12,8,14,33,38,-5,44
+Süper Lig,2001-02,10,Bursaspor,34,13,5,16,48,60,-12,44
+Süper Lig,2001-02,11,Kocaelispor,34,12,7,15,45,60,-15,43
+Süper Lig,2001-02,12,Diyarbakirspor,34,10,10,14,41,50,-9,40
+Süper Lig,2001-02,13,Trabzonspor,34,11,7,16,49,60,-11,40
+Süper Lig,2001-02,14,Malatyaspor,34,11,7,16,34,50,-16,40
+Süper Lig,2001-02,15,Samsunspor,34,10,8,16,32,43,-11,38
+Süper Lig,2001-02,16,Rizespor,34,9,10,15,43,51,-8,37
+Süper Lig,2001-02,17,Antalyaspor,34,9,10,15,46,61,-15,37
+Süper Lig,2001-02,18,Yozgatspor,34,6,9,19,46,67,-21,27
+Süper Lig,2002-03,1,Beşiktaş,34,26,7,1,63,21,42,85
+Süper Lig,2002-03,2,Galatasaray,34,24,5,5,61,27,34,77
+Süper Lig,2002-03,3,Gençlerbirliği,34,19,9,6,76,40,36,66
+Süper Lig,2002-03,4,Gaziantepspor,34,16,9,9,61,41,20,57
+Süper Lig,2002-03,5,Malatyaspor,34,14,10,10,56,45,11,52
+Süper Lig,2002-03,6,Fenerbahçe,34,13,12,9,55,42,13,51
+Süper Lig,2002-03,7,Trabzonspor,34,13,12,9,44,33,11,51
+Süper Lig,2002-03,8,Ankaragücü,34,15,4,15,44,42,2,49
+Süper Lig,2002-03,9,Istanbulspor,34,12,7,15,42,47,-5,43
+Süper Lig,2002-03,10,Denizlispor,34,10,10,14,37,42,-5,40
+Süper Lig,2002-03,11,Adanaspor,34,10,10,14,44,54,-10,40
+Süper Lig,2002-03,12,Samsunspor,34,10,9,15,42,59,-17,39
+Süper Lig,2002-03,13,Elazigspor,34,10,7,17,40,59,-19,37
+Süper Lig,2002-03,14,Diyarbakirspor,34,9,9,16,34,47,-13,36
+Süper Lig,2002-03,15,Bursaspor,34,9,9,16,42,62,-20,36
+Süper Lig,2002-03,16,Altay,34,9,8,17,48,69,-21,35
+Süper Lig,2002-03,17,Göztepe,34,5,11,18,32,57,-25,26
+Süper Lig,2002-03,18,Kocaelispor,34,6,4,24,32,66,-34,22
+Süper Lig,2003-04,1,Fenerbahçe,34,23,7,4,82,41,41,76
+Süper Lig,2003-04,2,Trabzonspor,34,21,6,7,57,39,18,69
+Süper Lig,2003-04,3,Beşiktaş,34,18,8,8,66,45,21,62
+Süper Lig,2003-04,4,Gaziantepspor,34,18,3,13,52,51,1,57
+Süper Lig,2003-04,5,Denizlispor,34,17,4,13,52,43,9,55
+Süper Lig,2003-04,6,Galatasaray,34,15,9,10,56,47,9,54
+Süper Lig,2003-04,7,Samsunspor,34,13,7,14,46,48,-2,46
+Süper Lig,2003-04,8,Malatyaspor,34,11,12,11,51,40,11,45
+Süper Lig,2003-04,9,Ankaragücü,34,13,6,15,48,53,-5,45
+Süper Lig,2003-04,10,Rizespor,34,14,3,17,38,50,-12,45
+Süper Lig,2003-04,11,Gençlerbirliği,34,12,8,14,56,52,4,44
+Süper Lig,2003-04,12,Konyaspor,34,10,14,10,53,54,-1,44
+Süper Lig,2003-04,13,Diyarbakirspor,34,12,7,15,44,54,-10,43
+Süper Lig,2003-04,14,A. Sebatspor,34,11,9,14,45,53,-8,42
+Süper Lig,2003-04,15,Istanbulspor,34,11,8,15,46,45,1,41
+Süper Lig,2003-04,16,Bursaspor,34,10,10,14,40,40,0,40
+Süper Lig,2003-04,17,Adanaspor,34,6,4,24,38,73,-35,22
+Süper Lig,2003-04,18,Elazigspor,34,5,7,22,37,79,-42,22
+Süper Lig,2004-05,1,Fenerbahçe,34,26,2,6,77,24,53,80
+Süper Lig,2004-05,2,Trabzonspor,34,24,5,5,73,29,44,77
+Süper Lig,2004-05,3,Galatasaray,34,24,4,6,64,25,39,76
+Süper Lig,2004-05,4,Beşiktaş,34,20,9,5,70,39,31,69
+Süper Lig,2004-05,5,Gençlerbirliği,34,14,9,11,52,41,11,51
+Süper Lig,2004-05,6,Denizlispor,34,13,10,11,46,45,1,49
+Süper Lig,2004-05,7,Ankaraspor,34,13,9,12,52,48,4,48
+Süper Lig,2004-05,8,Konyaspor,34,11,12,11,62,62,0,45
+Süper Lig,2004-05,9,Gaziantepspor,34,13,5,16,49,55,-6,44
+Süper Lig,2004-05,10,Rizespor,34,11,10,13,36,37,-1,43
+Süper Lig,2004-05,11,Malatyaspor,34,12,7,15,47,53,-6,43
+Süper Lig,2004-05,12,Samsunspor,34,10,8,16,40,55,-15,38
+Süper Lig,2004-05,13,Ankaragücü,34,10,8,16,37,61,-24,38
+Süper Lig,2004-05,14,Diyarbakirspor,34,9,7,18,31,53,-22,34
+Süper Lig,2004-05,15,Kayserispor,34,8,10,16,42,65,-23,34
+Süper Lig,2004-05,16,Sakaryaspor,34,9,5,20,51,72,-21,32
+Süper Lig,2004-05,17,Istanbulspor,34,5,12,17,32,59,-27,27
+Süper Lig,2004-05,18,A. Sebatspor,34,3,10,21,40,78,-38,19
+Süper Lig,2005-06,1,Galatasaray,34,26,5,3,82,34,48,83
+Süper Lig,2005-06,2,Fenerbahçe,34,25,6,3,90,34,56,81
+Süper Lig,2005-06,3,Beşiktaş,34,15,9,10,52,39,13,54
+Süper Lig,2005-06,4,Trabzonspor,34,15,7,12,51,42,9,52
+Süper Lig,2005-06,5,Kayserispor,34,15,6,13,59,42,17,51
+Süper Lig,2005-06,6,Gençlerbirliği,34,14,9,11,47,39,8,51
+Süper Lig,2005-06,7,Konyaspor,34,12,10,12,39,43,-4,46
+Süper Lig,2005-06,8,Sivasspor,34,10,13,11,34,44,-10,43
+Süper Lig,2005-06,9,Rizespor,34,10,11,13,35,44,-9,41
+Süper Lig,2005-06,10,Manisaspor,34,11,7,16,52,61,-9,40
+Süper Lig,2005-06,11,Erciyesspor,34,9,13,12,36,47,-11,40
+Süper Lig,2005-06,12,Gaziantepspor,34,10,10,14,34,50,-16,40
+Süper Lig,2005-06,13,Ankaragücü,34,10,9,15,43,48,-5,39
+Süper Lig,2005-06,14,Ankaraspor,34,9,12,13,44,51,-7,39
+Süper Lig,2005-06,15,Denizlispor,34,9,10,15,41,50,-9,37
+Süper Lig,2005-06,16,Malatyaspor,34,9,9,16,34,50,-16,36
+Süper Lig,2005-06,17,Samsunspor,34,9,9,16,45,62,-17,36
+Süper Lig,2005-06,18,Diyarbakirspor,34,8,5,21,31,69,-38,29
+Süper Lig,2006-07,1,Fenerbahçe,34,20,10,4,65,31,34,70
+Süper Lig,2006-07,2,Beşiktaş,34,18,7,9,43,32,11,61
+Süper Lig,2006-07,3,Galatasaray,34,15,11,8,58,37,21,56
+Süper Lig,2006-07,4,Trabzonspor,34,15,7,12,54,44,10,52
+Süper Lig,2006-07,5,Kayserispor,34,13,12,9,54,43,11,51
+Süper Lig,2006-07,6,Gençlerbirliği,34,14,6,14,43,42,1,48
+Süper Lig,2006-07,7,Sivasspor,34,14,6,14,41,44,-3,48
+Süper Lig,2006-07,8,Ankaraspor,34,10,17,7,43,38,5,47
+Süper Lig,2006-07,9,Konyaspor,34,12,9,13,42,44,-2,45
+Süper Lig,2006-07,10,Bursaspor,34,12,9,13,36,42,-6,45
+Süper Lig,2006-07,11,Gaziantepspor,34,11,10,13,31,39,-8,43
+Süper Lig,2006-07,12,Manisaspor,34,11,9,14,41,45,-4,42
+Süper Lig,2006-07,13,Ankaragücü,34,11,9,14,32,39,-7,42
+Süper Lig,2006-07,14,Denizlispor,34,9,14,11,33,40,-7,41
+Süper Lig,2006-07,15,Rizespor,34,11,7,16,34,40,-6,40
+Süper Lig,2006-07,16,Antalyaspor,34,8,15,11,32,36,-4,39
+Süper Lig,2006-07,17,Erciyesspor,34,9,10,15,29,49,-20,37
+Süper Lig,2006-07,18,Sakaryaspor,34,4,10,20,25,51,-26,22
+Süper Lig,2007-08,1,Galatasaray,34,24,7,3,64,23,41,79
+Süper Lig,2007-08,2,Fenerbahçe,34,22,7,5,72,37,35,73
+Süper Lig,2007-08,3,Sivasspor,34,23,4,7,57,29,28,73
+Süper Lig,2007-08,4,Beşiktaş,34,23,4,7,58,32,26,73
+Süper Lig,2007-08,5,Kayserispor,34,15,10,9,50,31,19,55
+Süper Lig,2007-08,6,Trabzonspor,34,14,7,13,44,39,5,49
+Süper Lig,2007-08,7,Denizlispor,34,13,6,15,48,48,0,45
+Süper Lig,2007-08,8,Ankaragücü,34,11,10,13,36,44,-8,43
+Süper Lig,2007-08,9,Gaziantepspor,34,11,10,13,36,45,-9,43
+Süper Lig,2007-08,10,Ankaraspor,34,10,11,13,35,38,-3,41
+Süper Lig,2007-08,11,Oftasspor,34,10,10,14,30,36,-6,40
+Süper Lig,2007-08,12,İstanbul Başakşehir,34,10,8,16,44,47,-3,38
+Süper Lig,2007-08,13,Bursaspor,34,9,11,14,31,40,-9,38
+Süper Lig,2007-08,14,Konyaspor,34,10,6,18,37,64,-27,36
+Süper Lig,2007-08,15,Gençlerbirliği,34,9,8,17,44,51,-7,35
+Süper Lig,2007-08,16,Manisaspor,34,7,8,19,42,62,-20,29
+Süper Lig,2007-08,17,Kasımpaşa,34,8,5,21,26,56,-30,29
+Süper Lig,2007-08,18,Rizespor,34,7,8,19,32,64,-32,29
+Süper Lig,2008-09,1,Beşiktaş,34,21,8,5,60,30,30,71
+Süper Lig,2008-09,2,Sivasspor,34,19,9,6,54,28,26,66
+Süper Lig,2008-09,3,Trabzonspor,34,19,8,7,54,34,20,65
+Süper Lig,2008-09,4,Fenerbahçe,34,18,7,9,60,36,24,61
+Süper Lig,2008-09,5,Galatasaray,34,18,7,9,57,39,18,61
+Süper Lig,2008-09,6,Bursaspor,34,16,10,8,47,36,11,58
+Süper Lig,2008-09,7,Kayserispor,34,13,11,10,38,26,12,50
+Süper Lig,2008-09,8,Gaziantepspor,34,12,11,11,46,48,-2,47
+Süper Lig,2008-09,9,İstanbul Başakşehir,34,12,6,16,37,46,-9,42
+Süper Lig,2008-09,10,Ankaraspor,34,11,8,15,36,42,-6,41
+Süper Lig,2008-09,11,Eskisehirspor,34,10,10,14,45,49,-4,40
+Süper Lig,2008-09,12,Antalyaspor,34,10,10,14,34,42,-8,40
+Süper Lig,2008-09,13,Ankaragücü,34,11,6,17,36,47,-11,39
+Süper Lig,2008-09,14,Konyaspor,34,10,8,16,35,46,-11,38
+Süper Lig,2008-09,15,Gençlerbirliği,34,10,8,16,38,50,-12,38
+Süper Lig,2008-09,16,Denizlispor,34,11,5,18,39,52,-13,38
+Süper Lig,2008-09,17,Kocaelispor,34,8,5,21,47,73,-26,29
+Süper Lig,2008-09,18,Hacettepespor,34,5,7,22,24,63,-39,22
+Süper Lig,2009-10,1,Bursaspor,32,21,6,5,59,26,33,69
+Süper Lig,2009-10,2,Fenerbahçe,32,21,5,6,55,28,27,68
+Süper Lig,2009-10,3,Galatasaray,32,17,7,8,55,35,20,58
+Süper Lig,2009-10,4,Beşiktaş,32,16,10,6,41,25,16,58
+Süper Lig,2009-10,5,Trabzonspor,32,14,9,9,47,32,15,51
+Süper Lig,2009-10,6,İstanbul Başakşehir,32,14,8,10,41,44,-3,50
+Süper Lig,2009-10,7,Eskisehirspor,32,13,10,9,38,34,4,49
+Süper Lig,2009-10,8,Kayserispor,32,12,9,11,39,37,2,45
+Süper Lig,2009-10,9,Antalyaspor,32,12,7,13,43,38,5,43
+Süper Lig,2009-10,10,Gençlerbirliği,32,10,11,11,32,35,-3,41
+Süper Lig,2009-10,11,Ankaragücü,32,7,14,11,33,40,-7,35
+Süper Lig,2009-10,12,Kasımpaşa,32,8,11,13,44,53,-9,35
+Süper Lig,2009-10,13,Gaziantepspor,32,7,13,12,32,39,-7,34
+Süper Lig,2009-10,14,Manisaspor,32,6,13,13,21,34,-13,31
+Süper Lig,2009-10,15,Sivasspor,32,6,10,16,36,59,-23,28
+Süper Lig,2009-10,16,Diyarbakirspor,32,4,9,19,22,54,-32,21
+Süper Lig,2009-10,17,Denizlispor,32,4,8,20,24,49,-25,20
+Süper Lig,2010-11,1,Fenerbahçe,34,26,4,4,84,34,50,82
+Süper Lig,2010-11,2,Trabzonspor,34,25,7,2,69,23,46,82
+Süper Lig,2010-11,3,Bursaspor,34,17,10,7,50,29,21,61
+Süper Lig,2010-11,4,Gaziantepspor,34,17,8,9,44,33,11,59
+Süper Lig,2010-11,5,Beşiktaş,34,15,9,10,53,36,17,54
+Süper Lig,2010-11,6,Kayserispor,34,14,9,11,46,44,2,51
+Süper Lig,2010-11,7,Eskisehirspor,34,12,11,11,41,40,1,47
+Süper Lig,2010-11,8,Galatasaray,34,14,4,16,41,46,-5,46
+Süper Lig,2010-11,9,Karabukspor,34,12,8,14,46,53,-7,44
+Süper Lig,2010-11,10,Manisaspor,34,13,4,17,49,52,-3,43
+Süper Lig,2010-11,11,İstanbul Başakşehir,34,12,6,16,40,45,-5,42
+Süper Lig,2010-11,12,Antalyaspor,34,10,12,12,41,48,-7,42
+Süper Lig,2010-11,13,Ankaragücü,34,10,11,13,52,62,-10,41
+Süper Lig,2010-11,14,Gençlerbirliği,34,10,10,14,43,51,-8,40
+Süper Lig,2010-11,15,Sivasspor,34,8,11,15,43,57,-14,35
+Süper Lig,2010-11,16,Bucaspor,34,6,8,20,37,65,-28,26
+Süper Lig,2010-11,17,Konyaspor,34,4,12,18,28,49,-21,24
+Süper Lig,2010-11,18,Kasımpaşa,34,5,8,21,31,71,-40,23
+Süper Lig,2011-12,1,Galatasaray,34,23,8,3,69,24,45,77
+Süper Lig,2011-12,2,Fenerbahçe,34,20,8,6,61,34,27,68
+Süper Lig,2011-12,3,Trabzonspor,34,15,11,8,60,40,20,56
+Süper Lig,2011-12,4,Beşiktaş,34,15,10,9,50,39,11,55
+Süper Lig,2011-12,5,Sivasspor,34,13,11,10,57,54,3,50
+Süper Lig,2011-12,6,Eskisehirspor,34,14,8,12,42,41,1,50
+Süper Lig,2011-12,7,İstanbul Başakşehir,34,14,8,12,48,49,-1,50
+Süper Lig,2011-12,8,Bursaspor,34,13,10,11,44,35,9,49
+Süper Lig,2011-12,9,Gençlerbirliği,34,13,10,11,49,48,1,49
+Süper Lig,2011-12,10,Gaziantepspor,34,13,9,12,40,33,7,48
+Süper Lig,2011-12,11,Kayserispor,34,13,5,16,42,39,3,44
+Süper Lig,2011-12,12,Karabukspor,34,13,5,16,44,56,-12,44
+Süper Lig,2011-12,13,Orduspor,34,10,12,12,28,34,-6,42
+Süper Lig,2011-12,14,Mersin Idman Yurdu,34,12,6,16,34,45,-11,42
+Süper Lig,2011-12,15,Antalyaspor,34,10,9,15,32,42,-10,39
+Süper Lig,2011-12,16,Samsunspor,34,9,9,16,36,47,-11,36
+Süper Lig,2011-12,17,Manisaspor,34,8,8,18,31,52,-21,32
+Süper Lig,2011-12,18,Ankaragücü,34,2,5,27,22,77,-55,11
+Süper Lig,2012-13,1,Galatasaray,34,21,8,5,66,35,31,71
+Süper Lig,2012-13,2,Fenerbahçe,34,18,7,9,56,39,17,61
+Süper Lig,2012-13,3,Beşiktaş,34,16,10,8,63,49,14,58
+Süper Lig,2012-13,4,Bursaspor,34,14,13,7,52,41,11,55
+Süper Lig,2012-13,5,Kayserispor,34,15,7,12,48,45,3,52
+Süper Lig,2012-13,6,Kasımpaşa,34,14,8,12,48,37,11,50
+Süper Lig,2012-13,7,Antalyaspor,34,14,5,15,50,52,-2,47
+Süper Lig,2012-13,8,Eskisehirspor,34,11,13,10,48,40,8,46
+Süper Lig,2012-13,9,Trabzonspor,34,13,7,14,39,40,-1,46
+Süper Lig,2012-13,10,Gaziantepspor,34,12,10,12,42,49,-7,46
+Süper Lig,2012-13,11,Gençlerbirliği,34,10,15,9,46,47,-1,45
+Süper Lig,2012-13,12,Sivasspor,34,12,8,14,42,46,-4,44
+Süper Lig,2012-13,13,Elazigspor,34,10,13,11,31,46,-15,43
+Süper Lig,2012-13,14,Akhisar Belediyespor,34,11,9,14,36,44,-8,42
+Süper Lig,2012-13,15,Karabukspor,34,11,7,16,41,53,-12,40
+Süper Lig,2012-13,16,İstanbul Başakşehir,34,9,9,16,43,50,-7,36
+Süper Lig,2012-13,17,Orduspor,34,6,11,17,35,51,-16,29
+Süper Lig,2012-13,18,Mersin Idman Yurdu,34,4,10,20,31,53,-22,22
+Süper Lig,2013-14,1,Fenerbahçe,34,23,5,6,74,33,41,74
+Süper Lig,2013-14,2,Galatasaray,34,18,11,5,59,32,27,65
+Süper Lig,2013-14,3,Beşiktaş,34,17,11,6,53,33,20,62
+Süper Lig,2013-14,4,Trabzonspor,34,14,11,9,53,41,12,53
+Süper Lig,2013-14,5,Sivasspor,34,16,5,13,60,55,5,53
+Süper Lig,2013-14,6,Kasımpaşa,34,13,12,9,56,39,17,51
+Süper Lig,2013-14,7,Karabukspor,34,13,11,10,33,34,-1,50
+Süper Lig,2013-14,8,Bursaspor,34,12,10,12,40,46,-6,46
+Süper Lig,2013-14,9,Gençlerbirliği,34,13,6,15,39,43,-4,45
+Süper Lig,2013-14,10,Akhisar Belediyespor,34,12,8,14,44,55,-11,44
+Süper Lig,2013-14,11,Konyaspor,34,11,9,14,48,45,3,42
+Süper Lig,2013-14,12,Rizespor,34,10,12,12,43,43,0,42
+Süper Lig,2013-14,13,Eskisehirspor,34,10,12,12,33,35,-2,42
+Süper Lig,2013-14,14,Erciyesspor,34,10,7,17,34,50,-16,37
+Süper Lig,2013-14,15,Gaziantepspor,34,10,7,17,38,58,-20,37
+Süper Lig,2013-14,16,Elazigspor,34,10,4,20,38,62,-24,34
+Süper Lig,2013-14,17,Antalyaspor,34,6,13,15,34,47,-13,31
+Süper Lig,2013-14,18,Kayserispor,34,7,8,19,30,58,-28,29
+Süper Lig,2014-15,1,Galatasaray,34,24,5,5,60,35,25,77
+Süper Lig,2014-15,2,Fenerbahçe,34,22,8,4,60,29,31,74
+Süper Lig,2014-15,3,Beşiktaş,34,21,6,7,55,32,23,69
+Süper Lig,2014-15,4,İstanbul Başakşehir,34,15,14,5,49,30,19,59
+Süper Lig,2014-15,5,Bursaspor,34,16,9,9,69,44,25,57
+Süper Lig,2014-15,6,Trabzonspor,34,15,12,7,58,48,10,57
+Süper Lig,2014-15,7,Mersin Idman Yurdu,34,13,8,13,54,48,6,47
+Süper Lig,2014-15,8,Konyaspor,34,12,10,12,30,39,-9,46
+Süper Lig,2014-15,9,Gençlerbirliği,34,10,10,14,46,44,2,40
+Süper Lig,2014-15,10,Gaziantepspor,34,11,7,16,31,48,-17,40
+Süper Lig,2014-15,11,Eskisehirspor,34,9,12,13,45,52,-7,39
+Süper Lig,2014-15,12,Akhisar Belediyespor,34,9,11,14,41,51,-10,38
+Süper Lig,2014-15,13,Kasımpaşa,34,9,10,15,56,73,-17,37
+Süper Lig,2014-15,14,Sivasspor,34,9,9,16,43,50,-7,36
+Süper Lig,2014-15,15,Rizespor,34,9,9,16,41,55,-14,36
+Süper Lig,2014-15,16,Karabukspor,34,7,7,20,44,64,-20,28
+Süper Lig,2014-15,17,Erciyesspor,34,5,12,17,43,62,-19,27
+Süper Lig,2014-15,18,Balikesirspor,34,6,9,19,48,69,-21,27
+Süper Lig,2015-16,1,Beşiktaş,34,25,4,5,75,35,40,79
+Süper Lig,2015-16,2,Fenerbahçe,34,22,8,4,60,27,33,74
+Süper Lig,2015-16,3,Konyaspor,34,19,9,6,44,33,11,66
+Süper Lig,2015-16,4,İstanbul Başakşehir,34,16,11,7,54,36,18,59
+Süper Lig,2015-16,5,Osmanlispor,34,14,10,10,52,36,16,52
+Süper Lig,2015-16,6,Galatasaray,34,13,12,9,69,49,20,51
+Süper Lig,2015-16,7,Kasımpaşa,34,14,8,12,50,40,10,50
+Süper Lig,2015-16,8,Akhisar Belediyespor,34,11,13,10,42,41,1,46
+Süper Lig,2015-16,9,Antalyaspor,34,12,9,13,53,52,1,45
+Süper Lig,2015-16,10,Gençlerbirliği,34,13,6,15,42,42,0,45
+Süper Lig,2015-16,11,Bursaspor,34,13,5,16,47,55,-8,44
+Süper Lig,2015-16,12,Trabzonspor,34,12,4,18,40,59,-19,40
+Süper Lig,2015-16,13,Rizespor,34,9,10,15,39,48,-9,37
+Süper Lig,2015-16,14,Gaziantepspor,34,9,9,16,31,50,-19,36
+Süper Lig,2015-16,15,Kayserispor,34,7,13,14,25,41,-16,34
+Süper Lig,2015-16,16,Sivasspor,34,6,13,15,34,48,-14,31
+Süper Lig,2015-16,17,Eskisehirspor,34,8,6,20,39,64,-25,30
+Süper Lig,2015-16,18,Mersin Idman Yurdu,34,5,6,23,31,71,-40,21
+Süper Lig,2016-17,1,Beşiktaş,34,23,8,3,73,30,43,77
+Süper Lig,2016-17,2,İstanbul Başakşehir,34,21,10,3,63,28,35,73
+Süper Lig,2016-17,3,Fenerbahçe,34,18,10,6,60,32,28,64
+Süper Lig,2016-17,4,Galatasaray,34,20,4,10,65,40,25,64
+Süper Lig,2016-17,5,Antalyaspor,34,17,7,10,47,40,7,58
+Süper Lig,2016-17,6,Trabzonspor,34,14,9,11,39,34,5,51
+Süper Lig,2016-17,7,Akhisar Belediyespor,34,14,6,14,46,42,4,48
+Süper Lig,2016-17,8,Gençlerbirliği,34,12,10,12,33,34,-1,46
+Süper Lig,2016-17,9,Kasımpaşa,34,12,7,15,46,49,-3,43
+Süper Lig,2016-17,10,Konyaspor,34,11,10,13,40,45,-5,43
+Süper Lig,2016-17,11,Karabukspor,34,12,7,15,38,48,-10,43
+Süper Lig,2016-17,12,Alanyaspor,34,12,4,18,54,65,-11,40
+Süper Lig,2016-17,13,Osmanlispor,34,9,11,14,37,45,-8,38
+Süper Lig,2016-17,14,Kayserispor,34,10,8,16,47,58,-11,38
+Süper Lig,2016-17,15,Bursaspor,34,11,5,18,34,58,-24,38
+Süper Lig,2016-17,16,Rizespor,34,10,6,18,44,53,-9,36
+Süper Lig,2016-17,17,Gaziantepspor,34,7,5,22,30,65,-35,26
+Süper Lig,2016-17,18,Adanaspor,34,6,7,21,32,62,-30,25
+Süper Lig,2017-18,1,Galatasaray,34,24,3,7,75,33,42,75
+Süper Lig,2017-18,2,Fenerbahçe,34,21,9,4,78,36,42,72
+Süper Lig,2017-18,3,İstanbul Başakşehir,34,22,6,6,62,34,28,72
+Süper Lig,2017-18,4,Beşiktaş,34,21,8,5,69,30,39,71
+Süper Lig,2017-18,5,Trabzonspor,34,15,10,9,63,51,12,55
+Süper Lig,2017-18,6,Göztepe,34,13,10,11,49,50,-1,49
+Süper Lig,2017-18,7,Sivasspor,34,14,7,13,45,53,-8,49
+Süper Lig,2017-18,8,Kasımpaşa,34,13,7,14,57,58,-1,46
+Süper Lig,2017-18,9,Kayserispor,34,12,8,14,44,55,-11,44
+Süper Lig,2017-18,10,Yeni Malatyaspor,34,11,10,13,38,45,-7,43
+Süper Lig,2017-18,11,Akhisar Belediyespor,34,11,9,14,44,53,-9,42
+Süper Lig,2017-18,12,Alanyaspor,34,11,7,16,55,59,-4,40
+Süper Lig,2017-18,13,Bursaspor,34,11,6,17,43,48,-5,39
+Süper Lig,2017-18,14,Antalyaspor,34,10,8,16,40,59,-19,38
+Süper Lig,2017-18,15,Konyaspor,34,9,9,16,38,42,-4,36
+Süper Lig,2017-18,16,Osmanlispor,34,8,9,17,49,60,-11,33
+Süper Lig,2017-18,17,Gençlerbirliği,34,8,9,17,37,54,-17,33
+Süper Lig,2017-18,18,Karabukspor,34,3,3,28,20,86,-66,12
+Süper Lig,2018-19,1,Galatasaray,34,20,9,5,72,36,36,69
+Süper Lig,2018-19,2,İstanbul Başakşehir,34,19,10,5,49,22,27,67
+Süper Lig,2018-19,3,Beşiktaş,34,19,8,7,72,47,25,65
+Süper Lig,2018-19,4,Trabzonspor,34,18,9,7,64,46,18,63
+Süper Lig,2018-19,5,Yeni Malatyaspor,34,13,8,13,47,46,1,47
+Süper Lig,2018-19,6,Fenerbahçe,34,11,13,10,44,44,0,46
+Süper Lig,2018-19,7,Antalyaspor,34,13,6,15,39,55,-16,45
+Süper Lig,2018-19,8,Konyaspor,34,9,17,8,40,38,2,44
+Süper Lig,2018-19,9,Alanyaspor,34,12,8,14,37,43,-6,44
+Süper Lig,2018-19,10,Rizespor,34,9,14,11,48,50,-2,41
+Süper Lig,2018-19,11,Sivasspor,34,10,11,13,49,54,-5,41
+Süper Lig,2018-19,12,Kayserispor,34,10,11,13,35,50,-15,41
+Süper Lig,2018-19,13,Ankaragücü,34,11,7,16,38,53,-15,40
+Süper Lig,2018-19,14,Kasımpaşa,34,11,6,17,53,62,-9,39
+Süper Lig,2018-19,15,Göztepe,34,11,5,18,37,42,-5,38
+Süper Lig,2018-19,16,Bursaspor,34,7,16,11,28,37,-9,37
+Süper Lig,2018-19,17,Erzurumspor FK,34,8,11,15,36,43,-7,35
+Süper Lig,2018-19,18,Akhisar Belediyespor,34,6,9,19,34,54,-20,27
+Süper Lig,2019-20,1,İstanbul Başakşehir,34,20,9,5,65,34,31,69
+Süper Lig,2019-20,2,Trabzonspor,34,18,11,5,76,42,34,65
+Süper Lig,2019-20,3,Beşiktaş,34,19,5,10,59,40,19,62
+Süper Lig,2019-20,4,Sivasspor,34,17,9,8,55,38,17,60
+Süper Lig,2019-20,5,Alanyaspor,34,16,9,9,61,37,24,57
+Süper Lig,2019-20,6,Galatasaray,34,15,11,8,55,37,18,56
+Süper Lig,2019-20,7,Fenerbahçe,34,15,8,11,58,46,12,53
+Süper Lig,2019-20,8,Gaziantep FK,34,11,13,10,49,50,-1,46
+Süper Lig,2019-20,9,Antalyaspor,34,11,12,11,41,52,-11,45
+Süper Lig,2019-20,10,Kasımpaşa,34,12,7,15,53,58,-5,43
+Süper Lig,2019-20,11,Göztepe,34,11,9,14,44,49,-5,42
+Süper Lig,2019-20,12,Konyaspor,34,8,12,14,36,52,-16,36
+Süper Lig,2019-20,13,Gençlerbirliği,34,9,9,16,39,56,-17,36
+Süper Lig,2019-20,14,Denizlispor,34,9,8,17,31,48,-17,35
+Süper Lig,2019-20,15,Rizespor,34,10,5,19,38,57,-19,35
+Süper Lig,2019-20,16,Yeni Malatyaspor,34,8,8,18,44,51,-7,32
+Süper Lig,2019-20,17,Ankaragücü,34,7,11,16,31,56,-25,32
+Süper Lig,2019-20,18,Kayserispor,34,8,8,18,40,72,-32,32
+Süper Lig,2020-21,1,Beşiktaş,40,26,6,8,89,44,45,84
+Süper Lig,2020-21,2,Galatasaray,40,26,6,8,80,36,44,84
+Süper Lig,2020-21,3,Fenerbahçe,40,25,7,8,72,41,31,82
+Süper Lig,2020-21,4,Trabzonspor,40,19,14,7,50,37,13,71
+Süper Lig,2020-21,5,Sivasspor,40,16,17,7,54,43,11,65
+Süper Lig,2020-21,6,Hatayspor,40,17,10,13,62,53,9,61
+Süper Lig,2020-21,7,Alanyaspor,40,17,9,14,58,45,13,60
+Süper Lig,2020-21,8,Fatih Karagümrük,40,16,12,12,64,52,12,60
+Süper Lig,2020-21,9,Gaziantep FK,40,15,13,12,59,51,8,58
+Süper Lig,2020-21,10,Göztepe,40,13,12,15,59,59,0,51
+Süper Lig,2020-21,11,Konyaspor,40,12,14,14,49,48,1,50
+Süper Lig,2020-21,12,İstanbul Başakşehir,40,12,12,16,43,55,-12,48
+Süper Lig,2020-21,13,Rizespor,40,12,12,16,53,69,-16,48
+Süper Lig,2020-21,14,Kasımpaşa,40,12,10,18,47,57,-10,46
+Süper Lig,2020-21,15,Yeni Malatyaspor,40,10,15,15,49,53,-4,45
+Süper Lig,2020-21,16,Antalyaspor,40,9,17,14,41,55,-14,44
+Süper Lig,2020-21,17,Kayserispor,40,9,14,17,35,52,-17,41
+Süper Lig,2020-21,18,Erzurumspor FK,40,10,10,20,44,68,-24,40
+Süper Lig,2020-21,19,Ankaragücü,40,10,8,22,46,65,-19,38
+Süper Lig,2020-21,20,Gençlerbirliği,40,10,8,22,44,76,-32,38
+Süper Lig,2020-21,21,Denizlispor,40,6,10,24,38,77,-39,28
+Süper Lig,2021-22,1,Trabzonspor,38,23,12,3,69,36,33,81
+Süper Lig,2021-22,2,Fenerbahçe,38,21,10,7,73,38,35,73
+Süper Lig,2021-22,3,Konyaspor,38,20,8,10,66,45,21,68
+Süper Lig,2021-22,4,İstanbul Başakşehir,38,19,8,11,56,36,20,65
+Süper Lig,2021-22,5,Alanyaspor,38,19,7,12,67,58,9,64
+Süper Lig,2021-22,6,Beşiktaş,38,15,14,9,56,48,8,59
+Süper Lig,2021-22,7,Antalyaspor,38,16,11,11,54,47,7,59
+Süper Lig,2021-22,8,Fatih Karagümrük,38,16,9,13,47,52,-5,57
+Süper Lig,2021-22,9,Ad. Demirspor,38,15,10,13,60,47,13,55
+Süper Lig,2021-22,10,Sivasspor,38,14,12,12,52,50,2,54
+Süper Lig,2021-22,11,Kasımpaşa,38,15,8,15,67,57,10,53
+Süper Lig,2021-22,12,Hatayspor,38,15,8,15,56,60,-4,53
+Süper Lig,2021-22,13,Galatasaray,38,14,10,14,51,53,-2,52
+Süper Lig,2021-22,14,Kayserispor,38,12,11,15,54,61,-7,47
+Süper Lig,2021-22,15,Gaziantep FK,38,12,10,16,48,56,-8,46
+Süper Lig,2021-22,16,Giresunspor,38,12,9,17,41,47,-6,45
+Süper Lig,2021-22,17,Rizespor,38,10,6,22,44,71,-27,36
+Süper Lig,2021-22,18,Altay,38,9,7,22,39,57,-18,34
+Süper Lig,2021-22,19,Göztepe,38,7,7,24,40,77,-37,28
+Süper Lig,2021-22,20,Yeni Malatyaspor,38,5,5,28,27,71,-44,20
+Süper Lig,2022-23,1,Galatasaray,36,28,4,4,83,27,56,88
+Süper Lig,2022-23,2,Fenerbahçe,36,25,5,6,87,42,45,80
+Süper Lig,2022-23,3,Beşiktaş,36,23,9,4,78,36,42,78
+Süper Lig,2022-23,4,Ad. Demirspor,36,20,9,7,76,45,31,69
+Süper Lig,2022-23,5,İstanbul Başakşehir,36,18,8,10,54,37,17,62
+Süper Lig,2022-23,6,Trabzonspor,36,17,6,13,64,54,10,57
+Süper Lig,2022-23,7,Fatih Karagümrük,36,13,12,11,75,63,12,51
+Süper Lig,2022-23,8,Konyaspor,36,12,15,9,49,41,8,51
+Süper Lig,2022-23,9,Kayserispor,36,15,5,16,55,61,-6,50
+Süper Lig,2022-23,10,Kasımpaşa,36,12,7,17,45,61,-16,43
+Süper Lig,2022-23,11,Ankaragücü,36,12,6,18,43,53,-10,42
+Süper Lig,2022-23,12,Sivasspor,36,11,8,17,46,54,-8,41
+Süper Lig,2022-23,13,Antalyaspor,36,11,8,17,46,55,-9,41
+Süper Lig,2022-23,14,Alanyaspor,36,11,8,17,54,70,-16,41
+Süper Lig,2022-23,15,Istanbulspor,36,12,5,19,47,63,-16,41
+Süper Lig,2022-23,16,Giresunspor,36,10,10,16,42,60,-18,40
+Süper Lig,2022-23,17,Umraniyespor,36,7,9,20,47,64,-17,30
+Süper Lig,2022-23,18,Gaziantep FK,36,6,7,23,31,72,-41,25
+Süper Lig,2022-23,19,Hatayspor,36,6,5,25,19,83,-64,23
+Süper Lig,2023-24,1,Galatasaray,38,33,3,2,92,26,66,102
+Süper Lig,2023-24,2,Fenerbahçe,38,31,6,1,99,31,68,99
+Süper Lig,2023-24,3,Trabzonspor,38,21,4,13,69,50,19,67
+Süper Lig,2023-24,4,İstanbul Başakşehir,38,18,7,13,57,43,14,61
+Süper Lig,2023-24,5,Beşiktaş,38,16,8,14,52,47,5,56
+Süper Lig,2023-24,6,Kasımpaşa,38,16,8,14,62,65,-3,56
+Süper Lig,2023-24,7,Sivasspor,38,14,12,12,47,54,-7,54
+Süper Lig,2023-24,8,Alanyaspor,38,12,16,10,53,50,3,52
+Süper Lig,2023-24,9,Rizespor,38,14,8,16,48,58,-10,50
+Süper Lig,2023-24,10,Antalyaspor,38,12,13,13,44,49,-5,49
+Süper Lig,2023-24,11,Kayserispor,38,11,12,15,44,57,-13,45
+Süper Lig,2023-24,12,Ad. Demirspor,38,10,14,14,54,61,-7,44
+Süper Lig,2023-24,13,Gaziantep FK,38,12,8,18,50,57,-7,44
+Süper Lig,2023-24,14,Samsunspor,38,11,10,17,42,52,-10,43
+Süper Lig,2023-24,15,Hatayspor,38,9,14,15,45,52,-7,41
+Süper Lig,2023-24,16,Konyaspor,38,9,14,15,40,53,-13,41
+Süper Lig,2023-24,17,Fatih Karagümrük,38,10,10,18,49,52,-3,40
+Süper Lig,2023-24,18,Ankaragücü,38,8,16,14,46,52,-6,40
+Süper Lig,2023-24,19,Pendikspor,38,9,10,19,42,73,-31,37
+Süper Lig,2023-24,20,Istanbulspor,38,4,7,27,27,80,-53,19
+Süper Lig,2024-25,1,Galatasaray,36,30,5,1,91,31,60,95
+Süper Lig,2024-25,2,Fenerbahçe,36,26,6,4,90,39,51,84
+Süper Lig,2024-25,3,Samsunspor,36,19,7,10,55,41,14,64
+Süper Lig,2024-25,4,Beşiktaş,36,17,11,8,59,36,23,62
+Süper Lig,2024-25,5,İstanbul Başakşehir,36,16,6,14,60,56,4,54
+Süper Lig,2024-25,6,Eyüpspor,36,15,8,13,52,47,5,53
+Süper Lig,2024-25,7,Trabzonspor,36,13,12,11,58,45,13,51
+Süper Lig,2024-25,8,Göztepe,36,13,11,12,59,50,9,50
+Süper Lig,2024-25,9,Rizespor,36,15,4,17,52,58,-6,49
+Süper Lig,2024-25,10,Kasımpaşa,36,11,14,11,62,63,-1,47
+Süper Lig,2024-25,11,Konyaspor,36,13,7,16,45,50,-5,46
+Süper Lig,2024-25,12,Gaziantep FK,36,12,9,15,45,50,-5,45
+Süper Lig,2024-25,13,Alanyaspor,36,12,9,15,43,50,-7,45
+Süper Lig,2024-25,14,Kayserispor,36,11,12,13,45,57,-12,45
+Süper Lig,2024-25,15,Antalyaspor,36,12,8,16,37,62,-25,44
+Süper Lig,2024-25,16,Bodrumspor,36,9,10,17,26,43,-17,37
+Süper Lig,2024-25,17,Sivasspor,36,9,8,19,44,60,-16,35
+Süper Lig,2024-25,18,Hatayspor,36,6,8,22,47,74,-27,26
+Süper Lig,2024-25,19,Ad. Demirspor,36,3,5,28,34,92,-58,14
+Süper Lig,2025-26,1,Galatasaray,34,24,5,5,77,30,47,77
+Süper Lig,2025-26,2,Fenerbahçe,34,21,11,2,77,37,40,74
+Süper Lig,2025-26,3,Trabzonspor,34,20,9,5,61,39,22,69
+Süper Lig,2025-26,4,Beşiktaş,34,17,9,8,59,40,19,60
+Süper Lig,2025-26,5,İstanbul Başakşehir,34,16,9,9,58,35,23,57
+Süper Lig,2025-26,6,Göztepe,34,14,13,7,42,32,10,55
+Süper Lig,2025-26,7,Samsunspor,34,13,12,9,46,45,1,51
+Süper Lig,2025-26,8,Rizespor,34,10,11,13,46,52,-6,41
+Süper Lig,2025-26,9,Konyaspor,34,10,10,14,43,50,-7,40
+Süper Lig,2025-26,10,Alanyaspor,34,7,16,11,41,41,0,37
+Süper Lig,2025-26,11,Kocaelispor,34,9,10,15,26,38,-12,37
+Süper Lig,2025-26,12,Gaziantep FK,34,9,10,15,43,58,-15,37
+Süper Lig,2025-26,13,Kasımpaşa,34,8,11,15,33,49,-16,35
+Süper Lig,2025-26,14,Gençlerbirliği,34,9,7,18,36,47,-11,34
+Süper Lig,2025-26,15,Eyüpspor,34,8,9,17,33,48,-15,33
+Süper Lig,2025-26,16,Antalyaspor,34,8,8,18,33,55,-22,32
+Süper Lig,2025-26,17,Fatih Karagümrük,34,8,6,20,31,54,-23,30
+Süper Lig,2025-26,18,Kayserispor,34,6,12,16,27,62,-35,30
+Süper Lig,2026-27,1,Galatasaray,16,12,3,1,38,20,18,39
+Süper Lig,2026-27,2,Beşiktaş,16,11,2,3,40,18,22,35
+Süper Lig,2026-27,3,Trabzonspor,16,11,1,4,32,12,20,34
+Süper Lig,2026-27,4,Amedspor,16,10,3,3,38,19,19,33
+Süper Lig,2026-27,5,Kocaelispor,16,9,3,4,21,14,7,30
+Süper Lig,2026-27,6,Fenerbahçe,16,8,4,4,39,15,24,28
+Süper Lig,2026-27,7,Kasımpaşa,16,7,7,2,23,16,7,28
+Süper Lig,2026-27,8,İstanbul Başakşehir,16,7,4,5,31,25,6,25
+Süper Lig,2026-27,9,Rizespor,16,7,2,7,22,24,-2,23
+Süper Lig,2026-27,10,Göztepe,16,6,4,6,27,25,2,22
+Süper Lig,2026-27,11,Gençlerbirliği,16,5,3,8,17,27,-10,18
+Süper Lig,2026-27,12,Konyaspor,16,5,2,9,14,22,-8,17
+Süper Lig,2026-27,13,Çorum FK,16,5,1,10,24,35,-11,16
+Süper Lig,2026-27,14,Erzurumspor FK,16,4,4,8,13,25,-12,16
+Süper Lig,2026-27,15,Alanyaspor,16,3,5,8,14,26,-12,14
+Süper Lig,2026-27,16,Samsunspor,16,4,2,10,20,37,-17,14
+Süper Lig,2026-27,17,Gaziantep FK,16,2,3,11,12,28,-16,9
+Süper Lig,2026-27,18,Eyüpspor,16,1,1,14,4,41,-37,4

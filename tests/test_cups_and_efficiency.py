@@ -19,6 +19,7 @@ from soccer_story.cups import (
 )
 from soccer_story.efficiency import (
     LEAGUE_ORDER,
+    REVENUE_LEAGUES,
     revenue_efficiency,
     transfer_efficiency,
 )
@@ -81,7 +82,8 @@ def test_cup_matches_schema_and_coverage(cup_df: pd.DataFrame, tables_df: pd.Dat
     cup26_teams = set(cup_df[cup_df["season"] == "2026-27"]["home"]).union(
         cup_df[cup_df["season"] == "2026-27"]["away"]
     )
-    lt26_teams = set(tables_df[tables_df["season"] == "2026-27"]["team"])
+    lt26 = tables_df[(tables_df["season"] == "2026-27") & tables_df["league"].isin(REVENUE_LEAGUES)]
+    lt26_teams = set(lt26["team"])
     assert lt26_teams.issubset(cup26_teams)
 
     # Regression check: Betis CF in Qualifying Round must not be mapped to Real Betis
@@ -138,7 +140,7 @@ def test_club_revenues_schema_and_verified_values(
     expected_cols = ["season", "league", "club", "revenue_eur_m", "source", "notes"]
     assert list(rev_df.columns) == expected_cols
     assert len(rev_df) >= 200
-    assert set(rev_df["league"].unique()) == set(LEAGUE_ORDER)
+    assert set(rev_df["league"].unique()) == set(REVENUE_LEAGUES)
     assert rev_df["revenue_eur_m"].notna().all()
     assert (rev_df["revenue_eur_m"] > 0).all()
     assert not rev_df.duplicated(subset=["season", "league", "club"]).any()
@@ -201,7 +203,7 @@ def test_revenue_efficiency_cross_league_and_laliga_supplement(
     re_base = revenue_efficiency(tables_df, rev_df, seasons=["2024-25"])
     assert not re_base.empty
     assert re_base.iloc[0]["league"] == "La Liga"
-    assert set(re_base["league"].unique()) == set(LEAGUE_ORDER)
+    assert set(re_base["league"].unique()) == set(REVENUE_LEAGUES)
 
     re_plus = revenue_efficiency(tables_df, rev_df, laliga_fin_df=laliga_fin_df, seasons=["2024-25"])
     # Supplementing with laliga_finances should add more La Liga clubs without duplicating Deloitte clubs

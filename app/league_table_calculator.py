@@ -1,6 +1,6 @@
 import pandas as pd
 import streamlit as st
-from utils import PROCESSED, data_gap, load, page_header, table_height
+from utils import PROCESSED, calendar_season_note, data_gap, load, page_header, table_height, sort_leagues
 
 from soccer_story import mini_table as mt
 
@@ -14,11 +14,12 @@ if not (PROCESSED / "matches.csv").exists():
 matches = load("matches.csv")
 
 c1, c2 = st.columns([1, 2])
-leagues = sorted(matches.league.unique(), key=lambda x: (x != "La Liga", x))
+leagues = sort_leagues(matches.league.unique())
 league = c1.selectbox("League", leagues, key="ltc_league")
 seasons_all = sorted(matches[matches.league == league].season.unique())  # oldest -> newest
 mode = c2.radio("Seasons", ["Single season", "Season range", "Pick several seasons"], horizontal=True, key="ltc_mode",
                 help="A range or a pick of several seasons builds ONE combined table over all of them.")
+calendar_season_note(league)
 if mode == "Single season":
     season = st.selectbox("Season", seasons_all[::-1], key="ltc_season")
     seasons = [season]

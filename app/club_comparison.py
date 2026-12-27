@@ -6,6 +6,7 @@ import plotly.express as px
 import streamlit as st
 from utils import (
     PROCESSED,
+    calendar_season_note,
     data_gap,
     eur_m,
     get_qp,
@@ -18,11 +19,11 @@ from utils import (
 )
 
 from soccer_story import club as club_mod
-from soccer_story import head_to_head as h2h
+from soccer_story.european_h2h import combined_h2h_matches, h2h_summary_by_competition
 
 page_header(
     "⚖️ Club Comparison",
-    "Compare any two clubs across the top-5 European leagues: form, titles, UCL status, revenue, TV rights, transfer spend, and head-to-head history.",
+    "Compare any two clubs across the covered leagues: form, titles, UCL status, revenue, TV rights, transfer spend, and head-to-head history.",
 )
 
 matches = load("matches.csv")
@@ -34,6 +35,8 @@ ucl_standings = load("ucl_2026_27_standings.csv")
 ucl_prize = load("ucl_prize_money.csv")
 crests = load_json("club_crests.json")
 europe_rev = load("club_revenues_europe.csv") if (PROCESSED / "club_revenues_europe.csv").exists() else pd.DataFrame()
+european = load("european_matches.csv") if (PROCESSED / "european_matches.csv").exists() else pd.DataFrame()
+cups = load("domestic_cup_h2h.csv") if (PROCESSED / "domestic_cup_h2h.csv").exists() else pd.DataFrame()
 
 leagues = sort_leagues(matches["league"].dropna().unique().tolist())
 latest_season = sorted(matches["season"].dropna().unique().tolist())[-1]
@@ -71,7 +74,7 @@ with col_a:
     opts_a = all_a if (qp_club_a and qp_club_a in all_a and qp_club_a not in cur_a) else cur_a
     if "cmp_club_a" in st.session_state and st.session_state["cmp_club_a"] not in opts_a:
         del st.session_state["cmp_club_a"]
-    pref_a = ([qp_club_a] if qp_club_a else []) + ["Valencia", "Arsenal", "Inter", "Bayern Munich", "Paris SG"]
+    pref_a = ([qp_club_a] if qp_club_a else []) + ["Valencia", "Arsenal", "Inter", "Bayern Munich", "Paris SG", "Benfica", "Ajax", "Galatasaray", "Flamengo"]
     club_a = a2.selectbox("Club A", opts_a, index=_pick_club_index(opts_a, pref_a), key="cmp_club_a")
 
 with col_b:
@@ -83,10 +86,11 @@ with col_b:
     opts_b = all_b if (qp_club_b and qp_club_b in all_b and qp_club_b not in cur_b) else cur_b
     if "cmp_club_b" in st.session_state and st.session_state["cmp_club_b"] not in opts_b:
         del st.session_state["cmp_club_b"]
-    pref_b = ([qp_club_b] if qp_club_b else []) + ["Real Madrid", "Barcelona", "Liverpool", "Juventus", "Dortmund", "Marseille"]
+    pref_b = ([qp_club_b] if qp_club_b else []) + ["Real Madrid", "Barcelona", "Liverpool", "Juventus", "Dortmund", "Marseille", "Porto", "PSV Eindhoven", "Fenerbahçe", "Palmeiras"]
     club_b = b2.selectbox("Club B", opts_b, index=_pick_club_index(opts_b, pref_b), key="cmp_club_b")
 
 set_qp(league_a=league_a, club_a=club_a, league_b=league_b, club_b=club_b)
+calendar_season_note({league_a, league_b})
 
 
 @st.cache_data
@@ -346,33 +350,54 @@ else:
     data_gap("No Transfermarkt spending records found for either selected club.")
 
 # ---------- Direct Head-to-Head Snapshot ----------
-st.subheader("Direct Head-to-Head snapshot")
-if league_a == league_b and club_a != club_b:
-    fx = h2h.fixture(matches, league_a, club_a, club_b)
-    if fx.empty:
-        st.info(f"No league meetings found between {club_a} and {club_b} in {league_a}.")
-    else:
-        rec = h2h.record(fx, club_a, club_b)
-        a_goals = int(fx.loc[fx["home"] == club_a, "home_goals"].sum() + fx.loc[fx["away"] == club_a, "away_goals"].sum())
-        b_goals = int(fx.loc[fx["home"] == club_b, "home_goals"].sum() + fx.loc[fx["away"] == club_b, "away_goals"].sum())
-        h1, h2, h3, h4 = st.columns(4)
-        h1.metric("League meetings", f"{rec['meetings']:,}")
-        h2.metric(f"{club_a} wins", f"{rec[club_a]['wins']:,}", f"{a_goals:,} goals")
-        h3.metric("Draws", f"{rec['draws']:,}")
-        h4.metric(f"{club_b} wins", f"{rec[club_b]['wins']:,}", f"{b_goals:,} goals")
+EUROPEAN_COVERAGE_NOTE = (
+    "Includes domestic league meetings, domestic cup meetings (Copa del Rey, FA Cup, EFL Cup, Coppa Italia, "
+    "DFB-Pokal, Coupe de France, Taça de Portugal, KNVB Beker, Copa do Brasil; ESPN coverage) plus UEFA competitions: "
+    "Champions League / European Cup 1955–2027, "
+    "Europa League / UEFA Cup 1971–2027 (excluding the Inter-Cities Fairs Cup), and Conference League 2021–2027. "
+    "A tie decided on penalties keeps its recorded score, so it counts as a draw on the scoreline."
+)
 
-        last5 = h2h.last_n(fx, n=5).copy()
-        last5["Date"] = pd.to_datetime(last5["date"]).dt.strftime("%Y-%m-%d")
-        last5["Score"] = last5["home_goals"].astype(int).astype(str) + " – " + last5["away_goals"].astype(int).astype(str)
-        last5_disp = last5[["Date", "season", "home", "Score", "away"]].rename(
-            columns={"season": "Season", "home": "Home", "away": "Away"}
-        )
-        st.caption("Last 5 league meetings")
-        st.dataframe(last5_disp, hide_index=True, use_container_width=True, height=table_height(len(last5_disp)))
-elif club_a == club_b and league_a == league_b:
+if club_a == club_b:
     st.info("Select two different clubs to view their Head-to-Head record.")
 else:
-    st.info(
-        f"{club_a} ({league_a}) and {club_b} ({league_b}) play in different domestic leagues, "
-        "so they have no domestic league head-to-head meetings in matches.csv."
-    )
+    meetings = combined_h2h_matches(matches, european, club_a, club_b, cup_matches_df=cups)
+    if meetings.empty:
+        if league_a == league_b:
+            st.info(f"No league, domestic cup or UEFA competition meetings found between {club_a} and {club_b}.")
+        else:
+            st.info(
+                f"{club_a} ({league_a}) and {club_b} ({league_b}) have no recorded meetings "
+                "in the domestic leagues, domestic cups or in the UEFA Champions League, Europa League, or Conference League."
+            )
+    else:
+        summary = h2h_summary_by_competition(meetings, club_a, club_b)
+        total = summary.iloc[-1]
+        h1, h2, h3, h4 = st.columns(4)
+        h1.metric("Meetings", f"{int(total['meetings']):,}")
+        h2.metric(f"{club_a} wins", f"{int(total['club_a_wins']):,}", f"{int(total['club_a_goals']):,} goals", delta_color="off")
+        h3.metric("Draws", f"{int(total['draws']):,}")
+        h4.metric(f"{club_b} wins", f"{int(total['club_b_wins']):,}", f"{int(total['club_b_goals']):,} goals", delta_color="off")
+
+        st.markdown("**Breakdown by Competition**")
+        summ_disp = summary.rename(columns={
+            "competition": "Competition",
+            "meetings": "Meetings",
+            "club_a_wins": f"{club_a} wins",
+            "draws": "Draws",
+            "club_b_wins": f"{club_b} wins",
+            "club_a_goals": f"{club_a} goals",
+            "club_b_goals": f"{club_b} goals",
+        })
+        st.dataframe(summ_disp, hide_index=True, use_container_width=True, height=table_height(len(summ_disp)))
+
+        last5 = meetings.head(5).copy()
+        last5["Date"] = pd.to_datetime(last5["date"]).dt.strftime("%Y-%m-%d")
+        last5["Score"] = last5["home_goals"].astype(int).astype(str) + " – " + last5["away_goals"].astype(int).astype(str)
+        last5["Round"] = last5["round"].fillna("").astype(str).replace("", "–")
+        last5_disp = last5[["Date", "season", "competition", "Round", "home", "Score", "away"]].rename(
+            columns={"season": "Season", "competition": "Competition", "home": "Home", "away": "Away"}
+        )
+        st.caption("Last 5 meetings, most recent first" if len(meetings) > 5 else "All meetings, most recent first")
+        st.dataframe(last5_disp, hide_index=True, use_container_width=True, height=table_height(len(last5_disp)))
+    st.caption(EUROPEAN_COVERAGE_NOTE)

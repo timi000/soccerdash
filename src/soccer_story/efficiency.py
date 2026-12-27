@@ -6,16 +6,10 @@ from typing import Sequence
 import numpy as np
 import pandas as pd
 
-from soccer_story.club_names import TRANSFER_COMPETITION_TO_LEAGUE, build_team_matcher
+from soccer_story.club_names import LEAGUE_ORDER, TRANSFER_COMPETITION_TO_LEAGUE, build_team_matcher
 
-# La Liga always first
-LEAGUE_ORDER: list[str] = [
-    "La Liga",
-    "Premier League",
-    "Serie A",
-    "Bundesliga",
-    "Ligue 1",
-]
+# Revenue data (Deloitte Football Money League) is only built for the top-5 leagues.
+REVENUE_LEAGUES: list[str] = LEAGUE_ORDER[:5]
 _LEAGUE_RANK: dict[str, int] = {lg: idx for idx, lg in enumerate(LEAGUE_ORDER)}
 
 
@@ -36,7 +30,7 @@ def transfer_efficiency(
     leagues: Sequence[str] | None = None,
     seasons: Sequence[str] | None = None,
 ) -> pd.DataFrame:
-    """Compute points per EUR million of gross and net transfer spend across top-5 leagues.
+    """Compute points per EUR million of gross and net transfer spend across all covered leagues.
 
     Parameters
     ----------

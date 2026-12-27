@@ -4,7 +4,7 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-from utils import load, page_header, table_height
+from utils import calendar_season_note, load, page_header, table_height, sort_leagues
 
 from soccer_story import transfer_impact as ti
 
@@ -26,7 +26,7 @@ c1, c2, c3, c4 = st.columns([1.4, 1.3, 1.3, 1.0])
 include_in_progress = c4.checkbox("Include 2026-27", value=False, key="ti_in_prog")
 joined_all, match_stats = _cached_joined(completed_only=not include_in_progress)
 
-all_leagues = sorted(joined_all["league"].unique().tolist(), key=lambda x: (x != "La Liga", x))
+all_leagues = sort_leagues(joined_all["league"].unique().tolist())
 sel_leagues = c1.multiselect("Leagues", all_leagues, default=all_leagues, key="ti_leagues")
 
 min_yr, max_yr = int(joined_all["season_year"].min()), int(joined_all["season_year"].max())
@@ -54,8 +54,9 @@ if df.empty:
 st.caption(
     f"Matched **{match_stats['matched_rows']:,} / {match_stats['total_transfer_rows']:,}** "
     f"({match_stats['matched_rows'] / max(1, match_stats['total_transfer_rows']) * 100:.1f}%) "
-    f"top-5 league transfer club-seasons cleanly to league_tables.csv. Showing **{len(df):,}** club-seasons in current filter."
+    f"transfer club-seasons cleanly to league_tables.csv. Showing **{len(df):,}** club-seasons in current filter."
 )
+calendar_season_note(sel_leagues)
 
 reg = ti.regression_summary(df, x_col, "pts")
 reg_1y = ti.regression_summary(df, "spend_m", "pts")
@@ -86,6 +87,7 @@ with tab_scatter:
         x=x_col,
         y="pts",
         color="league",
+        category_orders={"league": all_leagues},
         symbol="is_champion",
         symbol_map={True: "star", False: "circle"},
         hover_data=["team", "season", "position", "spend_m", "net_spend_m", "rolling_3y_spend_m"],
@@ -184,7 +186,8 @@ with tab_horizon:
 
     # League-by-league R² comparison
     lg_rows = []
-    for lg, g in df.groupby("league"):
+    for lg in sort_leagues(df["league"].unique()):
+        g = df[df["league"] == lg]
         r1 = ti.regression_summary(g, "spend_m", "pts")
         r3 = ti.regression_summary(g, "rolling_3y_spend_m", "pts")
         lg_rows.append({

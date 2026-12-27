@@ -10,7 +10,9 @@ crests = load_json("club_crests.json")
 t["net_eur"] = t.income_eur - t.expenditure_eur
 t["net_spend_eur"] = t.expenditure_eur - t.income_eur  # paid minus received: positive = net spender
 t["season_label"] = t.season.astype(str) + "-" + (t.season + 1).astype(str).str[-2:]
-comps = sorted(t.competition.unique())
+from soccer_story.club_names import TRANSFER_COMPETITION_TO_LEAGUE, league_sort_key  # noqa: E402
+
+comps = sorted(t.competition.unique(), key=lambda c: league_sort_key(TRANSFER_COMPETITION_TO_LEAGUE.get(c, c)))
 c1, c2, c3 = st.columns([1, 2, 1.3])
 ALL = "All leagues"
 comp = c1.selectbox("League", [ALL] + comps, index=1 + (comps.index("LaLiga") if "LaLiga" in comps else 0), key="transfers_league")

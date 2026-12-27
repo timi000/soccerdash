@@ -1,7 +1,7 @@
 """This-season league table calculator: simulate remaining 2026-27 fixtures."""
 import pandas as pd
 import streamlit as st
-from utils import PROCESSED, data_gap, load, page_header, table_height
+from utils import PROCESSED, calendar_season_note, data_gap, load, page_header, table_height, sort_leagues
 
 from soccer_story import season_calculator as sc
 
@@ -11,7 +11,7 @@ page_header(
 )
 
 matches = load("matches.csv")
-leagues = sorted(matches["league"].dropna().unique().tolist(), key=lambda x: (x != "La Liga", x))
+leagues = sort_leagues(matches["league"].dropna().unique().tolist())
 
 c1, c2, c3 = st.columns([1.2, 1.0, 1.6])
 league = c1.selectbox(
@@ -47,6 +47,7 @@ k1.metric("Season", season, f"Data through {latest_date}")
 k2.metric("Played matches", f"{len(sub)}")
 k3.metric("Remaining unplayed pairings", f"{len(unplayed)}")
 k4.metric("Current leader", actual_table.iloc[0]["team"], f"{int(actual_table.iloc[0]['pts'])} pts")
+calendar_season_note(league)
 
 if unplayed.empty:
     st.info(f"All double-round-robin fixtures for {league} {season} are already in the dataset. Showing the final standings.")

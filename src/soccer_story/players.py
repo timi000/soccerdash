@@ -7,13 +7,7 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-LEAGUE_ORDER: list[str] = [
-    "La Liga",
-    "Premier League",
-    "Serie A",
-    "Bundesliga",
-    "Ligue 1",
-]
+from soccer_story.club_names import LEAGUE_ORDER
 _LEAGUE_RANK: dict[str, int] = {lg: i for i, lg in enumerate(LEAGUE_ORDER)}
 
 POSITION_ORDER: list[str] = ["FW", "MF", "DF", "GK"]

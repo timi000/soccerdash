@@ -48,7 +48,8 @@ def test_every_match_is_same_league_and_no_club_in_two_leagues():
     c = pd.concat([MATCHES[["home", "league"]].set_axis(["club", "league"], axis=1),
                    MATCHES[["away", "league"]].set_axis(["club", "league"], axis=1)]).drop_duplicates()
     assert c.groupby("club").league.nunique().max() == 1
-    assert set(MATCHES.league) == {"Premier League", "Ligue 1", "Serie A", "La Liga", "Bundesliga"}
+    assert set(MATCHES.league) == {"Premier League", "Ligue 1", "Serie A", "La Liga", "Bundesliga",
+                                   "Primeira Liga", "Eredivisie", "Süper Lig", "Brasileirão Série A"}
 
 
 def test_real_madrid_barcelona_adds_up():

@@ -1,12 +1,12 @@
 competition,country,season,date,round,home,away,home_goals,away_goals,status,source
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Arsenal,Sabah FK,,,scheduled,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Atlético Madrid,Fenerbahce,,,scheduled,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Atlético Madrid,Fenerbahçe,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Barcelona,Como,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Bayern Munich,Real Betis,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Club Brugge,Bodo/Glimt,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Dortmund,AEK Athens,,,scheduled,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Feyenoord Rotterdam,RB Leipzig,,,scheduled,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,LASK Linz,FC Porto,,,scheduled,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Feyenoord,RB Leipzig,,,scheduled,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,LASK Linz,Porto,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Liverpool,Lens,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Man City,Sporting CP,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Napoli,Viking FK,,,scheduled,espn:uefa.champions
@@ -18,7 +18,7 @@ UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Slavia Prague,Aston
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Slovan Bratislava,Inter,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-27,League Phase,Villarreal,Man United,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-20,League Phase,Como,Paris SG,,,scheduled,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2027-01-20,League Phase,Fenerbahce,Villarreal,,,scheduled,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2027-01-20,League Phase,Fenerbahçe,Villarreal,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-20,League Phase,Lens,Man City,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-20,League Phase,Man United,Bayern Munich,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-20,League Phase,RB Leipzig,Shakhtar Donetsk,,,scheduled,espn:uefa.champions
@@ -29,17 +29,17 @@ UEFA Champions League,Europe,2026-27,2027-01-20,League Phase,Viking FK,PSV Eindh
 UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,AEK Athens,Roma,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Aston Villa,Dortmund,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Bodo/Glimt,Atlético Madrid,,,scheduled,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,FC Porto,Slavia Prague,,,scheduled,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Galatasaray,Feyenoord Rotterdam,,,scheduled,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Porto,Slavia Prague,,,scheduled,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Galatasaray,Feyenoord,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Inter,Liverpool,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Lille,Slovan Bratislava,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Real Madrid,LASK Linz,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2027-01-19,League Phase,Stuttgart,Club Brugge,,,scheduled,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,Arsenal,Real Madrid,2,4,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,Dortmund,Inter,2,1,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,LASK Linz,Fenerbahce,2,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,LASK Linz,Fenerbahçe,2,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,Lens,Bodo/Glimt,4,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,Liverpool,FC Porto,1,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,Liverpool,Porto,1,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,PSV Eindhoven,Atlético Madrid,1,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,Real Betis,Como,0,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-09,League Phase,Slovan Bratislava,Shakhtar Donetsk,0,3,completed,espn:uefa.champions
@@ -51,7 +51,7 @@ UEFA Champions League,Europe,2026-27,2026-12-08,League Phase,Bayern Munich,Slavi
 UEFA Champions League,Europe,2026-27,2026-12-08,League Phase,Man United,RB Leipzig,1,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-08,League Phase,Napoli,Club Brugge,2,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-08,League Phase,Roma,Sporting CP,0,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-12-08,League Phase,Viking FK,Feyenoord Rotterdam,3,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-12-08,League Phase,Viking FK,Feyenoord,3,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-12-08,League Phase,Villarreal,Sabah FK,4,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Atlético Madrid,Viking FK,2,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Club Brugge,Liverpool,0,3,completed,espn:uefa.champions
@@ -59,13 +59,13 @@ UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Inter,Stuttgart,2,0
 UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Lille,Bayern Munich,2,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Paris SG,Roma,2,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Sabah FK,Barcelona,1,4,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Shakhtar Donetsk,Fenerbahce,0,1,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Shakhtar Donetsk,Fenerbahçe,0,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Slavia Prague,Villarreal,0,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-25,League Phase,Sporting CP,Man United,2,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Arsenal,Dortmund,1,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Bodo/Glimt,LASK Linz,1,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Como,AEK Athens,1,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Feyenoord Rotterdam,FC Porto,0,1,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Feyenoord,Porto,0,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Galatasaray,Aston Villa,1,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Man City,Napoli,2,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,RB Leipzig,Lens,3,1,completed,espn:uefa.champions
@@ -73,8 +73,8 @@ UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Real Madrid,PSV Ein
 UEFA Champions League,Europe,2026-27,2026-11-24,League Phase,Slovan Bratislava,Real Betis,0,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,AEK Athens,Real Madrid,2,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,Dortmund,Real Betis,2,1,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,FC Porto,Napoli,4,1,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,Fenerbahce,Liverpool,3,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,Porto,Napoli,4,1,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,Fenerbahçe,Liverpool,3,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,Lens,Como,1,9,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,PSV Eindhoven,Club Brugge,1,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,RB Leipzig,Man City,2,3,completed,espn:uefa.champions
@@ -83,7 +83,7 @@ UEFA Champions League,Europe,2026-27,2026-11-04,League Phase,Viking FK,Sabah FK,
 UEFA Champions League,Europe,2026-27,2026-11-03,League Phase,Atlético Madrid,Bayern Munich,0,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-03,League Phase,Barcelona,Aston Villa,3,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-03,League Phase,Bodo/Glimt,Lille,0,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-11-03,League Phase,Feyenoord Rotterdam,Inter,0,3,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-11-03,League Phase,Feyenoord,Inter,0,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-03,League Phase,Galatasaray,Stuttgart,2,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-03,League Phase,LASK Linz,Slovan Bratislava,4,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-11-03,League Phase,Man United,Roma,3,2,completed,espn:uefa.champions
@@ -95,11 +95,11 @@ UEFA Champions League,Europe,2026-27,2026-10-21,League Phase,Club Brugge,Lens,3,
 UEFA Champions League,Europe,2026-27,2026-10-21,League Phase,Como,Man United,4,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-21,League Phase,Inter,Shakhtar Donetsk,1,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-21,League Phase,Lille,Galatasaray,2,4,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-10-21,League Phase,Real Betis,Feyenoord Rotterdam,1,0,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-10-21,League Phase,Real Betis,Feyenoord,1,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-21,League Phase,Real Madrid,RB Leipzig,4,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-21,League Phase,Sporting CP,LASK Linz,2,3,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,FC Porto,PSV Eindhoven,0,1,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Fenerbahce,Slavia Prague,2,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Porto,PSV Eindhoven,0,1,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Fenerbahçe,Slavia Prague,2,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Liverpool,Villarreal,4,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Man City,AEK Athens,5,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Napoli,Bodo/Glimt,4,3,completed,espn:uefa.champions
@@ -107,12 +107,12 @@ UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Paris SG,Barcelona,
 UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Roma,Slovan Bratislava,4,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Sabah FK,Dortmund,1,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-20,League Phase,Stuttgart,Atlético Madrid,1,1,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Aston Villa,Fenerbahce,6,0,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Aston Villa,Fenerbahçe,6,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Bodo/Glimt,Dortmund,1,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Feyenoord Rotterdam,Como,3,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Feyenoord,Como,3,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,LASK Linz,Liverpool,3,6,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Man City,Paris SG,2,4,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Real Betis,FC Porto,3,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Real Betis,Porto,3,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Roma,Real Madrid,3,4,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Shakhtar Donetsk,AEK Athens,3,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-10-14,League Phase,Slovan Bratislava,Stuttgart,0,3,completed,espn:uefa.champions
@@ -127,11 +127,11 @@ UEFA Champions League,Europe,2026-27,2026-10-13,League Phase,Viking FK,Bayern Mu
 UEFA Champions League,Europe,2026-27,2026-10-13,League Phase,Villarreal,Napoli,3,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-10,League Phase,Bayern Munich,Bodo/Glimt,5,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-10,League Phase,Como,RB Leipzig,4,1,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-09-10,League Phase,Fenerbahce,Roma,1,1,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-09-10,League Phase,Fenerbahçe,Roma,1,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-10,League Phase,Man United,Sabah FK,4,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-10,League Phase,PSV Eindhoven,Shakhtar Donetsk,1,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-10,League Phase,Slavia Prague,Lens,2,3,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-09-09,League Phase,Barcelona,Feyenoord Rotterdam,5,1,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-09-09,League Phase,Barcelona,Feyenoord,5,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-09,League Phase,Liverpool,Atlético Madrid,2,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-09,League Phase,Napoli,Arsenal,0,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-09,League Phase,Paris SG,Slovan Bratislava,6,1,completed,espn:uefa.champions
@@ -140,7 +140,7 @@ UEFA Champions League,Europe,2026-27,2026-09-09,League Phase,Stuttgart,Viking FK
 UEFA Champions League,Europe,2026-27,2026-09-08,League Phase,AEK Athens,LASK Linz,1,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-08,League Phase,Club Brugge,Aston Villa,2,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-08,League Phase,Dortmund,Villarreal,3,2,completed,espn:uefa.champions
-UEFA Champions League,Europe,2026-27,2026-09-08,League Phase,FC Porto,Man City,0,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2026-27,2026-09-08,League Phase,Porto,Man City,0,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-08,League Phase,Lille,Real Betis,2,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2026-27,2026-09-08,League Phase,Real Madrid,Inter,2,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2026-05-30,Final,Paris SG,Arsenal,1,1,completed,espn:uefa.champions
@@ -188,7 +188,7 @@ UEFA Champions League,Europe,2025-26,2026-02-17,Knockout Round Playoffs,Benfica,
 UEFA Champions League,Europe,2025-26,2026-02-17,Knockout Round Playoffs,Dortmund,Atalanta,2,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2026-02-17,Knockout Round Playoffs,Galatasaray,Juventus,5,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2026-02-17,Knockout Round Playoffs,Monaco,Paris SG,2,3,completed,espn:uefa.champions
-UEFA Champions League,Europe,2025-26,2026-01-28,League Phase,Ajax Amsterdam,Olympiacos,1,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2025-26,2026-01-28,League Phase,Ajax,Olympiacos,1,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2026-01-28,League Phase,Arsenal,Kairat Almaty,3,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2026-01-28,League Phase,Athletic Club,Sporting CP,2,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2026-01-28,League Phase,Atlético Madrid,Bodo/Glimt,1,2,completed,espn:uefa.champions
@@ -223,12 +223,12 @@ UEFA Champions League,Europe,2025-26,2026-01-20,League Phase,Olympiacos,Leverkus
 UEFA Champions League,Europe,2025-26,2026-01-20,League Phase,Real Madrid,Monaco,6,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2026-01-20,League Phase,Sporting CP,Paris SG,2,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2026-01-20,League Phase,Tottenham,Dortmund,2,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2025-26,2026-01-20,League Phase,Villarreal,Ajax Amsterdam,1,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2025-26,2026-01-20,League Phase,Villarreal,Ajax,1,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,Athletic Club,Paris SG,0,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,Benfica,Napoli,2,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,Club Brugge,Arsenal,0,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,Dortmund,Bodo/Glimt,2,2,completed,espn:uefa.champions
-UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,FK Qarabag,Ajax Amsterdam,2,4,completed,espn:uefa.champions
+UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,FK Qarabag,Ajax,2,4,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,Juventus,Pafos,2,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,Leverkusen,Newcastle,2,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-12-10,League Phase,Real Madrid,Man City,1,2,completed,espn:uefa.champions
@@ -251,7 +251,7 @@ UEFA Champions League,Europe,2025-26,2025-11-26,League Phase,Olympiacos,Real Mad
 UEFA Champions League,Europe,2025-26,2025-11-26,League Phase,Pafos,Monaco,2,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-26,League Phase,Paris SG,Tottenham,5,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-26,League Phase,Sporting CP,Club Brugge,3,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Ajax Amsterdam,Benfica,0,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Ajax,Benfica,0,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Bodo/Glimt,Juventus,2,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Chelsea,Barcelona,3,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Dortmund,Villarreal,4,0,completed,espn:uefa.champions
@@ -260,7 +260,7 @@ UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Man City,Leverkusen
 UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Marseille,Newcastle,2,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Napoli,FK Qarabag,2,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-25,League Phase,Slavia Prague,Athletic Club,0,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2025-26,2025-11-05,League Phase,Ajax Amsterdam,Galatasaray,0,3,completed,espn:uefa.champions
+UEFA Champions League,Europe,2025-26,2025-11-05,League Phase,Ajax,Galatasaray,0,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-05,League Phase,Benfica,Leverkusen,0,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-05,League Phase,Club Brugge,Barcelona,3,3,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-11-05,League Phase,FK Qarabag,Chelsea,2,2,completed,espn:uefa.champions
@@ -281,7 +281,7 @@ UEFA Champions League,Europe,2025-26,2025-11-04,League Phase,Tottenham,F.C. Køb
 UEFA Champions League,Europe,2025-26,2025-10-22,League Phase,Atalanta,Slavia Prague,0,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-10-22,League Phase,Athletic Club,FK Qarabag,3,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-10-22,League Phase,Bayern Munich,Club Brugge,4,0,completed,espn:uefa.champions
-UEFA Champions League,Europe,2025-26,2025-10-22,League Phase,Chelsea,Ajax Amsterdam,5,1,completed,espn:uefa.champions
+UEFA Champions League,Europe,2025-26,2025-10-22,League Phase,Chelsea,Ajax,5,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-10-22,League Phase,Ein Frankfurt,Liverpool,1,5,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-10-22,League Phase,Galatasaray,Bodo/Glimt,3,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-10-22,League Phase,Monaco,Tottenham,0,0,completed,espn:uefa.champions
@@ -312,7 +312,7 @@ UEFA Champions League,Europe,2025-26,2025-09-30,League Phase,Chelsea,Benfica,1,0
 UEFA Champions League,Europe,2025-26,2025-09-30,League Phase,Galatasaray,Liverpool,1,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-30,League Phase,Inter,Slavia Prague,3,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-30,League Phase,Kairat Almaty,Real Madrid,0,5,completed,espn:uefa.champions
-UEFA Champions League,Europe,2025-26,2025-09-30,League Phase,Marseille,Ajax Amsterdam,4,0,completed,espn:uefa.champions
+UEFA Champions League,Europe,2025-26,2025-09-30,League Phase,Marseille,Ajax,4,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-30,League Phase,Pafos,Bayern Munich,1,5,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-18,League Phase,Club Brugge,Monaco,4,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-18,League Phase,Ein Frankfurt,Galatasaray,5,1,completed,espn:uefa.champions
@@ -320,7 +320,7 @@ UEFA Champions League,Europe,2025-26,2025-09-18,League Phase,F.C. København,Lev
 UEFA Champions League,Europe,2025-26,2025-09-18,League Phase,Man City,Napoli,2,0,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-18,League Phase,Newcastle,Barcelona,1,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-18,League Phase,Sporting CP,Kairat Almaty,4,1,completed,espn:uefa.champions
-UEFA Champions League,Europe,2025-26,2025-09-17,League Phase,Ajax Amsterdam,Inter,0,2,completed,espn:uefa.champions
+UEFA Champions League,Europe,2025-26,2025-09-17,League Phase,Ajax,Inter,0,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-17,League Phase,Bayern Munich,Chelsea,3,1,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-17,League Phase,Liverpool,Atlético Madrid,3,2,completed,espn:uefa.champions
 UEFA Champions League,Europe,2025-26,2025-09-17,League Phase,Olympiacos,Pafos,0,0,completed,espn:uefa.champions
@@ -1025,32 +1025,16 @@ DFB-Pokal,Germany,2025-26,2025-08-15,First Round,1. FC Saarbrucken,1. FC Magdebu
 DFB-Pokal,Germany,2025-26,2025-08-15,First Round,Bielefeld,Werder Bremen,1,0,completed,espn:ger.dfb_pokal
 DFB-Pokal,Germany,2025-26,2025-08-15,First Round,FC Gütersloh 2000,Union Berlin,0,5,completed,espn:ger.dfb_pokal
 DFB-Pokal,Germany,2025-26,2025-08-15,First Round,SG Sonnenhof Großaspch,Leverkusen,0,4,completed,espn:ger.dfb_pokal
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Anglet Genets,Annecy,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Bayonne,Nice,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Brest,Rennes,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Concarneau,Paris SG,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,ES Thaon,Marseille,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,FC Chambly,Monaco,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Lens,Auxerre,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Les Ulis,Lorient,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Lille,Troyes,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Nimes,Montpellier,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Racing Besancon,St Etienne,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Reims,Versailles 78,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Saint-Pryvé Saint Hilaire,Sochaux,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,Strasbourg,Le Havre,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,TBD Home,Le Mans,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2027-01-09,Round of 32,US Marseille Endoume,Lyon,,,scheduled,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,Bressuire,Anglet Genets,2,3,completed,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,Bressuire,Anglet Genets,,,scheduled,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Castanet,Marseille,0,5,completed,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,FC Fleury 91,Concarneau,1,2,completed,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,Lens,Reipertswiller,2,0,completed,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,FC Fleury 91,Concarneau,,,scheduled,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,Lens,Reipertswiller,,,scheduled,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Lyon,Nancy,2,2,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Paris FC,Sochaux,2,3,completed,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,Pays de Saint-Omer,Racing Besancon,1,3,completed,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,Pays de Saint-Omer,Racing Besancon,,,scheduled,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Riviera,Monaco,0,6,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Sablé FC,Rennes,0,6,completed,espn:fra.coupe_de_france
-Coupe de France,France,2026-27,2026-12-20,Round of 64,US Marseille Endoume,Bourg-Peronnas,1,0,completed,espn:fra.coupe_de_france
+Coupe de France,France,2026-27,2026-12-20,Round of 64,US Marseille Endoume,Bourg-Peronnas,,,scheduled,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-20,Round of 64,Valenciennes,Lille,1,3,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-19,Round of 64,Chateaubriant,Brest,0,1,completed,espn:fra.coupe_de_france
 Coupe de France,France,2026-27,2026-12-19,Round of 64,ES Thaon,US Quevilly,2,1,completed,espn:fra.coupe_de_france

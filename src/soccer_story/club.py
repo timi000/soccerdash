@@ -84,9 +84,13 @@ def historical_win_points(league: str, season: str) -> int:
     if league == "Ligue 1":
         # France trialed 3 pts/win in 1988-89 only, then adopted it permanently in 1994-95
         return 3 if (start_year >= 1994 or start_year == 1988) else 2
-    if league in ("La Liga", "Bundesliga"):
+    if league in ("La Liga", "Bundesliga", "Eredivisie", "Primeira Liga"):
         return 3 if start_year >= 1995 else 2
     return 3
+
+
+# Seasons abandoned without an official champion.
+NO_CHAMPION_SEASONS = {("Eredivisie", "2019-20")}
 
 
 def historical_league_winners(
@@ -112,7 +116,10 @@ def historical_league_winners(
             continue
         wp = historical_win_points(league, str(season))
         start_year = int(str(season).split("-")[0])
+        if (league, str(season)) in NO_CHAMPION_SEASONS:
+            continue
         stats = {t: [0, 0, 0, 0, 0] for t in teams}  # pts, gd, gf, ga, played
+        wins = {t: 0 for t in teams}
         for r in g.itertuples(index=False):
             hg, ag = int(r.home_goals), int(r.away_goals)
             h, a = r.home, r.away
@@ -124,8 +131,10 @@ def historical_league_winners(
             stats[a][4] += 1
             if hg > ag:
                 stats[h][0] += wp
+                wins[h] += 1
             elif ag > hg:
                 stats[a][0] += wp
+                wins[a] += 1
             else:
                 stats[h][0] += 1
                 stats[a][0] += 1
@@ -145,13 +154,15 @@ def historical_league_winners(
             if use_gavg:
                 gavg = gf / ga if ga > 0 else float("inf")
                 return (pts, gavg, gf)
+            if league == "Brasileirão Série A":
+                return (pts, wins[t], gd, gf)
             return (pts, gd, gf)
 
         ordered = sorted(teams, key=_tie_key, reverse=True)
         top_pts = stats[ordered[0]][0]
         tied = [t for t in ordered if stats[t][0] == top_pts]
         champion = ordered[0]
-        if len(tied) > 1 and (league == "La Liga" or (league == "Serie A" and start_year >= 2005)):
+        if len(tied) > 1 and (league in ("La Liga", "Primeira Liga", "Süper Lig") or (league == "Serie A" and start_year >= 2005)):
             tset = set(tied)
             msub = g[g["home"].isin(tset) & g["away"].isin(tset)]
             mstats = {t: [0, 0, 0] for t in tied}  # h2h_pts, h2h_gd, h2h_gf
@@ -206,6 +217,9 @@ def league_titles(
         return winners.loc[winners["champion"] == club, "season"].sort_values().tolist()
 
     sub = league_tables[league_tables["league"] == league]
+    void = {s for lg, s in NO_CHAMPION_SEASONS if lg == league}
+    if void:
+        sub = sub[~sub["season"].isin(void)]
     if sub.empty:
         return []
     if completed_only:
@@ -305,7 +319,8 @@ def club_revenue_history(
         fin_df = laliga_finances.loc[mask].sort_values("season", ascending=False).reset_index(drop=True)
 
     tv_df = pd.DataFrame()
-    if not tv_rights.empty:
+    # Eredivisie TV figures repeat the same league total every season and look like placeholders.
+    if not tv_rights.empty and league != "Eredivisie":
         sub_tv = tv_rights[tv_rights["league"] == league]
         if not sub_tv.empty:
             mask_tv = sub_tv["club"].map(lambda c: matcher(c) == club)
@@ -326,7 +341,11 @@ def club_transfer_history(
     if sub.empty:
         return pd.DataFrame()
     matcher = build_team_matcher(league_teams)
-    mask = sub["club"].map(lambda c: matcher(c) == club)
+    mapped = sub["club"].map(matcher)
+    if league == "Primeira Liga" and "Estrela" in set(league_teams):
+        # Transfermarkt files CF Estrela da Amadora (2023-24 on) under the old Est Amadora name.
+        mapped = mapped.mask((mapped == "Est Amadora") & (sub["season"] >= 2023), "Estrela")
+    mask = mapped == club
     df = sub.loc[mask].copy()
     if df.empty:
         return pd.DataFrame()

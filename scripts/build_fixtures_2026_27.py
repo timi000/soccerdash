@@ -27,6 +27,10 @@ FEEDS: list[tuple[str, str, int]] = [
     ("Ligue 1", "https://fixturedownload.com/feed/json/ligue-1-2026", 306),
     ("Premier League", "https://fixturedownload.com/feed/json/epl-2026", 380),
     ("Serie A", "https://fixturedownload.com/feed/json/serie-a-2026", 380),
+    ("Primeira Liga", "https://fixturedownload.com/feed/json/primeira-liga-2026", 306),
+    ("Eredivisie", "https://fixturedownload.com/feed/json/eredivisie-2026", 306),
+    ("Süper Lig", "https://fixturedownload.com/feed/json/super-lig-2026", 306),
+    # Brasileirão Série A has no fixturedownload.com feed; pages fall back gracefully.
 ]
 
 # Explicit per-league overrides only where club_names.build_team_matcher needs help
@@ -115,7 +119,8 @@ def build() -> pd.DataFrame:
             else:
                 seen.add(pair)
     # Sort with La Liga first, then league, matchday, date, home_team
-    df["_lg_key"] = df["league"].map(lambda x: (0 if x == "La Liga" else 1, x))
+    rank = {lg: i for i, (lg, _, _) in enumerate(FEEDS)}
+    df["_lg_key"] = df["league"].map(lambda x: (0 if x == "La Liga" else (2 if rank[x] > 4 else 1), rank[x] if rank[x] > 4 else 0, x))
     df = df.sort_values(["_lg_key", "matchday", "date", "home_team"]).drop(columns=["_lg_key"]).reset_index(drop=True)
     df.to_csv(OUT_PATH, index=False)
     return df

@@ -54,12 +54,15 @@ def test_real_data_consistency():
     assert c.home_goals.sum() == MATCHES.home_goals.sum() and c.away_goals.sum() == MATCHES.away_goals.sum()
     r = ha.rates(c)
     assert r.home_win_pct.between(0, 100).all() and r.goals_pg.between(0.5, 6).all()
-    assert set(c.league) == {"Premier League", "Ligue 1", "Serie A", "La Liga", "Bundesliga"}
+    assert set(c.league) == {"Premier League", "Ligue 1", "Serie A", "La Liga", "Bundesliga",
+                             "Primeira Liga", "Eredivisie", "Süper Lig", "Brasileirão Série A"}
     # football has a home edge in every league taken as a whole
     whole = ha.pooled(c)
     assert (whole.home_ppg > whole.away_ppg).all()
-    # the running 2026-27 season is flagged
-    assert c[c.season == "2026-27"].in_progress.all()
+    # the running 2026-27 season is flagged; Brazil's 2026 calendar season is already complete
+    cur = c[c.season == "2026-27"]
+    assert cur[cur.league != "Brasileirão Série A"].in_progress.all()
+    assert not cur[cur.league == "Brasileirão Série A"].in_progress.any()
 
 
 def test_page_runs_and_filters():

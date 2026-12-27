@@ -1,7 +1,8 @@
 """Build data/processed/player_stats.csv from ESPN's public soccer APIs.
 
-Fetches verified 2026-27 and 2025-26 player statistics across Europe's Top 5 leagues
-(La Liga, Premier League, Serie A, Bundesliga, Ligue 1):
+Fetches verified 2026-27 and 2025-26 player statistics across nine leagues
+(La Liga, Premier League, Serie A, Bundesliga, Ligue 1, Primeira Liga, Eredivisie,
+Süper Lig, Brasileirão Série A). Brazil's calendar-year 2026 season is stored as 2026-27:
   - Roster & active players per club via site.api.espn.com
   - Full season player statistics (minutes, appearances, starts, goals, assists,
     non-penalty goals, shots, shots on target, key passes / shot assists, cards)
@@ -46,6 +47,10 @@ LEAGUES: list[tuple[str, str]] = [
     ("ita.1", "Serie A"),
     ("ger.1", "Bundesliga"),
     ("fra.1", "Ligue 1"),
+    ("por.1", "Primeira Liga"),
+    ("ned.1", "Eredivisie"),
+    ("tur.1", "Süper Lig"),
+    ("bra.1", "Brasileirão Série A"),
 ]
 
 # Season start years to pull (2026 -> 2026-27, 2025 -> 2025-26)
@@ -337,6 +342,14 @@ def _fetch_season_league(
     return rows
 
 
+def blank_untracked_key_passes(df: pd.DataFrame) -> pd.DataFrame:
+    """ESPN reports 0 shot assists for every player in some leagues (e.g. Süper Lig).
+    Treat an all-zero league-season as unavailable rather than as real zeros."""
+    totals = df.groupby(["season", "league"])["key_passes"].transform("sum")
+    df["key_passes"] = df["key_passes"].astype("Int64").mask(totals == 0)
+    return df
+
+
 def main() -> None:
     tables_df = pd.read_csv(PROCESSED / "league_tables.csv")
     matchers = _build_league_matchers(tables_df)
@@ -354,7 +367,7 @@ def main() -> None:
                 flush=True,
             )
 
-    df = pd.DataFrame(all_rows)
+    df = blank_untracked_key_passes(pd.DataFrame(all_rows))
     league_rank = {name: i for i, (_, name) in enumerate(LEAGUES)}
     df["_lg_rank"] = df["league"].map(league_rank)
     df = (

@@ -20,7 +20,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
 PROCESSED = ROOT / "data" / "processed"
-LEAGUE_ORDER = ["La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1"]
+LEAGUE_ORDER = ["La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1",
+                "Primeira Liga", "Eredivisie", "Süper Lig", "Brasileirão Série A"]
 CURRENT_SEASON = "2026-27"
 
 # key -> (label, argv after sys.executable, online?)

@@ -1,7 +1,7 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import data_gap, load, page_header, sort_leagues, table_height
+from utils import calendar_season_note, data_gap, load, page_header, sort_leagues, table_height
 
 page_header("📈 Performance after matchday", "Who has had the best start in history? Cumulative points after any matchday")
 
@@ -51,7 +51,9 @@ if teams:
 final = tables if all_leagues else tables[tables.league == league]
 final = final[["league", "season", "team", "position", "pts"]].rename(columns={"position": "final_pos", "pts": "final_pts"})
 d = d.merge(final, on=["league", "season", "team"], how="left")
-d.loc[d.season == current, ["final_pos", "final_pts"]] = None  # season still running
+cur_tbl = tables[tables.season == current].groupby("league").agg(n=("team", "nunique"), p=("matchday", "min"))
+finished = set(cur_tbl[cur_tbl.p >= 2 * (cur_tbl.n - 1)].index)
+d.loc[(d.season == current) & ~d.league.isin(finished), ["final_pos", "final_pts"]] = None  # season still running
 tie = [c for c in ["pts", "gd", "gf"] if c != scol]
 rank = d.sort_values([scol] + tie, ascending=[not best_high] + [False] * len(tie)).head(top_n).reset_index(drop=True)
 word = "Best" if (best_high or stat == "Points") else "Worst"
@@ -68,8 +70,9 @@ else:
     st.subheader(f"{word} starts by {unit}: all leagues" if all_leagues else f"{word} {league} starts by {unit}")
 if all_leagues:
     fig = px.bar(rank.iloc[::-1], x=scol, y="label", orientation="h", text=scol, color=rank.iloc[::-1].league,
+                 category_orders={"color": sort_leagues(rank.league.unique())},
                  labels={scol: f"{stat} after MD {md}", "label": "", "color": "League"})
-    st.caption(f"Leagues in this ranking: {', '.join(sorted(d.league.unique())) or 'none'}. Only teams that have played "
+    st.caption(f"Leagues in this ranking: {', '.join(sort_leagues(d.league.unique())) or 'none'}. Only teams that have played "
                f"at least {md} matches are included, so a league whose season is shorter, or still early, drops out.")
 else:
     fig = px.bar(rank.iloc[::-1], x=scol, y="label", orientation="h", text=scol,
@@ -83,6 +86,7 @@ st.dataframe(rank[(["league"] if all_leagues else []) + ["season", "team", "pts"
              column_config={"final_pos": st.column_config.NumberColumn("Final position", format="%d"),
                             "final_pts": st.column_config.NumberColumn("Final points", format="%d")})
 
+calendar_season_note(pts.league.unique() if all_leagues else league)
 lm = matches[(matches.season == current) & (all_leagues | (matches.league == league))]
 if not lm.empty:
     played = lp[lp.season == current].groupby("team").matchday.max()
@@ -90,10 +94,12 @@ if not lm.empty:
                f"(football-data.co.uk). Teams have played {played.min()}-{played.max()} matches.")
 cur = lp[(lp.season == current) & (lp.matchday == md)].sort_values("pts", ascending=False)
 if not cur.empty:
-    for lg, g in cur.groupby("league"):
+    for lg in sort_leagues(cur.league.unique()):
+        g = cur[cur.league == lg]
         leader = g.sort_values([scol, "gd"], ascending=[best_high, False]).iloc[0]
         hist_rank = ((d[scol] > leader[scol]) if best_high else (d[scol] < leader[scol])).sum() + 1
-        st.info(f"**{current} (in progress){', ' + lg if all_leagues else ''}:** {leader.team} have {int(leader[scol])} "
+        status = "complete" if lg in finished else "in progress"
+        st.info(f"**{current} ({status}){', ' + lg if all_leagues else ''}:** {leader.team} have {int(leader[scol])} "
                 f"{stat.lower()} after MD {md}, which ranks #{hist_rank} of {len(d)} starts in the selected seasons.")
 
 st.subheader("Race chart")
@@ -114,6 +120,7 @@ st.caption("Sources for " + ("all leagues" if all_leagues else league) + ": " + 
            + ". Before 1993-94 results come from jalapic/engsoccerdata (top flight only; England's top flight was the "
              "First Division before 1992). football-data.co.uk is used wherever both cover a season.")
 data_gap("Bundesliga history starts in 1963-64 (when the Bundesliga began); earlier German football was regional. "
+         "Eredivisie starts in 1993-94, Primeira Liga and Süper Lig in 1994-95, and Brasileirão Série A in 2012. "
          "Seasons cancelled for the World Wars are missing. Points use 3 for a win unless you switch on the historical "
          "rule above. 'Matchday N' = a team's N-th league game in date order. The current season updates when "
          "football-data.co.uk publishes new results (usually twice a week).")

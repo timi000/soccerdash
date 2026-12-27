@@ -8,8 +8,8 @@ Fetches verified 2025-26 and 2026-27 match results and scheduled fixtures for:
   - DFB-Pokal (ger.dfb_pokal)
   - Coupe de France (fra.coupe_de_france)
 
-Club names matching our top-5 European league clubs in matches.csv are
-canonicalized via soccer_story.club_names; non-top-5-league opponents retain
+Club names matching our European league clubs in matches.csv are
+canonicalized via soccer_story.club_names; other opponents retain
 their official ESPN display names.
 
 Usage:
@@ -256,12 +256,13 @@ def format_round(slug: str | None) -> str:
 
 
 def build_matchers(matches_df: pd.DataFrame) -> tuple[dict[str, object], object, set[str]]:
-    """Build per-league and all-5-leagues canonical team matchers from matches.csv."""
+    """Build per-league and all-European-leagues canonical team matchers from matches.csv."""
     # Prefer recent canonical spellings (2015-16 onwards) first, then full history
     recent = matches_df[matches_df["season"] >= "2015-16"]
     per_league: dict[str, object] = {}
     all_teams: list[str] = []
-    for lg in ["La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1"]:
+    for lg in ["La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1",
+               "Primeira Liga", "Eredivisie", "Süper Lig"]:
         rec_sub = recent[recent["league"] == lg]
         all_sub = matches_df[matches_df["league"] == lg]
         rec_teams = sorted(set(rec_sub["home"]).union(rec_sub["away"]))

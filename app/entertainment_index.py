@@ -1,9 +1,9 @@
-"""Fine-tuned 12-factor Entertainment Index across top-5 European leagues."""
+"""Fine-tuned 12-factor Entertainment Index across all covered leagues."""
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-from utils import get_qp, load, page_header, set_qp, sort_leagues, table_height
+from utils import calendar_season_note, get_qp, load, page_header, set_qp, sort_leagues, table_height
 
 from soccer_story import entertainment as ent
 
@@ -97,6 +97,7 @@ set_qp(
 if pool.empty:
     st.warning("No league-seasons match the selected filters.")
     st.stop()
+calendar_season_note(sel_leagues or all_leagues)
 
 # Fine-tuning controls
 if "ent_reset_counter" not in st.session_state:
@@ -283,6 +284,7 @@ with tab_leagues:
         x="season",
         y="entertainment_index",
         color="league",
+        category_orders={"league": all_leagues},
         markers=True,
         labels={"season": "Season", "entertainment_index": "Entertainment Index", "league": "League"},
     )

@@ -7,6 +7,7 @@ import streamlit as st
 from utils import (
     PROCESSED,
     apply_editorial_style,
+    calendar_season_note,
     get_qp,
     load,
     load_json,
@@ -21,7 +22,7 @@ from soccer_story import players as pl
 
 page_header(
     "👥 Club Squad",
-    "Top contributors, per-90 rates, and full squad statistics for any top-5 European club.",
+    "Top contributors, per-90 rates, and full squad statistics for any club in the covered leagues.",
 )
 
 if not (PROCESSED / "player_stats.csv").exists():
@@ -63,13 +64,15 @@ default_idx = 0
 if qp_club and qp_club in club_options and (qp_league is None or qp_league == league):
     default_idx = club_options.index(qp_club)
 else:
-    for pref in ("Valencia", "Real Madrid", "Arsenal", "Inter", "Bayern Munich", "Paris SG"):
+    for pref in ("Valencia", "Real Madrid", "Arsenal", "Inter", "Bayern Munich", "Paris SG",
+                 "Benfica", "Ajax", "Galatasaray", "Flamengo"):
         if pref in club_options:
             default_idx = club_options.index(pref)
             break
 
 club = c2.selectbox("Club", club_options, index=default_idx, key="squad_club")
 set_qp(league=league, club=club, sq_season=season)
+calendar_season_note(league)
 
 squad = pl.club_squad_stats(raw_df, league=league, club=club, season=season)
 
@@ -96,7 +99,8 @@ total_goals = int(squad["goals"].sum())
 
 k1, k2, k3, k4 = st.columns(4)
 k1.metric("Top Scorer", top_scorer["player"], f"{int(top_scorer['goals'])} G · {int(top_scorer['assists'])} A")
-k2.metric("Top Playmaker", top_assister["player"], f"{int(top_assister['assists'])} A · {int(top_assister['key_passes'])} KP")
+kp_txt = f"{int(top_assister['key_passes'])} KP" if pd.notna(top_assister["key_passes"]) else "KP n/a"
+k2.metric("Top Playmaker", top_assister["player"], f"{int(top_assister['assists'])} A · {kp_txt}")
 k3.metric("Most Minutes", top_mins["player"], f"{int(top_mins['minutes']):,} min ({int(top_mins['games'])} apps)")
 k4.metric("Squad League Goals", total_goals, f"{int(squad['assists'].sum())} assists")
 
@@ -183,3 +187,5 @@ st.download_button(
     mime="text/csv",
 )
 st.caption("Source: ESPN public soccer API (verified league appearances, minutes, goals, assists, shots, key passes, and cards).")
+if squad["key_passes"].isna().all():
+    st.caption(f"Key passes are not tracked by ESPN for {league} and are left blank.")

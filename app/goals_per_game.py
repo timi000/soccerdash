@@ -1,7 +1,7 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import data_gap, load, page_header, sort_leagues, table_height
+from utils import calendar_season_note, data_gap, load, page_header, sort_leagues, table_height
 
 from soccer_story import home_advantage as ha
 
@@ -26,6 +26,7 @@ window = c3.slider("Smoothing (seasons)", 1, 10, 1, key="gpg_window",
 hide_partial = c4.toggle("Hide possibly incomplete seasons", value=False, key="gpg_hide_partial",
                          help="Off: every season is plotted and flagged in the notes below.")
 
+calendar_season_note(leagues)
 lo, hi = int(rng[0][:4]), int(rng[1][:4])
 sel = counts[counts.league.isin(leagues) & counts.start_year.between(lo, hi)]
 partial = sel[sel.partial]
@@ -65,7 +66,7 @@ def gapfill(df, key, cols):
 
 
 d = gapfill(series, "league", ["goals_pg", "season"])
-fig = px.line(d, x="start_year", y="goals_pg", color="league", custom_data=["season", "league"],
+fig = px.line(d, x="start_year", y="goals_pg", color="league", custom_data=["season", "league"], category_orders={"league": leagues_all},
               title="Goals per game",
               labels={"start_year": "Season (start year)", "goals_pg": "Goals per game", "league": "League"})
 fig.update_traces(hovertemplate="%{customdata[1]} %{customdata[0]}<br>Goals per game: %{y:.2f}<extra></extra>")
@@ -75,6 +76,8 @@ st.caption("Home goals plus away goals, divided by matches.")
 
 st.subheader("By league")
 by_league = ha.pooled(sel, by="league", win_points=3)[["league", "matches", "goals_pg"]]
+lg_rank = {lg: i for i, lg in enumerate(leagues_all)}
+by_league = by_league.sort_values("league", key=lambda s: s.map(lg_rank))
 st.dataframe(by_league, hide_index=True, use_container_width=True, height=table_height(len(by_league)), column_config={
     "league": "League",
     "matches": st.column_config.NumberColumn("Matches", format="%d"),
@@ -82,7 +85,7 @@ st.dataframe(by_league, hide_index=True, use_container_width=True, height=table_
 })
 
 st.subheader("By season" + (f" (smoothed over {window} seasons)" if window > 1 else ""))
-t = series.sort_values(["start_year", "league"], ascending=[False, True]).copy()
+t = series.assign(_lr=series["league"].map(lg_rank)).sort_values(["start_year", "_lr"], ascending=[False, True]).drop(columns="_lr")
 t["note"] = ""
 t.loc[t.partial & ~t.in_progress, "note"] = "possibly incomplete" if window == 1 else "window includes a partial season"
 t.loc[t.in_progress, "note"] = "season in progress"

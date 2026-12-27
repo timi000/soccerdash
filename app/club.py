@@ -2,7 +2,7 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import PROCESSED, data_gap, eur_m, get_qp, load, load_json, page_header, set_qp, sort_leagues, table_height
+from utils import PROCESSED, calendar_season_note, data_gap, eur_m, get_qp, load, load_json, page_header, set_qp, sort_leagues, table_height
 
 from soccer_story import club as club_mod
 from soccer_story import cups
@@ -58,12 +58,14 @@ default_idx = 0
 if qp_club and qp_club in club_options and (qp_league is None or qp_league == league):
     default_idx = club_options.index(qp_club)
 else:
-    for pref in ("Valencia", "Real Madrid", "Arsenal", "Inter", "Bayern Munich", "Paris SG"):
+    for pref in ("Valencia", "Real Madrid", "Arsenal", "Inter", "Bayern Munich", "Paris SG",
+                 "Benfica", "Ajax", "Galatasaray", "Flamengo"):
         if pref in club_options:
             default_idx = club_options.index(pref)
             break
 club = c2.selectbox("Club", club_options, index=default_idx, key="club_name")
 set_qp(league=league, club=club)
+calendar_season_note(league)
 
 
 @st.cache_data
@@ -77,6 +79,9 @@ first_season_in_data = tables.loc[tables["league"] == league, "season"].min()
 last_completed = sorted(
     tables.loc[(tables["league"] == league) & (tables["season"] < latest_season), "season"].unique()
 )[-1]
+_cur_tbl = tables[(tables["league"] == league) & (tables["season"] == latest_season)]
+if not _cur_tbl.empty and int(_cur_tbl["played"].min()) >= 2 * (len(_cur_tbl) - 1):
+    last_completed = latest_season
 
 all_canonical_26 = sorted(tables.loc[tables["season"] == latest_season, "team"].unique().tolist())
 ucl_info = club_mod.club_ucl_status(ucl_standings, ucl_prize, club, list(set(all_canonical_26 + all_league_teams)))

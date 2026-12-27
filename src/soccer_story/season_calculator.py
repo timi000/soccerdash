@@ -9,6 +9,10 @@ LEAGUE_ZONES: dict[str, dict[str, tuple[int, int]]] = {
     "Serie A": {"UCL": (1, 4), "UEL": (5, 6), "Relegation": (18, 20)},
     "Bundesliga": {"UCL": (1, 4), "UEL": (5, 6), "Relegation": (16, 18)},
     "Ligue 1": {"UCL": (1, 4), "UEL": (5, 6), "Relegation": (16, 18)},
+    "Primeira Liga": {"UCL": (1, 2), "UEL": (3, 3), "Relegation": (16, 18)},
+    "Eredivisie": {"UCL": (1, 3), "UEL": (4, 4), "Relegation": (16, 18)},
+    "Süper Lig": {"UCL": (1, 2), "UEL": (3, 3), "Relegation": (16, 18)},
+    "Brasileirão Série A": {"Libertadores": (1, 6), "Relegation": (17, 20)},
 }
 
 
@@ -19,12 +23,15 @@ def latest_season_for_league(matches: pd.DataFrame, league: str) -> str:
     return seasons[-1]
 
 
-H2H_LEAGUES = {"La Liga", "Serie A"}
+H2H_LEAGUES = {"La Liga", "Serie A", "Primeira Liga", "Süper Lig"}
+WINS_FIRST_LEAGUES = {"Brasileirão Série A"}
 
 
 def tiebreak_rule(league: str | None) -> str:
     if league in H2H_LEAGUES:
         return "Head-to-head (H2H pts → H2H GD → H2H goals → overall GD → overall goals → name)"
+    if league in WINS_FIRST_LEAGUES:
+        return "Wins (W → GD → goals scored → name)"
     return "Overall goal difference (GD → goals scored → name)"
 
 
@@ -57,6 +64,8 @@ def rank_table(df: pd.DataFrame, matches_subset: pd.DataFrame, league: str | Non
     """
     df = df.drop(columns=["position"], errors="ignore")
     df = df.sort_values(["pts", "gd", "gf", "team"], ascending=[False, False, False, True]).reset_index(drop=True)
+    if league in WINS_FIRST_LEAGUES and not df.empty:
+        df = df.sort_values(["pts", "w", "gd", "gf", "team"], ascending=[False, False, False, False, True]).reset_index(drop=True)
     if league in H2H_LEAGUES and not df.empty:
         order: list[str] = []
         for _, grp in df.groupby("pts", sort=False):
@@ -201,6 +210,10 @@ def remaining_fixtures(
 
 def zone_label(league: str, position: int, n_teams: int) -> str:
     zones = LEAGUE_ZONES.get(league)
+    if zones and league in ("Primeira Liga", "Eredivisie", "Süper Lig", "Brasileirão Série A"):
+        lo, hi = zones["Relegation"]
+        if n_teams != hi:  # older seasons had a different number of clubs
+            zones = {**zones, "Relegation": (max(1, n_teams - (hi - lo)), n_teams)}
     if zones:
         for label, (lo, hi) in zones.items():
             if lo <= position <= hi:

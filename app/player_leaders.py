@@ -1,4 +1,4 @@
-"""League Leaders page: top scorers, playmakers, and per-90 leaders across Europe's top 5 leagues."""
+"""League Leaders page: top scorers, playmakers, and per-90 leaders across all covered leagues."""
 from __future__ import annotations
 
 import pandas as pd
@@ -8,6 +8,7 @@ from utils import (
     PROCESSED,
     add_crest_and_link_columns,
     apply_editorial_style,
+    calendar_season_note,
     get_qp,
     load,
     load_json,
@@ -21,7 +22,7 @@ from soccer_story import players as pl
 
 page_header(
     "👟 League Leaders",
-    "Top scorers, playmakers, and per-90 leaders across Europe's top 5 leagues — filter by season, league, position, and minimum minutes.",
+    "Top scorers, playmakers, and per-90 leaders across all covered leagues — filter by season, league, position, and minimum minutes.",
 )
 
 if not (PROCESSED / "player_stats.csv").exists():
@@ -33,7 +34,8 @@ crests = load_json("club_crests.json")
 
 seasons = pl.available_seasons(raw_df)
 leagues = sort_leagues(raw_df["league"].dropna().unique().tolist())
-league_options = ["All 5 leagues"] + leagues
+ALL_LEAGUES = f"All {len(leagues)} leagues"
+league_options = [ALL_LEAGUES] + leagues
 pos_options = ["All"] + [p for p in pl.POSITION_ORDER if p in set(raw_df["position"].dropna())]
 
 has_xg = "xg" in raw_df.columns and raw_df["xg"].notna().any()
@@ -91,12 +93,13 @@ min_minutes = f5.slider("Min minutes", min_value=0, max_value=1200, value=270, s
 
 set_qp(
     pl_season=season,
-    pl_league=league_choice if league_choice != "All 5 leagues" else None,
+    pl_league=league_choice if league_choice != ALL_LEAGUES else None,
     pl_pos=pos_choice if pos_choice != "All" else None,
     pl_metric=metric_label,
 )
 
-selected_leagues = None if league_choice == "All 5 leagues" else [league_choice]
+selected_leagues = None if league_choice == ALL_LEAGUES else [league_choice]
+calendar_season_note(selected_leagues or leagues)
 selected_pos = None if pos_choice == "All" else pos_choice
 sort_col = METRIC_OPTIONS[metric_label]
 
@@ -112,7 +115,10 @@ pool = pl.league_leaders(
 leaders = pool.head(30).copy()
 
 if leaders.empty:
-    st.info("No players match the selected filters. Try lowering the minimum minutes threshold.")
+    if sort_col == "key_passes":
+        st.info("Key passes are not available for this selection.")
+    else:
+        st.info("No players match the selected filters. Try lowering the minimum minutes threshold.")
     st.stop()
 
 # --- KPI Strip ---
@@ -229,11 +235,14 @@ st.download_button(
     mime="text/csv",
 )
 
+no_kp = sort_leagues(lg for lg, g in raw_df[raw_df["season"] == season].groupby("league") if g["key_passes"].isna().all())
+if no_kp:
+    st.caption(f"Key passes are not tracked by ESPN for {', '.join(no_kp)} and are left blank.")
 if not has_xg:
     st.caption(
-        "Source: ESPN public soccer API (2025-26 & 2026-27 across Europe's Top 5 leagues). "
+        f"Source: ESPN public soccer API (2025-26 & 2026-27 across {len(leagues)} leagues). "
         "Covers appearances, minutes, goals, assists, non-penalty goals, shots, shots on target, key passes (shot assists), and cards. "
         "xG/xA are not published by ESPN and are left blank rather than estimated."
     )
 else:
-    st.caption("Source: verified public player statistics across Europe's Top 5 leagues.")
+    st.caption(f"Source: verified public player statistics across {len(leagues)} leagues.")

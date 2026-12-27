@@ -6,6 +6,7 @@ import streamlit as st
 from utils import (
     PROCESSED,
     add_crest_and_link_columns,
+    calendar_season_note,
     load,
     load_json,
     page_header,
@@ -18,7 +19,7 @@ from soccer_story import overview as ov
 
 page_header(
     "Soccer Story",
-    "Live matchweek hub — upcoming fixtures, biggest movers, tightest races, and top-5 European league analytics.",
+    "Live matchweek hub — upcoming fixtures, biggest movers, tightest races, and league analytics.",
 )
 
 matches = load("matches.csv")
@@ -39,7 +40,8 @@ latest_date_str = m_cur["date"].max().strftime("%b %d, %Y") if not m_cur.empty e
 
 # ---------- Top KPI Strip ----------
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("Top-5 Leagues", f"{len(leagues)}", "La Liga · PL · Serie A · Bundesliga · Ligue 1")
+k1.metric("Leagues", f"{len(leagues)}", " · ".join(leagues[:3]) + (f" + {len(leagues) - 3} more" if len(leagues) > 3 else ""),
+          help=" · ".join(leagues))
 k2.metric("Total league matches", f"{len(matches):,}", f"{pts.groupby(['league', 'season']).ngroups} league-seasons")
 k3.metric("Current season", latest_season, f"{len(m_cur):,} matches played so far")
 k4.metric("Latest match date", latest_date_str, "Source: football-data.co.uk")
@@ -98,6 +100,11 @@ if not races_df.empty:
         },
     )
 
+    done = races.get("completed_leagues") or []
+    if done and len(done) < len(races_df):
+        st.caption(f"Season already complete for {', '.join(done)}; completed leagues are left out of the headline races above.")
+    calendar_season_note(races_df["League"].tolist())
+
 # ---------- This Week's Upcoming Fixtures ----------
 st.subheader("This week's upcoming fixtures")
 upcoming = ov.upcoming_matchday_fixtures(official_fx, matches, season=latest_season) if official_fx is not None else {}
@@ -131,6 +138,10 @@ if upcoming:
             )
 else:
     st.info("No upcoming 2026-27 fixtures remaining in fixtures_2026_27.csv.")
+fx_covered = set(official_fx["league"]) if official_fx is not None and not official_fx.empty else set()
+no_fx = [lg for lg in leagues if lg not in fx_covered]
+if no_fx:
+    st.caption(f"No official fixture feed is available for {', '.join(no_fx)}.")
 
 # ---------- Biggest Movers (2026-27 vs Last Season) ----------
 risers, fallers, common_md = _cached_movers(latest_season)
@@ -185,7 +196,7 @@ with st.expander(f"{latest_season} league match coverage & data status", expande
     st.dataframe(cov_df, hide_index=True, use_container_width=True, height=table_height(len(cov_df)))
 
     status = pd.DataFrame([
-        ["Top-5 league matches", "football-data.co.uk (1993-94 → today) + jalapic/engsoccerdata (older seasons)", f"ENG 1888-89, ESP 1928-29, ITA 1929-30, FRA 1932-33, GER 1963-64 → {latest_date_str}", "Real", "Top flights only; war years missing"],
+        ["League matches", "football-data.co.uk (1993-94 → today) + jalapic/engsoccerdata (older seasons)", f"ENG 1888-89, ESP 1928-29, ITA 1929-30, FRA 1932-33, GER 1963-64, NED 1993-94, POR 1994-95, TUR 1994-95, BRA 2012 → {latest_date_str}", "Real", "Top flights only; war years missing; Brazil calendar-year seasons labelled by start year"],
         ["UCL prize money per club", "moneycoefficient.com (Internet Archive) to 2019-20; UEFA distribution reports from 2020-21", f"{ucl.season.min()} → {ucl.season.max()}", "Real", "No component breakdown from 2020-21; 2025-26 missing"],
         ["UCL 2026-27 predictions", "UEFA public match & standings feed + Monte Carlo model", "League phase MD 1–6 results", "Real results, modelled future", "Model ignores injuries and squad changes"],
         ["Transfer spending", "Transfermarkt via footballdb pipeline (snapshot 25 Oct 2026)", f"{transfers.competition.nunique()} leagues · 1992-93 → 2026-27", "Real (snapshot)", "Not refreshed automatically"],

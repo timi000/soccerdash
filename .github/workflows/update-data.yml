@@ -14,10 +14,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: "pip"
@@ -37,6 +37,10 @@ jobs:
       - name: Refresh UCL and domestic cup matches
         continue-on-error: true
         run: python scripts/build_cup_matches.py
+
+      - name: Refresh domestic cup history for Head-to-Head
+        continue-on-error: true
+        run: python scripts/build_domestic_cup_h2h.py
 
       - name: Refresh player stats across Top 5 leagues
         continue-on-error: true
@@ -59,6 +63,9 @@ jobs:
             data/processed/league_tables.csv \
             data/processed/fixtures_2026_27.csv \
             data/processed/cup_matches.csv \
+            data/processed/domestic_cup_h2h.csv \
             data/processed/player_stats.csv
           git commit -m "chore(data): automated Soccerdash data refresh"
-          git push
+          # Rebase onto the latest branch tip in case something was pushed while this run was refreshing data.
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

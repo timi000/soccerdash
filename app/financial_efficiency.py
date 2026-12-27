@@ -7,6 +7,7 @@ import streamlit as st
 from utils import (
     PROCESSED,
     add_crest_and_link_columns,
+    calendar_season_note,
     data_gap,
     load,
     load_json,
@@ -19,7 +20,7 @@ from soccer_story import efficiency as eff
 
 page_header(
     "⚡ Cross-League Efficiency",
-    "Compare points per €100M of club revenue and points per €M of transfer spend across Europe's top-5 leagues.",
+    "Compare points per €100M of club revenue (top-5 leagues) and points per €M of transfer spend across all covered leagues.",
 )
 
 tables = load("league_tables.csv")
@@ -48,10 +49,14 @@ if view.startswith("Revenue"):
         st.stop()
 
     c1, c2 = st.columns([1.8, 1.0])
-    sel_leagues = c1.multiselect("Leagues", all_leagues, default=all_leagues, key="eff_rev_leagues")
+    rev_leagues = [lg for lg in all_leagues if lg in set(rev_all["league"])]
+    sel_leagues = c1.multiselect("Leagues", rev_leagues, default=rev_leagues, key="eff_rev_leagues")
     rev_seasons = sorted(rev_all["season"].dropna().unique().tolist(), reverse=True)
     sel_season = c2.selectbox("Season", rev_seasons, index=0, key="eff_rev_season")
 
+    no_rev = [lg for lg in all_leagues if lg not in rev_leagues]
+    if no_rev:
+        st.caption(f"No club revenue data is available yet for {', '.join(no_rev)}.")
     df = rev_all[(rev_all["season"] == sel_season) & (rev_all["league"].isin(sel_leagues or all_leagues))].copy()
     df = df.sort_values(["pts_per_100m_rev", "pts"], ascending=[False, False]).reset_index(drop=True)
 
@@ -141,6 +146,7 @@ else:
     sel_season = c2.selectbox("Season", tr_seasons, index=0, key="eff_tr_season")
     spend_mode = c3.radio("Spend basis", ["Gross spend", "Net spend"], horizontal=True, key="eff_tr_mode")
 
+    calendar_season_note(sel_leagues or all_leagues)
     df = tr_all[(tr_all["season"] == sel_season) & (tr_all["league"].isin(sel_leagues or all_leagues))].copy()
     if spend_mode == "Gross spend":
         x_col, ratio_col, per_pt_col = "spend_eur_m", "pts_per_m_gross_spend", "gross_spend_m_per_pt"

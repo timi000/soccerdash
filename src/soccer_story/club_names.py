@@ -13,12 +13,42 @@ import re
 import unicodedata
 from typing import Iterable
 
+# Display order for every league list in Soccerdash. La Liga is always first.
+LEAGUE_ORDER: list[str] = [
+    "La Liga",
+    "Premier League",
+    "Serie A",
+    "Bundesliga",
+    "Ligue 1",
+    "Primeira Liga",
+    "Eredivisie",
+    "Süper Lig",
+    "Brasileirão Série A",
+]
+_LEAGUE_RANK = {lg: i for i, lg in enumerate(LEAGUE_ORDER)}
+# Leagues played over a calendar year; stored as YYYY-YY by start year (2026 -> 2026-27).
+CALENDAR_YEAR_LEAGUES = {"Brasileirão Série A"}
+
+
+def league_sort_key(name) -> tuple[int, str]:
+    return (_LEAGUE_RANK.get(name, len(_LEAGUE_RANK)), str(name))
+
+
+def sort_leagues(leagues: Iterable[str]) -> list[str]:
+    """Sort league names with La Liga always first, then LEAGUE_ORDER, then any others."""
+    return sorted(leagues, key=league_sort_key)
+
+
 TRANSFER_COMPETITION_TO_LEAGUE = {
     "Premier League": "Premier League",
     "LaLiga": "La Liga",
     "Serie A": "Serie A",
     "Bundesliga": "Bundesliga",
     "Ligue 1": "Ligue 1",
+    "Primeira Liga": "Primeira Liga",
+    "Eredivisie": "Eredivisie",
+    "Süper Lig": "Süper Lig",
+    "Brasileirão Série A": "Brasileirão Série A",
 }
 
 # Explicit aliases: normalized external name -> normalized canonical (matches.csv) name(s)
@@ -333,7 +363,122 @@ _EXPLICIT_ALIASES: dict[str, str | list[str]] = {
     "evian tg": "evian thonon gaillard",
     "paris fc": "paris fc",
     "sc toulon": ["sporting toulon var", "toulon"],
+    # Primeira Liga, Eredivisie, Süper Lig, Brasileirão Série A
+    "academico": "academico de viseu",
+    "academico viseu fc": "academico de viseu",
+    "academico viseu": "academico de viseu",
+    "c d nacional": "nacional",
+    "nacional da madeira": "nacional",
+    "estoril praia": "estoril",
+    "gd estoril praia": "estoril",
+    "estrela amadora": "estrela",
+    "estrela da amadora": "estrela",
+    "cf estrela da amadora": "estrela",
+    "est amadora": "estrela",
+    "sl benfica": "benfica",
+    "vitoria sc": "vitoria de guimaraes",
+    "guimaraes": "vitoria de guimaraes",
+    "vitoria guimaraes": "vitoria de guimaraes",
+    "sp braga": "braga",
+    "sporting braga": "braga",
+    "sc braga": "braga",
+    "sp lisbon": "sporting cp",
+    "sporting lisbon": "sporting cp",
+    "sporting lisboa": "sporting cp",
+    "sporting": "sporting cp",
+    "avs futebol sad": "avs",
+    "b sad 2018 2024": "belenenses",
+    "campomaior": "campomaiorense",
+    "desp chaves": "chaves",
+    "madeira": "uniao da madeira",
+    "uniao madeira": "uniao da madeira",
+    "pacos ferreira": "pacos de ferreira",
+    "setubal": "vitoria de setubal",
+    "ajax amsterdam": "ajax",
+    "az": "az alkmaar",
+    "excelsior rotterdam": "excelsior",
+    "sbv excelsior": "excelsior",
+    "feyenoord rotterdam": "feyenoord",
+    "n e c nijmegen": "nec nijmegen",
+    "n e c": "nec nijmegen",
+    "nec": "nec nijmegen",
+    "nijmegen": "nec nijmegen",
+    "psv": "psv eindhoven",
+    "for sittard": "fortuna sittard",
+    "zwolle": "pec zwolle",
+    "den haag": "ado den haag",
+    "heracles almelo": "heracles",
+    "mvv": "mvv maastricht",
+    "rbc roosendaal": "roosendaal",
+    "roda jc kerkrade": "roda jc",
+    "s v v dordrecht '90": "dordrecht",
+    "fc dordrecht": "dordrecht",
+    "amed sfk": "amedspor",
+    "amed sk": "amedspor",
+    "caykur rizespor": "rizespor",
+    "erzurum bb": "erzurumspor fk",
+    "erzurum": "erzurumspor fk",
+    "erzurumspor": "erzurumspor fk",
+    "buyuksehyr": "istanbul basaksehir",
+    "basaksehir": "istanbul basaksehir",
+    "istanbul bb": "istanbul basaksehir",
+    "corum": "corum fk",
+    "gaziantep": "gaziantep fk",
+    "goztep": "goztepe",
+    "antalya": "antalyaspor",
+    "karagumruk sk": "fatih karagumruk",
+    "karagumruk": "fatih karagumruk",
+    "kayseri": "erciyesspor",
+    "oftasspor": "hacettepespor",
+    "ankaraspor": "osmanlispor",
+    "athletico pr": "athletico paranaense",
+    "atletico paranaense": "athletico paranaense",
+    "atletico mg": "atletico mineiro",
+    "clube atletico mineiro": "atletico mineiro",
+    "botafogo rj": "botafogo",
+    "botafogo de futebol e regatas": "botafogo",
+    "chapecoense sc": "chapecoense",
+    "associacao chapecoense de futebol": "chapecoense",
+    "flamengo rj": "flamengo",
+    "cr flamengo": "flamengo",
+    "bragantino": "red bull bragantino",
+    "ca bragantino": "red bull bragantino",
+    "vasco": "vasco da gama",
+    "clube de regatas vasco da gama": "vasco da gama",
+    "sport": "sport recife",
+    "sport club do recife": "sport recife",
+    "america futebol clube mg": "america mineiro",
+    "america mg": "america mineiro",
+    "associacao atletica ponte preta": "ponte preta",
+    "atletico clube goianiense": "atletico goianiense",
+    "atletico go": "atletico goianiense",
+    "centro sportivo alagoano al": "csa",
+    "clube nautico capibaribe": "nautico",
+    "clube do remo pa": "remo",
+    "coritiba foot ball club": "coritiba",
+    "criciuma ec": "criciuma",
+    "cruzeiro esporte clube": "cruzeiro",
+    "cuiaba esporte clube mt": "cuiaba",
+    "esporte clube bahia": "bahia",
+    "esporte clube juventude": "juventude",
+    "esporte clube vitoria": "vitoria",
+    "figueirense futebol clube": "figueirense",
+    "fluminense football club": "fluminense",
+    "fortaleza esporte clube": "fortaleza",
+    "goias ec": "goias",
+    "gremio foot ball porto alegrense": "gremio",
+    "joinville esporte clube sc": "joinville",
+    "mirassol futebol clube sp": "mirassol",
+    "parana clube": "parana",
+    "santa cruz fc pe": "santa cruz",
+    "sociedade esportiva palmeiras": "palmeiras",
+    "sport club corinthians paulista": "corinthians",
+    "sport club internacional": "internacional",
+    "sao paulo futebol clube": "sao paulo",
 }
+
+# External names that must never fall through to core-token matching (distinct clubs).
+_NEVER_MATCH = {"botafogo fc"}  # Botafogo FC (SP), not Botafogo de Futebol e Regatas
 
 _STRIP_TOKENS = {
     "fc", "cf", "sc", "ac", "as", "cd", "ud", "rcd", "sd", "ca", "afc", "acf",
@@ -351,7 +496,7 @@ def normalize_name(name: str) -> str:
         return ""
     s = unicodedata.normalize("NFKD", name)
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
-    s = s.lower().replace("&", " ").replace("-", " ").replace(".", " ")
+    s = s.lower().replace("ı", "i").replace("&", " ").replace("-", " ").replace(".", " ")
     s = re.sub(r"[^a-z0-9' ]+", " ", s)
     return re.sub(r"\s+", " ", s).strip()
 
@@ -380,6 +525,8 @@ def build_team_matcher(canonical_teams: Iterable[str]):
         if external in exact_map:
             return exact_map[external]
         n = normalize_name(external)
+        if n in _NEVER_MATCH:
+            return None
         if n in norm_map:
             return norm_map[n]
         aliased = _EXPLICIT_ALIASES.get(n)

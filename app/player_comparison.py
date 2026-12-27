@@ -7,6 +7,7 @@ import streamlit as st
 from utils import (
     PROCESSED,
     apply_editorial_style,
+    calendar_season_note,
     get_qp,
     load,
     load_json,
@@ -21,7 +22,7 @@ from soccer_story import players as pl
 
 page_header(
     "⚖️ Player Comparison",
-    "Compare any two players across Europe's top 5 leagues with percentile radar profiles, per-90 bars, and full season stats.",
+    "Compare any two players across the covered leagues with percentile radar profiles, per-90 bars, and full season stats.",
 )
 
 if not (PROCESSED / "player_stats.csv").exists():
@@ -78,7 +79,7 @@ with col_a:
     club_a = a2.selectbox(
         "Club A",
         clubs_a,
-        index=_pick_index(clubs_a, [qp_ca, "Valencia", "Real Madrid", "Arsenal", "Inter", "Bayern Munich", "Paris SG"]),
+        index=_pick_index(clubs_a, [qp_ca, "Valencia", "Real Madrid", "Arsenal", "Inter", "Bayern Munich", "Paris SG", "Benfica", "Ajax", "Galatasaray", "Flamengo"]),
         key="pc_club_a",
     )
     pl_df_a = _club_players(lg_a, club_a)
@@ -98,7 +99,7 @@ with col_b:
     club_b = b2.selectbox(
         "Club B",
         clubs_b,
-        index=_pick_index(clubs_b, [qp_cb, "Real Madrid", "Barcelona", "Man City", "Inter", "Bayern Munich", "Paris SG"]),
+        index=_pick_index(clubs_b, [qp_cb, "Real Madrid", "Barcelona", "Man City", "Inter", "Bayern Munich", "Paris SG", "Porto", "PSV Eindhoven", "Fenerbahçe", "Palmeiras"]),
         key="pc_club_b",
     )
     pl_df_b = _club_players(lg_b, club_b)
@@ -117,6 +118,7 @@ set_qp(
     pc_cb=club_b,
     pc_pb=player_b_name,
 )
+calendar_season_note({lg_a, lg_b})
 
 # --- Player Banner Cards ---
 hdr_a, hdr_b = st.columns(2)
@@ -221,6 +223,6 @@ display_tbl = table_df.rename(columns={
 })
 st.dataframe(display_tbl, use_container_width=True, hide_index=True, height=table_height(len(display_tbl)))
 st.caption(
-    f"Percentiles computed across all {cmp['pool_size']:,} top-5-league players with ≥270 minutes in {season}. "
+    f"Percentiles computed across all {cmp['pool_size']:,} players across {len(leagues)} leagues with ≥270 minutes in {season}. "
     "Source: ESPN public soccer API."
 )

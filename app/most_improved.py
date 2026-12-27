@@ -2,7 +2,7 @@
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-from utils import PROCESSED, add_crest_and_link_columns, data_gap, load, load_json, page_header, sort_leagues, table_height
+from utils import PROCESSED, add_crest_and_link_columns, calendar_season_note, data_gap, load, load_json, page_header, sort_leagues, table_height
 
 from soccer_story import matchday_tables as mdt
 from soccer_story import most_improved as mi
@@ -26,6 +26,7 @@ league_options = league_list + ["All leagues"]
 
 league = st.selectbox("League", league_options, index=0, key="mi_league")
 lg_arg = None if league == "All leagues" else league
+calendar_season_note(league_list if lg_arg is None else lg_arg)
 
 tab_md, tab_full = st.tabs(["Same matchday YoY (incl. 2026-27)", "Full season-over-season"])
 
@@ -186,7 +187,12 @@ with tab_md:
         comp_md, new_md = mi.same_matchday_yoy(matches, lg_arg, sel_season, sel_md, official_fixtures=official_fx)
         st.caption(f"Comparing **{sel_season}** vs **{prev_s}** after Matchday **{sel_md}**.")
         if official_fx is not None and sel_season in set(official_fx["season"]):
-            st.caption(OFFICIAL_NOTE)
+            fx_leagues = set(official_fx.loc[official_fx["season"] == sel_season, "league"])
+            missing_fx = [lg for lg in (league_list if lg_arg is None else [lg_arg]) if lg not in fx_leagues]
+            if lg_arg is None or lg_arg in fx_leagues:
+                st.caption(OFFICIAL_NOTE)
+            if missing_fx:
+                st.caption(f"No official fixture calendar for {', '.join(missing_fx)}; matchdays there count each club's games played.")
         _render_comparison(
             comp_md,
             new_md,

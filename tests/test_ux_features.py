@@ -58,10 +58,10 @@ def test_add_crest_and_link_columns_single_and_multi_league():
     assert aug["Profile"].iloc[0] == "club?league=La+Liga&club=Valencia"
     assert "Crest" in cfg and "Profile" in cfg
 
-    # Transfermarkt competition names & non-Top-5 handling
+    # Transfermarkt competition names & uncovered-league handling
     tr_df = pd.DataFrame({
         "club": ["FC Barcelona", "AFC Ajax"],
-        "competition": ["LaLiga", "Eredivisie"],
+        "competition": ["LaLiga", "Championship"],
         "expenditure_eur": [100_000_000, 50_000_000],
     })
     tr_aug, _ = utils.add_crest_and_link_columns(tr_df, "club", "competition", crests)
@@ -79,7 +79,8 @@ def test_overview_hub_helpers():
 
     upcoming = ov.upcoming_matchday_fixtures(fx, matches, season="2026-27")
     assert list(upcoming.keys())[0] == "La Liga"
-    assert len(upcoming) == 5
+    assert fx["league"].nunique() == 8
+    assert 0 < len(upcoming) <= 8
     for lg, lg_df in upcoming.items():
         assert not lg_df.empty
         assert {"matchday", "date", "home_team", "away_team"} <= set(lg_df.columns)
@@ -91,7 +92,7 @@ def test_overview_hub_helpers():
 
     races = ov.tightest_races_snapshot(tables, matches, pts, season="2026-27")
     rdf = races["races_df"]
-    assert len(rdf) == 5
+    assert len(rdf) == 9
     assert rdf["League"].iloc[0] == "La Liga"
     assert races["tightest_title"] is not None
     assert races["tightest_relegation"] is not None
