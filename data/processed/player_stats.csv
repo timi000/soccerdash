@@ -497,40 +497,40 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,La Liga,Villarreal,Cheikh Ahmad Tidiane Thiam,MF,1,0,1,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,La Liga,Real Sociedad,Ibai Aguirre,MF,1,0,1,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,La Liga,Rayo Vallecano,Marash Kumbulla,DF,1,0,1,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Premier League,Man City,Erling Haaland,FW,17,17,1520,16,1,17,62,30,11,,,15,,0,0,espn
+2026-27,Premier League,Man City,Erling Haaland,FW,18,18,1610,16,1,17,64,30,11,,,15,,0,0,espn
+2026-27,Premier League,Leeds,Dominic Calvert-Lewin,FW,18,18,1549,10,2,12,40,21,14,,,8,,3,0,espn
 2026-27,Premier League,Aston Villa,Nicolas Jackson,FW,16,16,1272,10,1,11,40,16,19,,,10,,2,0,espn
-2026-27,Premier League,Leeds,Dominic Calvert-Lewin,FW,17,17,1482,9,2,11,39,20,14,,,8,,3,0,espn
 2026-27,Premier League,Newcastle,Harvey Barnes,MF,17,17,1497,8,3,11,43,18,28,,,7,,1,0,espn
 2026-27,Premier League,Chelsea,João Pedro,FW,8,7,615,8,3,11,21,11,7,,,8,,1,0,espn
 2026-27,Premier League,Aston Villa,Alysson,FW,15,8,668,8,0,8,19,10,9,,,8,,4,0,espn
 2026-27,Premier League,Man United,Bruno Fernandes,MF,16,16,1440,7,5,12,58,18,56,,,4,,4,0,espn
 2026-27,Premier League,Hull,Oliver McBurnie,FW,14,14,1208,7,3,10,20,10,14,,,4,,5,0,espn
-2026-27,Premier League,Everton,Thierno Barry,FW,17,17,1428,7,2,9,50,17,11,,,7,,0,0,espn
+2026-27,Premier League,Everton,Thierno Barry,FW,18,17,1439,7,2,9,50,17,11,,,7,,0,0,espn
 2026-27,Premier League,Arsenal,Kai Havertz,FW,17,15,1239,7,1,8,25,14,7,,,6,,1,0,espn
 2026-27,Premier League,Liverpool,Alexander Isak,FW,16,16,1326,7,0,7,49,21,12,,,7,,1,0,espn
+2026-27,Premier League,Brighton,Pascal Gross,MF,18,18,1601,6,5,11,32,11,52,,,4,,4,0,espn
 2026-27,Premier League,Bournemouth,Evanilson,FW,17,16,1350,6,5,11,40,12,21,,,6,,1,0,espn
-2026-27,Premier League,Brighton,Pascal Gross,MF,17,17,1511,6,4,10,29,11,48,,,4,,4,0,espn
 2026-27,Premier League,Chelsea,Morgan Rogers,MF,17,17,1513,6,3,9,42,17,30,,,6,,3,0,espn
+2026-27,Premier League,Brighton,Charalambos Kostoulas,FW,18,14,1157,6,2,8,41,18,13,,,6,,3,0,espn
 2026-27,Premier League,Bournemouth,Marcus Tavernier,MF,17,16,1372,6,1,7,33,20,32,,,6,,4,0,espn
 2026-27,Premier League,Arsenal,Martin Ødegaard,MF,17,17,1391,5,2,7,24,10,35,,,4,,1,0,espn
-2026-27,Premier League,Brighton,Charalambos Kostoulas,FW,17,13,1075,5,2,7,39,16,13,,,5,,2,0,espn
-2026-27,Premier League,Man City,Rayan Cherki,MF,14,8,698,5,2,7,25,9,24,,,5,,3,0,espn
+2026-27,Premier League,Man City,Rayan Cherki,MF,15,9,762,5,2,7,25,9,25,,,5,,3,0,espn
 2026-27,Premier League,Man United,Bryan Mbeumo,FW,17,15,1328,5,1,6,43,17,29,,,5,,3,0,espn
 2026-27,Premier League,Brentford,Keane Lewis-Potter,FW,17,17,1301,5,1,6,32,8,23,,,5,,0,0,espn
 2026-27,Premier League,Nott'm Forest,Liam Delap,FW,15,14,1156,5,0,5,41,9,14,,,5,,6,0,espn
-2026-27,Premier League,Tottenham,James Maddison,MF,12,8,645,5,0,5,21,10,8,,,5,,2,0,espn
-2026-27,Premier League,Brighton,Jack Hinshelwood,MF,11,5,509,5,0,5,21,9,4,,,5,,1,0,espn
+2026-27,Premier League,Tottenham,James Maddison,MF,13,8,662,5,0,5,21,10,8,,,5,,3,0,espn
+2026-27,Premier League,Brighton,Jack Hinshelwood,MF,12,6,576,5,0,5,22,10,4,,,5,,1,0,espn
 2026-27,Premier League,Crystal Palace,Jean-Philippe Mateta,FW,8,7,493,5,0,5,17,9,2,,,5,,0,1,espn
+2026-27,Premier League,Brighton,Diego Gómez,MF,18,18,1499,4,4,8,52,16,30,,,4,,2,0,espn
 2026-27,Premier League,Chelsea,Cole Palmer,MF,17,16,1440,4,4,8,46,14,33,,,3,,3,1,espn
-2026-27,Premier League,Brighton,Diego Gómez,MF,17,17,1422,4,4,8,47,15,29,,,4,,1,0,espn
 2026-27,Premier League,Coventry,Jack Rudoni,MF,16,15,1223,4,3,7,26,10,32,,,2,,1,0,espn
-2026-27,Premier League,Hull,Mohamed Belloumi,FW,16,13,1165,4,3,7,40,15,17,,,4,,1,0,espn
-2026-27,Premier League,Everton,Kiernan Dewsbury-Hall,MF,17,17,1502,4,1,5,41,14,34,,,4,,2,0,espn
+2026-27,Premier League,Hull,Mohamed Belloumi,FW,17,14,1223,4,3,7,41,16,17,,,4,,1,0,espn
+2026-27,Premier League,Everton,Kiernan Dewsbury-Hall,MF,18,18,1592,4,1,5,44,15,34,,,4,,2,0,espn
 2026-27,Premier League,Nott'm Forest,Dan Ndoye,FW,16,14,957,4,1,5,32,11,11,,,4,,2,0,espn
 2026-27,Premier League,Fulham,Rodrigo Muniz,FW,15,7,678,4,1,5,21,9,6,,,3,,3,0,espn
-2026-27,Premier League,Brighton,Yasin Ayari,MF,16,12,1055,4,0,4,35,12,13,,,4,,1,0,espn
+2026-27,Premier League,Brighton,Yasin Ayari,MF,17,12,1078,4,0,4,35,12,13,,,4,,1,0,espn
 2026-27,Premier League,Brentford,Kevin Schade,MF,17,10,1042,4,0,4,29,10,6,,,4,,3,0,espn
-2026-27,Premier League,Leeds,Noah Okafor,FW,14,10,772,4,0,4,20,5,11,,,4,,2,0,espn
+2026-27,Premier League,Leeds,Noah Okafor,FW,15,11,833,4,0,4,22,6,11,,,4,,2,0,espn
 2026-27,Premier League,Chelsea,Emmanuel Emegha,FW,6,3,257,4,0,4,11,7,2,,,4,,1,0,espn
 2026-27,Premier League,Aston Villa,Johan Manzambi,MF,14,13,971,3,8,11,40,11,19,,,3,,2,0,espn
 2026-27,Premier League,Liverpool,Florian Wirtz,MF,17,16,1345,3,6,9,40,14,53,,,3,,1,0,espn
@@ -544,7 +544,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Liverpool,Dominik Szoboszlai,MF,15,14,1190,3,2,5,38,13,39,,,2,,1,0,espn
 2026-27,Premier League,Man United,Matheus Cunha,FW,15,10,887,3,2,5,26,11,16,,,3,,0,0,espn
 2026-27,Premier League,Ipswich,Leif Davis,DF,17,17,1450,3,1,4,15,4,13,,,3,,3,0,espn
-2026-27,Premier League,Man City,Enzo Fernández,MF,15,13,1052,3,1,4,23,6,21,,,3,,2,0,espn
+2026-27,Premier League,Man City,Enzo Fernández,MF,16,13,1078,3,1,4,23,6,21,,,3,,3,0,espn
 2026-27,Premier League,Sunderland,Enzo Le Fée,MF,12,12,1026,3,1,4,20,6,17,,,0,,1,0,espn
 2026-27,Premier League,Ipswich,Emersonn,FW,15,14,942,3,1,4,22,5,9,,,3,,1,0,espn
 2026-27,Premier League,Liverpool,Víctor Muñoz,FW,16,9,825,3,1,4,20,7,11,,,3,,3,0,espn
@@ -552,34 +552,37 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Brentford,Vitaly Janelt,MF,16,16,1422,3,0,3,8,3,11,,,3,,4,1,espn
 2026-27,Premier League,Coventry,Tatsuhiro Sakamoto,MF,13,10,923,3,0,3,13,4,7,,,3,,1,0,espn
 2026-27,Premier League,Arsenal,Bruno Guimarães,MF,14,10,864,3,0,3,14,4,9,,,3,,2,0,espn
+2026-27,Premier League,Leeds,Anton Stach,MF,15,7,829,3,0,3,17,5,13,,,3,,0,0,espn
 2026-27,Premier League,Sunderland,Brian Brobbey,FW,9,8,668,3,0,3,17,7,7,,,3,,2,0,espn
 2026-27,Premier League,Sunderland,Wilson Isidor,FW,14,6,651,3,0,3,20,5,2,,,3,,0,0,espn
 2026-27,Premier League,Arsenal,Bukayo Saka,FW,7,7,598,3,0,3,17,10,10,,,2,,0,0,espn
 2026-27,Premier League,Newcastle,Matias Fernandez-Pardo,FW,10,7,573,3,0,3,13,5,7,,,3,,0,0,espn
-2026-27,Premier League,Brighton,Maxim De Cuyper,DF,17,17,1403,2,6,8,29,5,41,,,2,,4,0,espn
+2026-27,Premier League,Brighton,Maxim De Cuyper,DF,18,18,1471,2,6,8,29,5,43,,,2,,4,0,espn
 2026-27,Premier League,Aston Villa,John McGinn,MF,17,15,1338,2,5,7,18,6,38,,,1,,4,0,espn
 2026-27,Premier League,Brentford,Jaidon Anthony,FW,16,12,1061,2,4,6,30,9,16,,,2,,1,0,espn
 2026-27,Premier League,Newcastle,Jacob Murphy,MF,16,9,778,2,4,6,15,5,21,,,2,,3,0,espn
 2026-27,Premier League,Ipswich,Julio Enciso,MF,17,16,1339,2,3,5,49,13,23,,,2,,4,0,espn
-2026-27,Premier League,Man City,Jérémy Doku,FW,13,10,920,2,3,5,17,6,27,,,2,,0,0,espn
+2026-27,Premier League,Man City,Jérémy Doku,FW,14,11,984,2,3,5,18,6,27,,,2,,1,0,espn
 2026-27,Premier League,Coventry,Brandon Thomas-Asante,FW,17,9,909,2,3,5,28,12,5,,,2,,0,0,espn
-2026-27,Premier League,Man City,Antoine Semenyo,FW,12,9,767,2,3,5,21,9,12,,,2,,0,0,espn
+2026-27,Premier League,Man City,Antoine Semenyo,FW,13,10,857,2,3,5,23,9,13,,,2,,0,0,espn
+2026-27,Premier League,Leeds,Sean Longstaff,MF,14,9,762,2,3,5,9,6,11,,,2,,4,0,espn
 2026-27,Premier League,Crystal Palace,Darío Osorio,MF,10,4,368,2,3,5,9,4,11,,,2,,3,0,espn
 2026-27,Premier League,Ipswich,Jack Clarke,FW,16,4,574,2,2,4,9,3,16,,,1,,2,0,espn
 2026-27,Premier League,Arsenal,Gabriel Magalhães,DF,17,17,1530,2,1,3,13,6,4,,,2,,3,0,espn
 2026-27,Premier League,Man United,Youri Tielemans,MF,16,15,1146,2,1,3,18,6,20,,,2,,1,0,espn
 2026-27,Premier League,Fulham,Josh King,MF,14,13,1073,2,1,3,26,12,12,,,2,,3,0,espn
-2026-27,Premier League,Tottenham,Dominic Solanke,FW,16,11,1003,2,1,3,30,11,13,,,2,,1,0,espn
+2026-27,Premier League,Tottenham,Dominic Solanke,FW,17,11,1021,2,1,3,31,12,13,,,2,,1,0,espn
+2026-27,Premier League,Tottenham,Omar Marmoush,FW,16,11,942,2,1,3,30,7,11,,,2,,1,0,espn
 2026-27,Premier League,Newcastle,Joe Willock,MF,16,11,904,2,1,3,29,6,10,,,2,,0,0,espn
 2026-27,Premier League,Sunderland,Nilson Angulo,FW,16,11,856,2,1,3,12,7,6,,,2,,5,0,espn
 2026-27,Premier League,Chelsea,Jordan Henderson,MF,10,8,775,2,1,3,6,3,11,,,2,,2,0,espn
 2026-27,Premier League,Aston Villa,João Gomes,MF,12,9,756,2,1,3,7,3,4,,,2,,4,2,espn
-2026-27,Premier League,Leeds,Sean Longstaff,MF,13,8,672,2,1,3,8,6,9,,,2,,4,0,espn
 2026-27,Premier League,Newcastle,Anthony Elanga,FW,12,7,658,2,1,3,11,5,9,,,2,,2,0,espn
 2026-27,Premier League,Brentford,Fábio Carvalho,MF,6,0,25,2,1,3,3,2,2,,,2,,2,0,espn
+2026-27,Premier League,Leeds,James Justin,DF,18,18,1493,2,0,2,16,4,13,,,2,,2,0,espn
+2026-27,Premier League,Tottenham,Jan Paul van Hecke,DF,17,17,1485,2,0,2,16,7,15,,,2,,3,0,espn
+2026-27,Premier League,Leeds,Jayden Bogle,DF,17,17,1440,2,0,2,25,11,16,,,2,,5,0,espn
 2026-27,Premier League,Brentford,Kristoffer Ajer,DF,16,16,1440,2,0,2,10,3,8,,,2,,3,0,espn
-2026-27,Premier League,Tottenham,Jan Paul van Hecke,DF,16,16,1395,2,0,2,16,7,14,,,2,,3,0,espn
-2026-27,Premier League,Leeds,Jayden Bogle,DF,16,16,1350,2,0,2,25,11,14,,,2,,5,0,espn
 2026-27,Premier League,Chelsea,Levi Colwill,DF,15,14,1231,2,0,2,10,3,2,,,2,,5,0,espn
 2026-27,Premier League,Liverpool,Alexis Mac Allister,MF,16,13,1191,2,0,2,32,9,13,,,2,,5,0,espn
 2026-27,Premier League,Crystal Palace,Tyrick Mitchell,DF,14,14,1191,2,0,2,7,3,11,,,2,,0,0,espn
@@ -598,40 +601,41 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Crystal Palace,Daichi Kamada,MF,17,17,1493,1,4,5,13,6,16,,,1,,4,0,espn
 2026-27,Premier League,Sunderland,Trai Hume,DF,16,14,1272,1,4,5,16,1,14,,,0,,4,0,espn
 2026-27,Premier League,Tottenham,Mohammed Kudus,MF,16,11,1099,1,4,5,27,6,18,,,1,,2,0,espn
-2026-27,Premier League,Man City,Iliman Ndiaye,FW,15,12,1013,1,3,4,27,9,17,,,1,,1,0,espn
+2026-27,Premier League,Man City,Iliman Ndiaye,FW,16,12,1039,1,3,4,28,10,19,,,1,,1,0,espn
+2026-27,Premier League,Hull,Regan Slater,MF,18,18,1571,1,2,3,13,4,16,,,1,,3,0,espn
 2026-27,Premier League,Bournemouth,James Hill,DF,17,17,1530,1,2,3,9,2,9,,,1,,1,0,espn
 2026-27,Premier League,Newcastle,Lewis Hall,DF,17,17,1527,1,2,3,11,5,17,,,1,,2,0,espn
-2026-27,Premier League,Hull,Regan Slater,MF,17,17,1481,1,2,3,13,4,16,,,1,,3,0,espn
-2026-27,Premier League,Man City,Elliot Anderson,MF,17,16,1396,1,2,3,17,3,23,,,1,,3,0,espn
+2026-27,Premier League,Man City,Elliot Anderson,MF,18,17,1486,1,2,3,18,3,25,,,1,,3,0,espn
 2026-27,Premier League,Ipswich,Abdoul Ouattara,DF,17,13,1170,1,2,3,6,3,10,,,1,,3,0,espn
 2026-27,Premier League,Arsenal,Riccardo Calafiori,DF,15,14,1094,1,2,3,10,2,11,,,1,,2,0,espn
-2026-27,Premier League,Brighton,Chema Andrés,MF,13,12,983,1,2,3,8,2,6,,,1,,6,0,espn
+2026-27,Premier League,Brighton,Chema Andrés,MF,14,13,1073,1,2,3,8,2,8,,,1,,6,0,espn
 2026-27,Premier League,Aston Villa,Emiliano Buendía,MF,15,10,895,1,2,3,25,4,20,,,1,,3,0,espn
 2026-27,Premier League,Arsenal,Christos Tzolis,FW,13,11,849,1,2,3,15,8,16,,,1,,3,0,espn
-2026-27,Premier League,Hull,Sorba Thomas,FW,12,9,761,1,2,3,12,5,13,,,1,,2,0,espn
+2026-27,Premier League,Hull,Sorba Thomas,FW,13,10,806,1,2,3,12,5,13,,,1,,3,0,espn
 2026-27,Premier League,Newcastle,William Osula,FW,12,8,676,1,2,3,10,1,8,,,1,,2,0,espn
 2026-27,Premier League,Man United,Marcus Rashford,FW,9,6,579,1,2,3,21,7,17,,,1,,1,0,espn
 2026-27,Premier League,Man United,Patrick Dorgu,DF,13,6,537,1,2,3,11,4,8,,,1,,2,0,espn
 2026-27,Premier League,Man City,Phil Foden,MF,12,5,499,1,2,3,15,2,16,,,1,,1,1,espn
 2026-27,Premier League,Aston Villa,Ibrahim Mbaye,FW,14,1,362,1,2,3,13,6,10,,,1,,0,0,espn
 2026-27,Premier League,Crystal Palace,Adam Wharton,MF,17,17,1513,1,1,2,10,4,18,,,1,,3,0,espn
+2026-27,Premier League,Man City,Marc Guéhi,DF,17,17,1440,1,1,2,3,1,8,,,1,,2,0,espn
+2026-27,Premier League,Leeds,Nico Elvedi,DF,16,15,1379,1,1,2,9,3,4,,,1,,2,0,espn
 2026-27,Premier League,Brentford,Michael Kayode,DF,17,16,1375,1,1,2,10,1,13,,,1,,2,0,espn
-2026-27,Premier League,Man City,Marc Guéhi,DF,16,16,1350,1,1,2,3,1,8,,,1,,2,0,espn
 2026-27,Premier League,Newcastle,Malick Thiaw,DF,16,15,1328,1,1,2,4,2,5,,,1,,1,0,espn
 2026-27,Premier League,Sunderland,Nordi Mukiele,DF,15,15,1311,1,1,2,17,7,9,,,1,,3,0,espn
-2026-27,Premier League,Everton,James Tarkowski,DF,14,14,1210,1,1,2,6,2,6,,,1,,3,1,espn
-2026-27,Premier League,Everton,Harrison Armstrong,MF,17,12,1159,1,1,2,15,6,11,,,1,,4,0,espn
+2026-27,Premier League,Everton,James Tarkowski,DF,15,15,1300,1,1,2,7,2,6,,,1,,3,1,espn
+2026-27,Premier League,Everton,Harrison Armstrong,MF,18,13,1238,1,1,2,15,6,11,,,1,,4,0,espn
 2026-27,Premier League,Coventry,Jay Da Silva,DF,14,12,1111,1,1,2,4,2,9,,,1,,2,0,espn
 2026-27,Premier League,Sunderland,Luke O'Nien,MF,12,11,998,1,1,2,11,1,6,,,1,,3,0,espn
 2026-27,Premier League,Chelsea,Moisés Caicedo,MF,13,12,975,1,1,2,4,1,10,,,1,,3,0,espn
 2026-27,Premier League,Chelsea,Romeo Lavia,MF,15,12,975,1,1,2,7,2,7,,,1,,3,0,espn
 2026-27,Premier League,Crystal Palace,Axel Disasi,DF,12,11,950,1,1,2,8,1,3,,,1,,0,1,espn
-2026-27,Premier League,Man United,Luke Shaw,MF,11,10,875,1,1,2,4,1,8,,,1,,2,0,espn
-2026-27,Premier League,Tottenham,Omar Marmoush,FW,15,10,870,1,1,2,27,6,10,,,1,,0,0,espn
+2026-27,Premier League,Man United,Luke Shaw,DF,11,10,875,1,1,2,4,1,8,,,1,,2,0,espn
 2026-27,Premier League,Bournemouth,Alex Scott,MF,12,10,856,1,1,2,13,2,17,,,1,,3,0,espn
 2026-27,Premier League,Fulham,Oscar Bobb,MF,11,11,818,1,1,2,16,6,18,,,1,,0,0,espn
 2026-27,Premier League,Newcastle,Yoane Wissa,FW,15,8,778,1,1,2,23,7,5,,,1,,5,0,espn
 2026-27,Premier League,Hull,Lucas Gourna-Douath,MF,11,7,706,1,1,2,7,1,8,,,1,,5,0,espn
+2026-27,Premier League,Tottenham,Mathys Tel,FW,12,8,660,1,1,2,20,4,11,,,1,,1,0,espn
 2026-27,Premier League,Newcastle,Jacob Ramsey,MF,12,6,639,1,1,2,8,2,7,,,1,,4,1,espn
 2026-27,Premier League,Brentford,Yehor Yarmoliuk,MF,14,7,628,1,1,2,5,3,6,,,1,,2,1,espn
 2026-27,Premier League,Liverpool,Rio Ngumoha,FW,15,5,521,1,1,2,15,2,12,,,1,,0,0,espn
@@ -639,109 +643,105 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Crystal Palace,Eddie Nketiah,FW,13,4,385,1,1,2,9,3,4,,,0,,0,0,espn
 2026-27,Premier League,Everton,Ainsley Maitland-Niles,MF,6,5,377,1,1,2,2,1,6,,,1,,0,0,espn
 2026-27,Premier League,Leeds,Daniel James,FW,7,1,218,1,1,2,9,1,1,,,1,,0,0,espn
+2026-27,Premier League,Hull,Semi Ajayi,DF,18,18,1573,1,0,1,9,3,3,,,1,,3,0,espn
+2026-27,Premier League,Brighton,Luka Vuskovic,DF,18,18,1562,1,0,1,22,2,3,,,1,,2,0,espn
 2026-27,Premier League,Bournemouth,António Silva,DF,17,17,1530,1,0,1,17,6,7,,,1,,4,0,espn
 2026-27,Premier League,Ipswich,Dara O'Shea,DF,17,17,1530,1,0,1,6,2,8,,,1,,0,0,espn
-2026-27,Premier League,Hull,Semi Ajayi,DF,17,17,1483,1,0,1,9,3,3,,,1,,2,0,espn
-2026-27,Premier League,Brighton,Luka Vuskovic,DF,17,17,1472,1,0,1,21,2,3,,,1,,2,0,espn
-2026-27,Premier League,Leeds,James Justin,DF,17,17,1426,1,0,1,14,3,11,,,1,,2,0,espn
 2026-27,Premier League,Bournemouth,Rayan,FW,17,16,1385,1,0,1,45,14,15,,,1,,0,0,espn
 2026-27,Premier League,Nott'm Forest,Neco Williams,DF,17,15,1356,1,0,1,16,3,15,,,1,,1,0,espn
+2026-27,Premier League,Hull,John Egan,DF,16,16,1355,1,0,1,9,2,4,,,1,,4,0,espn
 2026-27,Premier League,Nott'm Forest,Jair Cunha,DF,15,15,1321,1,0,1,7,3,7,,,1,,2,0,espn
 2026-27,Premier League,Sunderland,Noah Sadiki,MF,16,15,1316,1,0,1,11,4,13,,,1,,2,0,espn
 2026-27,Premier League,Fulham,Alex Iwobi,FW,17,16,1289,1,0,1,20,5,29,,,1,,1,0,espn
-2026-27,Premier League,Hull,John Egan,DF,15,15,1286,1,0,1,9,2,4,,,1,,4,0,espn
 2026-27,Premier League,Hull,Nobel Mendy,DF,14,14,1117,1,0,1,9,4,1,,,1,,4,0,espn
 2026-27,Premier League,Arsenal,Ezri Konsa,DF,13,12,1091,1,0,1,5,2,2,,,1,,1,0,espn
+2026-27,Premier League,Tottenham,Archie Gray,MF,16,12,1068,1,0,1,10,2,7,,,1,,2,0,espn
 2026-27,Premier League,Fulham,Gonzalo García,FW,16,11,1027,1,0,1,27,6,8,,,1,,1,0,espn
 2026-27,Premier League,Crystal Palace,Anan Khalaili,DF,17,10,996,1,0,1,12,2,8,,,1,,4,0,espn
-2026-27,Premier League,Tottenham,Archie Gray,MF,15,11,978,1,0,1,8,2,7,,,1,,2,0,espn
+2026-27,Premier League,Everton,Tyrique George,FW,18,10,959,1,0,1,25,6,19,,,1,,1,0,espn
 2026-27,Premier League,Coventry,Stephen Mfuni,DF,12,10,937,1,0,1,9,5,7,,,1,,0,0,espn
-2026-27,Premier League,Everton,Tyrique George,FW,17,9,869,1,0,1,21,5,18,,,1,,1,0,espn
 2026-27,Premier League,Brighton,Lewis Dunk,DF,10,9,839,1,0,1,2,2,3,,,1,,2,0,espn
 2026-27,Premier League,Sunderland,Kevin Danso,DF,10,10,827,1,0,1,4,2,7,,,1,,1,1,espn
-2026-27,Premier League,Leeds,Anton Stach,MF,14,7,800,1,0,1,15,3,13,,,1,,0,0,espn
 2026-27,Premier League,Fulham,Kenny Tete,DF,12,7,693,1,0,1,4,2,5,,,1,,2,0,espn
 2026-27,Premier League,Ipswich,Daizen Maeda,FW,14,8,684,1,0,1,8,4,2,,,1,,0,0,espn
 2026-27,Premier League,Arsenal,Jurriën Timber,DF,12,6,684,1,0,1,5,2,7,,,1,,2,0,espn
+2026-27,Premier League,Everton,Jake O'Brien,DF,12,6,667,1,0,1,5,4,1,,,1,,1,0,espn
 2026-27,Premier League,Newcastle,Sven Botman,DF,10,7,664,1,0,1,6,3,0,,,1,,2,0,espn
-2026-27,Premier League,Tottenham,Mathys Tel,FW,11,7,587,1,0,1,19,4,10,,,1,,1,0,espn
-2026-27,Premier League,Everton,Jake O'Brien,DF,11,5,577,1,0,1,5,4,1,,,1,,1,0,espn
+2026-27,Premier League,Tottenham,Conor Gallagher,MF,13,6,517,1,0,1,10,4,2,,,1,,4,0,espn
 2026-27,Premier League,Newcastle,Joelinton,MF,8,6,500,1,0,1,9,2,5,,,1,,3,0,espn
 2026-27,Premier League,Fulham,César Palacios,MF,14,5,485,1,0,1,12,3,6,,,1,,1,0,espn
 2026-27,Premier League,Coventry,Sidiki Cherif,FW,13,5,476,1,0,1,7,2,1,,,1,,0,0,espn
-2026-27,Premier League,Tottenham,Conor Gallagher,MF,12,5,472,1,0,1,10,4,2,,,1,,3,0,espn
 2026-27,Premier League,Coventry,Yann Gboho,FW,9,6,465,1,0,1,14,6,5,,,1,,0,0,espn
 2026-27,Premier League,Everton,Tyler Dibling,FW,9,6,459,1,0,1,12,3,8,,,1,,1,0,espn
-2026-27,Premier League,Tottenham,Luca Williams-Barnett,MF,8,5,417,1,0,1,10,5,2,,,1,,1,0,espn
+2026-27,Premier League,Tottenham,Luca Williams-Barnett,MF,9,5,434,1,0,1,11,5,2,,,1,,1,0,espn
 2026-27,Premier League,Coventry,Ephron Mason-Clark,MF,11,5,411,1,0,1,7,4,6,,,1,,0,0,espn
 2026-27,Premier League,Fulham,Ryan Sessegnon,MF,10,5,405,1,0,1,11,5,3,,,1,,1,1,espn
 2026-27,Premier League,Hull,Tim Iroegbunam,MF,8,4,404,1,0,1,6,1,1,,,1,,1,0,espn
+2026-27,Premier League,Hull,Mohamed-Ali Cho,FW,14,3,395,1,0,1,10,5,8,,,1,,0,0,espn
 2026-27,Premier League,Nott'm Forest,Ryan Yates,MF,8,5,383,1,0,1,7,1,5,,,1,,0,0,espn
 2026-27,Premier League,Leeds,Brenden Aaronson,MF,12,3,379,1,0,1,4,3,3,,,1,,0,0,espn
 2026-27,Premier League,Arsenal,Piero Hincapié,DF,11,2,374,1,0,1,3,2,4,,,1,,0,0,espn
-2026-27,Premier League,Hull,Mohamed-Ali Cho,FW,13,3,350,1,0,1,9,4,8,,,1,,0,0,espn
 2026-27,Premier League,Man United,Joshua Zirkzee,FW,13,3,349,1,0,1,15,4,10,,,1,,1,0,espn
+2026-27,Premier League,Tottenham,Lucas Bergvall,MF,10,3,324,1,0,1,4,3,2,,,1,,0,0,espn
 2026-27,Premier League,Crystal Palace,Ben Chilwell,DF,6,3,316,1,0,1,2,1,2,,,1,,2,0,espn
 2026-27,Premier League,Aston Villa,Leon Goretzka,MF,9,4,308,1,0,1,10,2,1,,,1,,1,0,espn
-2026-27,Premier League,Tottenham,Lucas Bergvall,MF,9,2,251,1,0,1,3,2,2,,,1,,0,0,espn
+2026-27,Premier League,Hull,Ilyas Ansah,FW,6,2,221,1,0,1,3,2,0,,,1,,0,0,espn
 2026-27,Premier League,Fulham,Hugo Larsson,MF,11,2,218,1,0,1,6,3,0,,,1,,0,0,espn
 2026-27,Premier League,Bournemouth,Amine Adli,FW,9,2,214,1,0,1,10,3,10,,,1,,1,0,espn
-2026-27,Premier League,Hull,Ilyas Ansah,FW,5,1,176,1,0,1,3,2,0,,,1,,0,0,espn
+2026-27,Premier League,Hull,Joe Gelhardt,FW,9,2,214,1,0,1,9,4,1,,,1,,0,0,espn
+2026-27,Premier League,Brighton,Jaouen Hadjam,DF,8,1,205,1,0,1,2,1,2,,,1,,1,0,espn
 2026-27,Premier League,Ipswich,Chuba Akpom,FW,11,0,174,1,0,1,4,2,0,,,1,,0,0,espn
 2026-27,Premier League,Coventry,Ellis Simms,FW,5,1,144,1,0,1,2,2,2,,,1,,0,0,espn
-2026-27,Premier League,Hull,Joe Gelhardt,FW,8,1,138,1,0,1,9,4,1,,,1,,0,0,espn
 2026-27,Premier League,Newcastle,Bazoumana Touré,FW,7,0,131,1,0,1,3,2,2,,,1,,0,0,espn
-2026-27,Premier League,Brighton,Jaouen Hadjam,DF,7,0,115,1,0,1,1,1,1,,,1,,1,0,espn
-2026-27,Premier League,Brighton,Yankuba Minteh,FW,6,0,95,1,0,1,3,2,1,,,1,,0,0,espn
+2026-27,Premier League,Brighton,Yankuba Minteh,FW,7,0,108,1,0,1,4,3,1,,,1,,0,0,espn
 2026-27,Premier League,Man United,Benjamin Sesko,FW,4,0,76,1,0,1,4,1,1,,,1,,0,0,espn
 2026-27,Premier League,Tottenham,Ben Davies,DF,2,0,22,1,0,1,1,1,0,,,1,,0,0,espn
 2026-27,Premier League,Arsenal,Declan Rice,MF,16,15,1306,0,6,6,15,4,24,,,0,,2,0,espn
 2026-27,Premier League,Arsenal,Ben White,DF,11,11,816,0,5,5,2,1,11,,,0,,1,0,espn
-2026-27,Premier League,Tottenham,Andy Robertson,DF,15,12,1017,0,4,4,5,3,22,,,0,,0,0,espn
-2026-27,Premier League,Leeds,Tarik Muharemovic,DF,17,17,1530,0,2,2,13,3,5,,,0,,1,0,espn
+2026-27,Premier League,Tottenham,Andy Robertson,DF,16,13,1096,0,4,4,5,3,22,,,0,,0,0,espn
+2026-27,Premier League,Leeds,Harry Wilson,FW,16,6,677,0,3,3,13,1,16,,,0,,2,0,espn
+2026-27,Premier League,Leeds,Tarik Muharemovic,DF,18,18,1620,0,2,2,14,3,5,,,0,,1,0,espn
 2026-27,Premier League,Nott'm Forest,Xaver Schlager,MF,17,15,1300,0,2,2,16,1,12,,,0,,1,0,espn
 2026-27,Premier League,Nott'm Forest,Daniel Muñoz,DF,15,13,1161,0,2,2,9,1,19,,,0,,2,0,espn
 2026-27,Premier League,Brighton,Olivier Boscagli,DF,15,15,1131,0,2,2,11,2,19,,,0,,5,0,espn
-2026-27,Premier League,Leeds,Gabriel Gudmundsson,DF,13,13,1045,0,2,2,8,1,7,,,0,,2,0,espn
+2026-27,Premier League,Leeds,Gabriel Gudmundsson,DF,14,13,1068,0,2,2,8,1,7,,,0,,2,0,espn
 2026-27,Premier League,Newcastle,Amar Dedic,DF,13,9,806,0,2,2,5,0,7,,,0,,2,1,espn
-2026-27,Premier League,Leeds,Harry Wilson,FW,15,6,648,0,2,2,13,1,15,,,0,,2,0,espn
 2026-27,Premier League,Crystal Palace,Quinten Timber,MF,10,7,601,0,2,2,9,2,6,,,0,,0,0,espn
-2026-27,Premier League,Brighton,Georginio Rutter,FW,13,4,444,0,2,2,19,7,6,,,0,,0,0,espn
+2026-27,Premier League,Brighton,Georginio Rutter,FW,14,4,452,0,2,2,19,7,6,,,0,,0,0,espn
 2026-27,Premier League,Chelsea,Jorrel Hato,DF,6,6,414,0,2,2,1,0,5,,,0,,0,0,espn
-2026-27,Premier League,Leeds,Lukas Nmecha,FW,15,1,275,0,2,2,9,1,4,,,0,,0,0,espn
+2026-27,Premier League,Leeds,Lukas Nmecha,FW,16,1,298,0,2,2,10,1,4,,,0,,0,0,espn
 2026-27,Premier League,Coventry,Carl Rushworth,GK,17,17,1530,0,1,1,0,0,2,,,0,,0,0,espn
+2026-27,Premier League,Leeds,Ethan Ampadu,MF,17,17,1530,0,1,1,11,2,18,,,0,,5,0,espn
 2026-27,Premier League,Bournemouth,Adrien Truffert,DF,17,17,1515,0,1,1,11,2,14,,,0,,5,0,espn
-2026-27,Premier League,Leeds,Ethan Ampadu,MF,16,16,1440,0,1,1,11,2,17,,,0,,5,0,espn
+2026-27,Premier League,Everton,Vitaliy Mykolenko,DF,17,17,1508,0,1,1,7,1,10,,,0,,4,0,espn
 2026-27,Premier League,Nott'm Forest,Murillo,DF,16,16,1438,0,1,1,22,6,10,,,0,,5,0,espn
-2026-27,Premier League,Everton,Vitaliy Mykolenko,DF,16,16,1418,0,1,1,6,1,10,,,0,,4,0,espn
+2026-27,Premier League,Everton,James Garner,MF,17,16,1405,0,1,1,17,3,19,,,0,,5,0,espn
 2026-27,Premier League,Aston Villa,Boubacar Kamara,MF,16,16,1378,0,1,1,6,0,8,,,0,,2,0,espn
 2026-27,Premier League,Fulham,Sander Berge,MF,17,15,1368,0,1,1,16,4,15,,,0,,1,0,espn
 2026-27,Premier League,Tottenham,Sandro Tonali,MF,15,15,1326,0,1,1,22,3,17,,,0,,3,0,espn
-2026-27,Premier League,Everton,James Garner,MF,16,15,1315,0,1,1,17,3,17,,,0,,5,0,espn
-2026-27,Premier League,Leeds,Nico Elvedi,DF,15,14,1300,0,1,1,7,2,4,,,0,,2,0,espn
 2026-27,Premier League,Fulham,Shea Charles,MF,16,14,1241,0,1,1,10,3,14,,,0,,5,0,espn
+2026-27,Premier League,Leeds,Ao Tanaka,MF,17,16,1210,0,1,1,20,4,4,,,0,,2,0,espn
 2026-27,Premier League,Man United,Diogo Dalot,DF,17,13,1198,0,1,1,16,1,22,,,0,,2,0,espn
 2026-27,Premier League,Fulham,Antonee Robinson,DF,15,13,1156,0,1,1,7,2,14,,,0,,1,1,espn
-2026-27,Premier League,Leeds,Ao Tanaka,MF,16,15,1149,0,1,1,18,4,4,,,0,,2,0,espn
 2026-27,Premier League,Chelsea,Josh Acheampong,DF,15,12,1127,0,1,1,6,1,4,,,0,,1,0,espn
 2026-27,Premier League,Ipswich,Fatawu Issahaku,FW,16,12,1048,0,1,1,20,2,17,,,0,,3,1,espn
 2026-27,Premier League,Man United,Kobbie Mainoo,MF,14,11,1032,0,1,1,13,1,15,,,0,,1,0,espn
 2026-27,Premier League,Brentford,Mamadou Sangare,MF,17,12,1030,0,1,1,14,2,8,,,0,,2,0,espn
-2026-27,Premier League,Everton,Merlin Röhl,MF,14,13,1020,0,1,1,4,2,5,,,0,,1,0,espn
+2026-27,Premier League,Hull,Ryan Giles,DF,16,11,1029,0,1,1,1,0,14,,,0,,2,0,espn
+2026-27,Premier League,Everton,Merlin Röhl,MF,15,13,1025,0,1,1,4,2,5,,,0,,1,0,espn
 2026-27,Premier League,Fulham,Timothy Castagne,DF,14,12,1013,0,1,1,6,3,6,,,0,,2,0,espn
 2026-27,Premier League,Chelsea,Pep Chavarría,DF,15,10,990,0,1,1,4,0,9,,,0,,1,0,espn
 2026-27,Premier League,Ipswich,Sasa Lukic,MF,12,12,969,0,1,1,1,0,11,,,0,,4,0,espn
-2026-27,Premier League,Hull,Ryan Giles,DF,15,10,939,0,1,1,1,0,13,,,0,,2,0,espn
 2026-27,Premier League,Aston Villa,Pau Torres,DF,13,11,937,0,1,1,8,3,1,,,0,,1,0,espn
+2026-27,Premier League,Tottenham,Pedro Porro,DF,13,11,917,0,1,1,24,3,17,,,0,,4,0,espn
 2026-27,Premier League,Newcastle,Nico González,MF,13,11,836,0,1,1,2,0,11,,,0,,4,0,espn
 2026-27,Premier League,Nott'm Forest,Nikola Milenkovic,DF,10,9,834,0,1,1,4,0,4,,,0,,2,0,espn
-2026-27,Premier League,Tottenham,Pedro Porro,DF,12,10,827,0,1,1,22,3,15,,,0,,3,0,espn
+2026-27,Premier League,Man City,Ayyoub Bouaddi,MF,13,8,746,0,1,1,10,1,4,,,0,,1,0,espn
 2026-27,Premier League,Sunderland,Thomas Meunier,DF,11,10,729,0,1,1,9,4,4,,,0,,1,1,espn
 2026-27,Premier League,Chelsea,Maxence Lacroix,DF,9,8,724,0,1,1,3,1,1,,,0,,2,0,espn
 2026-27,Premier League,Coventry,Victor Torp,MF,13,8,708,0,1,1,16,4,14,,,0,,1,0,espn
 2026-27,Premier League,Hull,Elliot Stroud,MF,11,10,706,0,1,1,6,2,5,,,0,,3,0,espn
-2026-27,Premier League,Man City,Ayyoub Bouaddi,MF,12,7,656,0,1,1,9,1,4,,,0,,1,0,espn
-2026-27,Premier League,Everton,Hayden Hackney,MF,16,7,615,0,1,1,7,2,9,,,0,,0,0,espn
+2026-27,Premier League,Everton,Hayden Hackney,MF,17,7,626,0,1,1,7,2,9,,,0,,0,0,espn
 2026-27,Premier League,Chelsea,Malo Gusto,DF,13,6,554,0,1,1,5,1,8,,,0,,1,0,espn
 2026-27,Premier League,Arsenal,Mikel Merino,MF,16,4,466,0,1,1,12,5,2,,,0,,2,0,espn
 2026-27,Premier League,Bournemouth,Lewis Cook,MF,13,4,461,0,1,1,1,0,5,,,0,,3,0,espn
@@ -758,37 +758,37 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Sunderland,Tymur Tutierov,FW,5,3,227,0,1,1,4,0,1,,,0,,0,0,espn
 2026-27,Premier League,Man City,Mateo Kovacic,MF,6,2,175,0,1,1,2,1,5,,,0,,0,0,espn
 2026-27,Premier League,Chelsea,Valentín Barco,MF,8,1,142,0,1,1,4,0,3,,,0,,2,0,espn
+2026-27,Premier League,Tottenham,Antonín Kinsky,GK,18,18,1620,0,0,0,0,0,3,,,0,,0,0,espn
+2026-27,Premier League,Brighton,Bart Verbruggen,GK,18,18,1620,0,0,0,0,0,0,,,0,,0,0,espn
+2026-27,Premier League,Leeds,James Trafford,GK,18,18,1620,0,0,0,0,0,0,,,0,,0,0,espn
+2026-27,Premier League,Everton,Jordan Pickford,GK,18,18,1620,0,0,0,0,0,1,,,0,,1,0,espn
+2026-27,Premier League,Hull,Konstantinos Tzolakis,GK,18,18,1620,0,0,0,0,0,2,,,0,,2,0,espn
 2026-27,Premier League,Liverpool,Alisson Becker,GK,17,17,1530,0,0,0,0,0,1,,,0,,2,0,espn
-2026-27,Premier League,Tottenham,Antonín Kinsky,GK,17,17,1530,0,0,0,0,0,3,,,0,,0,0,espn
-2026-27,Premier League,Brighton,Bart Verbruggen,GK,17,17,1530,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Fulham,Bernd Leno,GK,17,17,1530,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Premier League,Crystal Palace,Chris Richards,DF,17,17,1530,0,0,0,6,2,4,,,0,,3,0,espn
 2026-27,Premier League,Bournemouth,Djordje Petrovic,GK,17,17,1530,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Man City,Gianluigi Donnarumma,GK,17,17,1530,0,0,0,0,0,0,,,0,,2,0,espn
-2026-27,Premier League,Leeds,James Trafford,GK,17,17,1530,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Premier League,Everton,Jordan Pickford,GK,17,17,1530,0,0,0,0,0,0,,,0,,1,0,espn
-2026-27,Premier League,Hull,Konstantinos Tzolakis,GK,17,17,1530,0,0,0,0,0,2,,,0,,2,0,espn
 2026-27,Premier League,Newcastle,Lukás Hornícek,GK,17,17,1530,0,0,0,1,0,1,,,0,,1,0,espn
 2026-27,Premier League,Nott'm Forest,Matz Sels,GK,17,17,1530,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Premier League,Sunderland,Robin Roefs,GK,17,17,1530,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Premier League,Man United,Senne Lammens,GK,17,17,1530,0,0,0,0,0,1,,,0,,0,0,espn
+2026-27,Premier League,Everton,Jarrad Branthwaite,DF,17,17,1521,0,0,0,12,4,8,,,0,,1,0,espn
 2026-27,Premier League,Arsenal,David Raya,GK,17,17,1510,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Premier League,Liverpool,Jérémy Jacquet,DF,17,17,1495,0,0,0,9,2,9,,,0,,3,0,espn
 2026-27,Premier League,Ipswich,Issa Diop,DF,17,17,1485,0,0,0,6,1,2,,,0,,4,0,espn
 2026-27,Premier League,Fulham,Calvin Bassey,DF,16,16,1440,0,0,0,7,3,0,,,0,,6,0,espn
 2026-27,Premier League,Aston Villa,Zion Suzuki,GK,16,16,1440,0,0,0,0,0,0,,,0,,2,0,espn
-2026-27,Premier League,Everton,Jarrad Branthwaite,DF,16,16,1431,0,0,0,11,4,8,,,0,,1,0,espn
+2026-27,Premier League,Man City,Rúben Dias,DF,16,16,1433,0,0,0,7,3,5,,,0,,2,0,espn
 2026-27,Premier League,Sunderland,Reinildo Mandava,DF,16,16,1423,0,0,0,3,0,7,,,0,,1,1,espn
 2026-27,Premier League,Coventry,Milan van Ewijk,DF,16,16,1412,0,0,0,3,0,12,,,0,,3,0,espn
 2026-27,Premier League,Bournemouth,Adam Smith,DF,17,17,1392,0,0,0,7,1,10,,,0,,4,0,espn
 2026-27,Premier League,Liverpool,Milos Kerkez,DF,17,15,1385,0,0,0,6,1,10,,,0,,5,0,espn
 2026-27,Premier League,Brentford,Caoimhín Kelleher,GK,16,16,1381,0,0,0,0,0,0,,,0,,0,1,espn
+2026-27,Premier League,Tottenham,Micky van de Ven,DF,16,15,1366,0,0,0,7,1,7,,,0,,4,0,espn
 2026-27,Premier League,Coventry,Ethan Pinnock,DF,16,15,1362,0,0,0,8,2,2,,,0,,2,0,espn
 2026-27,Premier League,Man United,Harry Maguire,DF,16,15,1359,0,0,0,24,6,7,,,0,,6,0,espn
-2026-27,Premier League,Man City,Rúben Dias,DF,15,15,1343,0,0,0,7,3,5,,,0,,2,0,espn
 2026-27,Premier League,Bournemouth,Tyler Adams,MF,17,15,1313,0,0,0,5,2,6,,,0,,4,0,espn
 2026-27,Premier League,Coventry,Bobby Thomas,DF,15,15,1308,0,0,0,16,1,6,,,0,,0,0,espn
-2026-27,Premier League,Tottenham,Micky van de Ven,DF,15,14,1276,0,0,0,7,1,7,,,0,,4,0,espn
 2026-27,Premier League,Liverpool,Virgil van Dijk,DF,14,14,1260,0,0,0,11,3,8,,,0,,3,0,espn
 2026-27,Premier League,Fulham,David Affengruber,DF,14,14,1252,0,0,0,6,2,2,,,0,,2,0,espn
 2026-27,Premier League,Aston Villa,Ian Maatsen,DF,14,14,1229,0,0,0,17,4,12,,,0,,3,0,espn
@@ -796,77 +796,78 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Newcastle,Lewis Miley,MF,15,14,1207,0,0,0,7,2,12,,,0,,3,0,espn
 2026-27,Premier League,Ipswich,Christian Walton,GK,13,13,1170,0,0,0,0,0,2,,,0,,3,0,espn
 2026-27,Premier League,Chelsea,Emiliano Martínez,GK,13,13,1155,0,0,0,0,0,3,,,0,,1,0,espn
+2026-27,Premier League,Man City,Abdukodir Khusanov,DF,14,12,1119,0,0,0,4,2,2,,,0,,1,0,espn
 2026-27,Premier League,Liverpool,Ronald Araujo,DF,16,13,1114,0,0,0,10,3,3,,,0,,5,0,espn
 2026-27,Premier League,Crystal Palace,Jaydee Canvot,DF,13,12,1094,0,0,0,1,0,4,,,0,,2,0,espn
-2026-27,Premier League,Man City,Abdukodir Khusanov,DF,13,12,1093,0,0,0,4,2,2,,,0,,1,0,espn
+2026-27,Premier League,Brighton,Ferdi Kadioglu,DF,15,14,1089,0,0,0,9,2,19,,,0,,2,0,espn
 2026-27,Premier League,Crystal Palace,Dean Henderson,GK,12,12,1080,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Hull,Lewie Coyle,DF,15,14,1036,0,0,0,7,2,3,,,0,,2,0,espn
 2026-27,Premier League,Nott'm Forest,James McAtee,MF,14,13,1023,0,0,0,22,7,22,,,0,,4,0,espn
-2026-27,Premier League,Brighton,Ferdi Kadioglu,DF,14,13,1012,0,0,0,8,2,17,,,0,,1,0,espn
 2026-27,Premier League,Aston Villa,Matty Cash,DF,14,11,992,0,0,0,4,0,6,,,0,,7,0,espn
+2026-27,Premier League,Tottenham,Mateus Fernandes,MF,16,11,966,0,0,0,12,2,14,,,0,,4,0,espn
 2026-27,Premier League,Coventry,Matt Grimes,MF,14,11,963,0,0,0,5,0,4,,,0,,1,0,espn
 2026-27,Premier League,Brentford,Sepp van den Berg,DF,11,11,951,0,0,0,5,2,1,,,0,,0,0,espn
+2026-27,Premier League,Hull,Matt Crooks,MF,14,12,937,0,0,0,4,1,5,,,0,,9,0,espn
 2026-27,Premier League,Brentford,Mikkel Damsgaard,MF,15,10,882,0,0,0,11,3,23,,,0,,0,0,espn
-2026-27,Premier League,Tottenham,Mateus Fernandes,MF,15,10,876,0,0,0,12,2,14,,,0,,4,0,espn
 2026-27,Premier League,Ipswich,Exequiel Palacios,MF,12,10,873,0,0,0,1,0,10,,,0,,1,0,espn
 2026-27,Premier League,Newcastle,Dan Burn,DF,12,10,869,0,0,0,7,0,4,,,0,,4,0,espn
-2026-27,Premier League,Hull,Matt Crooks,MF,13,11,847,0,0,0,4,1,5,,,0,,8,0,espn
+2026-27,Premier League,Man City,Matheus Nunes,MF,12,9,855,0,0,0,1,1,6,,,0,,0,0,espn
 2026-27,Premier League,Sunderland,Granit Xhaka,MF,10,10,814,0,0,0,4,1,21,,,0,,2,0,espn
 2026-27,Premier League,Everton,Jack Grealish,MF,12,8,811,0,0,0,10,2,23,,,0,,4,0,espn
 2026-27,Premier League,Nott'm Forest,Ousmane Diomande,DF,10,9,794,0,0,0,6,0,1,,,0,,4,0,espn
 2026-27,Premier League,Man United,Lisandro Martínez,DF,11,10,793,0,0,0,9,3,3,,,0,,2,1,espn
-2026-27,Premier League,Man City,Matheus Nunes,MF,11,8,791,0,0,0,1,1,6,,,0,,0,0,espn
+2026-27,Premier League,Brighton,Pascal Struijk,DF,11,8,742,0,0,0,7,0,2,,,0,,3,1,espn
 2026-27,Premier League,Sunderland,Jules Ahoka,MF,9,7,741,0,0,0,10,4,3,,,0,,2,0,espn
 2026-27,Premier League,Coventry,Caleb Yirenkyi,MF,13,9,729,0,0,0,2,0,5,,,0,,5,0,espn
 2026-27,Premier League,Ipswich,Jacob Greaves,DF,10,8,727,0,0,0,2,0,2,,,0,,2,0,espn
-2026-27,Premier League,Tottenham,Rodrigo Bentancur,MF,10,7,679,0,0,0,6,2,3,,,0,,2,1,espn
+2026-27,Premier League,Tottenham,Rodrigo Bentancur,MF,11,7,724,0,0,0,6,2,3,,,0,,2,1,espn
+2026-27,Premier League,Man City,Nico O'Reilly,DF,15,7,677,0,0,0,11,1,7,,,0,,1,0,espn
+2026-27,Premier League,Brighton,Costinha,DF,16,5,668,0,0,0,7,2,2,,,0,,2,1,espn
 2026-27,Premier League,Chelsea,Wesley Fofana,DF,9,8,656,0,0,0,3,1,2,,,0,,3,0,espn
-2026-27,Premier League,Brighton,Costinha,DF,15,5,655,0,0,0,7,2,2,,,0,,2,1,espn
 2026-27,Premier League,Aston Villa,Taylor Harwood-Bellis,DF,8,7,653,0,0,0,5,2,5,,,0,,0,0,espn
-2026-27,Premier League,Brighton,Pascal Struijk,DF,10,7,652,0,0,0,7,0,2,,,0,,3,1,espn
 2026-27,Premier League,Man United,Leny Yoro,DF,11,9,633,0,0,0,2,0,8,,,0,,1,1,espn
 2026-27,Premier League,Liverpool,Trey Nyoni,MF,15,5,633,0,0,0,10,0,6,,,0,,2,0,espn
 2026-27,Premier League,Bournemouth,Ryan Christie,MF,15,7,629,0,0,0,16,2,9,,,0,,4,0,espn
 2026-27,Premier League,Aston Villa,Tyrone Mings,DF,9,6,618,0,0,0,4,0,1,,,0,,1,0,espn
 2026-27,Premier League,Crystal Palace,Dwight McNeil,FW,13,6,591,0,0,0,9,0,6,,,0,,0,0,espn
-2026-27,Premier League,Man City,Nico O'Reilly,DF,14,6,587,0,0,0,10,1,6,,,0,,1,0,espn
 2026-27,Premier League,Man United,Andrey Santos,MF,12,7,586,0,0,0,4,2,4,,,0,,4,0,espn
 2026-27,Premier League,Hull,Brooke Norton-Cuffy,DF,13,5,544,0,0,0,4,2,2,,,0,,5,0,espn
+2026-27,Premier League,Everton,Brennan Johnson,FW,16,6,528,0,0,0,8,2,7,,,0,,3,0,espn
 2026-27,Premier League,Sunderland,Chris Rigg,MF,10,6,522,0,0,0,7,1,5,,,0,,1,0,espn
 2026-27,Premier League,Coventry,Frank Onyeka,MF,11,5,521,0,0,0,3,2,1,,,0,,0,0,espn
+2026-27,Premier League,Hull,Lucas Herrington,DF,12,4,521,0,0,0,1,0,2,,,0,,1,0,espn
 2026-27,Premier League,Aston Villa,Ross Barkley,MF,15,5,520,0,0,0,14,4,11,,,0,,1,0,espn
 2026-27,Premier League,Man United,Mason Mount,MF,11,5,511,0,0,0,19,4,13,,,0,,1,0,espn
 2026-27,Premier League,Sunderland,Chemsdine Talbi,FW,9,6,506,0,0,0,10,0,3,,,0,,0,0,espn
 2026-27,Premier League,Arsenal,Myles Lewis-Skelly,DF,12,6,505,0,0,0,5,0,4,,,0,,2,0,espn
-2026-27,Premier League,Hull,Lucas Herrington,DF,11,4,500,0,0,0,1,0,2,,,0,,1,0,espn
 2026-27,Premier League,Coventry,Aurèle Amenda,DF,6,6,498,0,0,0,4,1,2,,,0,,1,0,espn
 2026-27,Premier League,Crystal Palace,Óscar Mingueza,DF,8,6,486,0,0,0,1,0,2,,,0,,1,0,espn
 2026-27,Premier League,Man United,Amad Diallo,FW,8,7,479,0,0,0,15,5,5,,,0,,0,0,espn
 2026-27,Premier League,Sunderland,Danny Ballard,DF,6,5,458,0,0,0,5,0,2,,,0,,2,0,espn
 2026-27,Premier League,Tottenham,Destiny Udogie,DF,11,5,455,0,0,0,0,0,4,,,0,,1,0,espn
 2026-27,Premier League,Crystal Palace,Walter Benítez,GK,5,5,450,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Premier League,Everton,Brennan Johnson,FW,15,5,449,0,0,0,8,2,6,,,0,,3,0,espn
 2026-27,Premier League,Nott'm Forest,Ola Aina,DF,7,6,445,0,0,0,3,1,5,,,0,,3,0,espn
 2026-27,Premier League,Chelsea,Danny Welbeck,FW,15,4,427,0,0,0,7,3,5,,,0,,0,0,espn
 2026-27,Premier League,Aston Villa,Aaron Wan-Bissaka,DF,9,4,390,0,0,0,0,0,4,,,0,,0,0,espn
 2026-27,Premier League,Ipswich,Jaden Philogene,FW,9,5,386,0,0,0,6,4,3,,,0,,0,0,espn
 2026-27,Premier League,Liverpool,Jeremie Frimpong,DF,11,4,385,0,0,0,3,0,12,,,0,,2,0,espn
+2026-27,Premier League,Brighton,Mats Wieffer,MF,8,3,383,0,0,0,6,0,3,,,0,,4,0,espn
 2026-27,Premier League,Newcastle,Sean Steur,MF,9,4,375,0,0,0,1,0,5,,,0,,0,0,espn
-2026-27,Premier League,Brighton,Mats Wieffer,MF,7,3,361,0,0,0,6,0,3,,,0,,3,0,espn
+2026-27,Premier League,Tottenham,Marcos Senesi,DF,6,3,370,0,0,0,0,0,4,,,0,,1,0,espn
 2026-27,Premier League,Ipswich,Kjell Scherpen,GK,4,4,360,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Premier League,Tottenham,Marcos Senesi,DF,5,3,359,0,0,0,0,0,4,,,0,,1,0,espn
 2026-27,Premier League,Tottenham,Sávio,FW,5,4,356,0,0,0,9,3,11,,,0,,0,0,espn
 2026-27,Premier League,Man United,Ayden Heaven,DF,9,3,354,0,0,0,2,0,0,,,0,,2,0,espn
 2026-27,Premier League,Brentford,Aaron Hickey,DF,10,3,352,0,0,0,2,1,0,,,0,,1,0,espn
 2026-27,Premier League,Chelsea,Marco Palestra,DF,8,4,334,0,0,0,4,1,1,,,0,,0,0,espn
 2026-27,Premier League,Everton,Michael Keane,DF,7,3,323,0,0,0,3,0,0,,,0,,0,0,espn
 2026-27,Premier League,Aston Villa,George Hemmings,MF,7,4,319,0,0,0,1,1,3,,,0,,0,0,espn
+2026-27,Premier League,Leeds,Joe Rodon,DF,6,4,309,0,0,0,3,1,2,,,0,,0,0,espn
 2026-27,Premier League,Brentford,El Hadji Malick Diouf,DF,13,1,297,0,0,0,3,0,3,,,0,,0,0,espn
 2026-27,Premier League,Chelsea,Reece James,DF,4,3,292,0,0,0,8,4,2,,,0,,1,0,espn
 2026-27,Premier League,Chelsea,Mike Penders,GK,4,3,285,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Premier League,Nott'm Forest,Luca Netz,DF,9,2,271,0,0,0,2,1,4,,,0,,1,0,espn
+2026-27,Premier League,Leeds,Jaka Bijol,DF,7,3,270,0,0,0,3,0,0,,,0,,0,0,espn
 2026-27,Premier League,Arsenal,William Saliba,DF,3,3,270,0,0,0,1,0,0,,,0,,1,0,espn
-2026-27,Premier League,Leeds,Jaka Bijol,DF,6,3,259,0,0,0,3,0,0,,,0,,0,0,espn
 2026-27,Premier League,Man United,Matthijs de Ligt,DF,3,2,257,0,0,0,3,1,2,,,0,,1,0,espn
 2026-27,Premier League,Leeds,Melvin Bard,DF,7,2,251,0,0,0,0,0,2,,,0,,1,0,espn
 2026-27,Premier League,Brentford,Nathan Collins,DF,4,3,242,0,0,0,5,1,2,,,0,,1,0,espn
@@ -874,7 +875,6 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Man United,Carlos Baleba,MF,4,3,235,0,0,0,5,0,2,,,0,,0,0,espn
 2026-27,Premier League,Fulham,Joachim Andersen,DF,5,2,235,0,0,0,2,1,3,,,0,,1,0,espn
 2026-27,Premier League,Newcastle,Fabian Schär,DF,6,2,228,0,0,0,4,0,2,,,0,,3,0,espn
-2026-27,Premier League,Leeds,Joe Rodon,DF,5,3,219,0,0,0,2,1,1,,,0,,0,0,espn
 2026-27,Premier League,Coventry,Loum Tchaouna,FW,5,2,217,0,0,0,7,2,3,,,0,,0,0,espn
 2026-27,Premier League,Sunderland,Omar Alderete,DF,4,2,210,0,0,0,1,0,0,,,0,,1,1,espn
 2026-27,Premier League,Nott'm Forest,Chris Wood,FW,13,0,204,0,0,0,8,1,1,,,0,,0,0,espn
@@ -887,14 +887,17 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Bournemouth,David Brooks,MF,10,1,171,0,0,0,3,1,3,,,0,,1,0,espn
 2026-27,Premier League,Arsenal,Cristhian Mosquera,DF,2,2,169,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Crystal Palace,Honest Ahanor,DF,3,2,161,0,0,0,0,0,1,,,0,,0,0,espn
+2026-27,Premier League,Hull,Paddy McNair,DF,5,1,160,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Aston Villa,Matteo Ruggeri,DF,5,2,159,0,0,0,1,0,2,,,0,,0,0,espn
 2026-27,Premier League,Crystal Palace,Evann Guessand,FW,6,1,158,0,0,0,3,1,1,,,0,,0,0,espn
 2026-27,Premier League,Fulham,Jorge Cuenca,DF,2,2,157,0,0,0,0,0,2,,,0,,1,0,espn
 2026-27,Premier League,Ipswich,Marcelino Núñez,MF,4,2,154,0,0,0,1,0,2,,,0,,0,0,espn
+2026-27,Premier League,Everton,Charly Alcaraz,MF,10,1,148,0,0,0,9,3,4,,,0,,2,0,espn
 2026-27,Premier League,Liverpool,Kostas Tsimikas,DF,6,2,145,0,0,0,1,1,1,,,0,,0,0,espn
 2026-27,Premier League,Chelsea,Geovany Quenda,MF,9,1,135,0,0,0,3,1,1,,,0,,0,0,espn
 2026-27,Premier League,Arsenal,Max Dowman,FW,6,1,124,0,0,0,2,1,2,,,0,,1,0,espn
 2026-27,Premier League,Tottenham,Tosin Adarabioyo,DF,3,2,121,0,0,0,1,0,0,,,0,,0,0,espn
+2026-27,Premier League,Hull,Jens Hjerto Dahl,MF,6,0,118,0,0,0,1,0,1,,,0,,0,0,espn
 2026-27,Premier League,Sunderland,Dayann Methalie,DF,3,1,108,0,0,0,1,0,0,,,0,,1,0,espn
 2026-27,Premier League,Ipswich,Darnell Furlong,DF,2,1,107,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Arsenal,Martín Zubimendi,MF,8,0,107,0,0,0,3,0,0,,,0,,0,0,espn
@@ -905,9 +908,9 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Man United,Shea Lacey,FW,7,0,98,0,0,0,6,3,2,,,0,,0,0,espn
 2026-27,Premier League,Brighton,Michael Svoboda,DF,4,1,96,0,0,0,1,0,0,,,0,,0,0,espn
 2026-27,Premier League,Brentford,Ellery Balcombe,GK,1,1,90,0,0,0,0,0,0,,,0,,0,0,espn
+2026-27,Premier League,Man City,Gerónimo Rulli,GK,1,1,90,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Aston Villa,Marco Bizot,GK,1,1,90,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Nott'm Forest,Callum Hudson-Odoi,FW,7,0,89,0,0,0,4,0,2,,,0,,1,0,espn
-2026-27,Premier League,Hull,Jens Hjerto Dahl,MF,5,0,86,0,0,0,1,0,1,,,0,,0,0,espn
 2026-27,Premier League,Tottenham,Dejan Kulusevski,MF,10,0,83,0,0,0,2,1,2,,,0,,0,0,espn
 2026-27,Premier League,Fulham,Macauley Zepa,FW,3,1,83,0,0,0,2,1,1,,,0,,0,0,espn
 2026-27,Premier League,Bournemouth,Álvaro Rodríguez,FW,9,0,78,0,0,0,5,2,0,,,0,,0,0,espn
@@ -916,15 +919,14 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Leeds,Ilia Gruev,MF,3,1,73,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Crystal Palace,Chadi Riad,DF,1,1,72,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Aston Villa,Tammy Abraham,FW,4,0,71,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Premier League,Hull,Paddy McNair,DF,4,0,70,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Tottenham,Richarlison,FW,1,1,68,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Nott'm Forest,Arnaud Kalimuendo,FW,5,0,67,0,0,0,1,0,0,,,0,,0,0,espn
-2026-27,Premier League,Everton,Charly Alcaraz,MF,9,0,63,0,0,0,8,2,1,,,0,,2,0,espn
 2026-27,Premier League,Bournemouth,Bafodé Diakité,DF,7,0,57,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Brentford,Hákon Valdimarsson,GK,1,0,57,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Brighton,Ibrahim Osman,FW,6,0,56,0,0,0,2,0,1,,,0,,0,0,espn
 2026-27,Premier League,Hull,Robinio Vaz,FW,5,0,50,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Premier League,Ipswich,Cedric Kipre,DF,2,0,47,0,0,0,2,0,1,,,0,,1,0,espn
+2026-27,Premier League,Hull,Charlie Hughes,DF,1,0,45,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Fulham,Harrison Reed,MF,1,1,45,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Crystal Palace,Will Hughes,MF,5,0,44,0,0,0,0,0,2,,,0,,0,0,espn
 2026-27,Premier League,Ipswich,Kasey McAteer,MF,3,0,42,0,0,0,1,1,0,,,0,,0,0,espn
@@ -932,11 +934,11 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Premier League,Fulham,Emile Smith Rowe,MF,4,0,40,0,0,0,1,0,2,,,0,,1,0,espn
 2026-27,Premier League,Crystal Palace,Zavier Gozo,FW,4,0,39,0,0,0,1,1,0,,,0,,0,0,espn
 2026-27,Premier League,Sunderland,Jocelin Ta Bi,FW,3,0,38,0,0,0,0,0,1,,,0,,0,0,espn
+2026-27,Premier League,Hull,Christos Mouzakitis,MF,4,0,35,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Aston Villa,Alejandro Garnacho,FW,4,0,34,0,0,0,1,0,1,,,0,,0,0,espn
 2026-27,Premier League,Man City,Ryan McAidoo,FW,3,0,32,0,0,0,1,0,1,,,0,,1,0,espn
 2026-27,Premier League,Bournemouth,Daniel Jebbison,FW,3,0,31,0,0,0,1,1,0,,,0,,0,0,espn
 2026-27,Premier League,Brighton,Promise David,FW,2,0,23,0,0,0,1,0,0,,,0,,1,0,espn
-2026-27,Premier League,Hull,Christos Mouzakitis,MF,3,0,21,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Arsenal,Kepa Arrizabalaga,GK,1,0,20,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Premier League,Ipswich,Sindre Walle Egeli,FW,2,0,19,0,0,0,1,1,0,,,0,,0,0,espn
 2026-27,Premier League,Bournemouth,Juanlu Sanchez,MF,1,0,18,0,0,0,0,0,0,,,0,,0,0,espn
@@ -2323,400 +2325,400 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Ligue 1,Angers,Jules Bouffandeau,MF,1,0,4,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Ligue 1,Brest,Justin Bourgault,DF,1,0,2,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Ligue 1,Toulouse,Aymen Ammaouch,FW,1,0,1,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Benfica,Vangelis Pavlidis,FW,15,15,1247,18,5,23,52,26,27,,,12,,1,0,espn
-2026-27,Primeira Liga,Sporting CP,Luis Suárez,FW,15,12,1073,9,2,11,45,15,7,,,7,,4,0,espn
-2026-27,Primeira Liga,Benfica,Gianluca Prestianni,FW,15,15,1261,8,4,12,48,19,32,,,8,,2,0,espn
-2026-27,Primeira Liga,Porto,Borja Sainz,FW,15,4,539,8,2,10,22,15,8,,,8,,2,0,espn
-2026-27,Primeira Liga,Famalicão,Georgios Koutsias,FW,15,15,1173,8,0,8,21,13,3,,,6,,0,0,espn
-2026-27,Primeira Liga,Arouca,Barbero,FW,15,15,1088,8,0,8,35,17,8,,,5,,3,0,espn
-2026-27,Primeira Liga,Porto,Gabri Veiga,MF,15,14,1009,7,5,12,35,15,32,,,6,,2,0,espn
-2026-27,Primeira Liga,Braga,Pau Víctor,FW,15,13,1114,7,2,9,31,15,20,,,6,,4,0,espn
-2026-27,Primeira Liga,Sporting CP,Rodrigo Zalazar,MF,12,8,753,6,2,8,18,10,14,,,6,,0,0,espn
+2026-27,Primeira Liga,Benfica,Vangelis Pavlidis,FW,16,16,1327,19,5,24,56,28,28,,,13,,1,0,espn
+2026-27,Primeira Liga,Benfica,Gianluca Prestianni,FW,16,16,1351,9,4,13,54,22,34,,,9,,3,0,espn
+2026-27,Primeira Liga,Sporting CP,Luis Suárez,FW,16,13,1163,9,2,11,47,15,8,,,7,,5,0,espn
+2026-27,Primeira Liga,Porto,Borja Sainz,FW,16,5,612,9,2,11,26,17,8,,,9,,2,0,espn
+2026-27,Primeira Liga,Famalicão,Georgios Koutsias,FW,16,16,1250,9,1,10,23,14,5,,,6,,0,0,espn
+2026-27,Primeira Liga,Arouca,Barbero,FW,16,16,1173,8,1,9,40,19,9,,,5,,3,0,espn
+2026-27,Primeira Liga,Porto,Gabri Veiga,MF,16,15,1072,7,7,14,35,15,36,,,6,,2,0,espn
+2026-27,Primeira Liga,Braga,Pau Víctor,FW,16,14,1195,7,2,9,33,16,23,,,6,,4,0,espn
+2026-27,Primeira Liga,Sporting CP,Rodrigo Zalazar,MF,13,9,821,7,2,9,21,13,14,,,7,,1,0,espn
 2026-27,Primeira Liga,Estrela,Leandro Antonetti,FW,16,16,1418,6,1,7,36,12,9,,,6,,2,0,espn
 2026-27,Primeira Liga,Académico de Viseu,André Clóvis,FW,15,15,1252,6,1,7,40,20,10,,,6,,1,0,espn
+2026-27,Primeira Liga,Famalicão,Óscar Aranda,FW,15,5,521,6,1,7,23,11,9,,,5,,2,0,espn
 2026-27,Primeira Liga,Alverca,Dawda Camara,FW,11,10,778,6,0,6,22,12,7,,,6,,1,0,espn
-2026-27,Primeira Liga,Porto,Victor Froholdt,MF,14,14,1259,5,2,7,23,11,13,,,5,,2,0,espn
+2026-27,Primeira Liga,Porto,Victor Froholdt,MF,15,15,1345,5,2,7,23,11,13,,,5,,2,0,espn
 2026-27,Primeira Liga,Estrela,Ianis Stoica,FW,16,16,1140,5,2,7,27,8,12,,,4,,0,0,espn
 2026-27,Primeira Liga,Santa Clara,Gonçalo Paciência,FW,14,11,825,5,1,6,31,12,8,,,4,,1,0,espn
-2026-27,Primeira Liga,Famalicão,Óscar Aranda,FW,14,4,437,5,1,6,21,10,7,,,4,,2,0,espn
-2026-27,Primeira Liga,Porto,André Silva,FW,14,9,750,4,2,6,25,11,9,,,3,,0,0,espn
+2026-27,Primeira Liga,Porto,Samu Aghehowa,FW,10,6,505,5,1,6,17,8,8,,,5,,0,0,espn
+2026-27,Primeira Liga,Porto,André Silva,FW,15,9,767,4,2,6,25,11,9,,,3,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Jalen Blesa,FW,15,11,1031,4,1,5,14,11,10,,,2,,2,0,espn
 2026-27,Primeira Liga,Estrela,Abraham Marcus,FW,12,12,1028,4,1,5,21,10,14,,,4,,1,0,espn
+2026-27,Primeira Liga,Braga,Ricardo Horta,FW,13,12,1005,4,1,5,32,9,28,,,2,,1,0,espn
 2026-27,Primeira Liga,Estoril,Yanis Begraoui,FW,11,11,980,4,1,5,30,12,11,,,4,,1,0,espn
-2026-27,Primeira Liga,Braga,Ricardo Horta,FW,12,11,960,4,1,5,30,9,28,,,2,,1,0,espn
 2026-27,Primeira Liga,Moreirense,Leonardo Vonic,FW,10,10,708,4,1,5,18,8,7,,,4,,2,0,espn
+2026-27,Primeira Liga,Braga,Gabriel Silva,FW,12,8,657,4,1,5,20,9,12,,,4,,1,0,espn
 2026-27,Primeira Liga,Santa Clara,Fernando,FW,14,5,586,4,1,5,20,9,12,,,2,,2,0,espn
-2026-27,Primeira Liga,Gil Vicente,Hector Hernández,FW,11,6,531,4,1,5,19,8,4,,,2,,2,0,espn
-2026-27,Primeira Liga,Porto,Samu Aghehowa,FW,9,5,432,4,1,5,16,7,7,,,4,,0,0,espn
+2026-27,Primeira Liga,Gil Vicente,Hector Hernández,FW,12,6,542,4,1,5,20,8,4,,,2,,2,0,espn
 2026-27,Primeira Liga,Académico de Viseu,João Guilherme,MF,15,15,1257,4,0,4,27,6,9,,,4,,2,0,espn
 2026-27,Primeira Liga,Rio Ave,Tamble,FW,15,8,759,4,0,4,15,7,1,,,4,,2,0,espn
-2026-27,Primeira Liga,Gil Vicente,Walace França,FW,9,6,547,4,0,4,17,8,4,,,3,,1,0,espn
-2026-27,Primeira Liga,Gil Vicente,Murilo,FW,14,12,1105,3,4,7,34,10,25,,,3,,0,0,espn
+2026-27,Primeira Liga,Gil Vicente,Walace França,FW,10,7,626,4,0,4,20,8,4,,,3,,2,0,espn
+2026-27,Primeira Liga,Gil Vicente,Murilo,FW,15,13,1175,3,4,7,36,10,26,,,3,,0,0,espn
+2026-27,Primeira Liga,Benfica,Claudio Echeverri,MF,9,6,497,3,4,7,16,7,17,,,3,,0,0,espn
 2026-27,Primeira Liga,Moreirense,Tiago Andrade,FW,12,9,822,3,3,6,18,6,12,,,3,,0,0,espn
-2026-27,Primeira Liga,Benfica,Claudio Echeverri,MF,8,5,432,3,3,6,14,7,14,,,3,,0,0,espn
-2026-27,Primeira Liga,Sporting CP,Fotis Ioannidis,FW,12,3,349,3,2,5,21,9,7,,,3,,0,0,espn
+2026-27,Primeira Liga,Sporting CP,Fotis Ioannidis,FW,13,3,353,3,2,5,21,9,7,,,3,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Soufiane Messeguem,MF,15,15,1307,3,1,4,20,7,10,,,3,,4,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Gustavo da Silva,FW,13,13,1008,3,1,4,35,11,27,,,3,,5,0,espn
 2026-27,Primeira Liga,Santa Clara,Brenner,FW,14,12,973,3,1,4,26,7,11,,,3,,1,0,espn
 2026-27,Primeira Liga,Sporting CP,Flávio Gonçalves,FW,13,10,769,3,1,4,17,8,12,,,3,,2,0,espn
-2026-27,Primeira Liga,Sporting CP,Luis Guilherme,FW,13,6,570,3,1,4,13,7,19,,,3,,0,0,espn
+2026-27,Primeira Liga,Sporting CP,Luis Guilherme,FW,14,7,650,3,1,4,14,7,21,,,3,,0,0,espn
 2026-27,Primeira Liga,Estrela,Lovro Zvonarek,MF,16,16,1335,3,0,3,20,5,13,,,3,,1,0,espn
 2026-27,Primeira Liga,Alverca,Figueiredo,FW,15,14,1068,3,0,3,21,9,16,,,3,,2,0,espn
 2026-27,Primeira Liga,Moreirense,Nile John,MF,15,14,1061,3,0,3,17,4,9,,,3,,3,0,espn
 2026-27,Primeira Liga,Alverca,Ian Luccas,MF,13,12,981,3,0,3,16,5,7,,,3,,3,0,espn
-2026-27,Primeira Liga,Braga,Gabri Martínez,FW,11,7,594,3,0,3,16,5,9,,,3,,2,1,espn
+2026-27,Primeira Liga,Nacional,Njoya Kader,FW,9,9,669,3,0,3,9,4,1,,,3,,1,0,espn
+2026-27,Primeira Liga,Braga,Gabri Martínez,FW,12,8,639,3,0,3,18,6,10,,,3,,2,1,espn
 2026-27,Primeira Liga,Alverca,Vivaldo Semedo,FW,12,5,446,3,0,3,10,4,4,,,3,,2,0,espn
 2026-27,Primeira Liga,Alverca,Chiquinho,FW,12,12,954,2,6,8,26,8,30,,,1,,4,1,espn
-2026-27,Primeira Liga,Benfica,Andreas Schjelderup,FW,15,8,770,2,5,7,23,7,31,,,2,,0,0,espn
-2026-27,Primeira Liga,Sporting CP,Geny Catamo,MF,15,10,829,2,4,6,22,10,11,,,2,,3,0,espn
-2026-27,Primeira Liga,Sporting CP,Maxi Araújo,MF,13,12,1088,2,3,5,18,8,22,,,2,,5,0,espn
-2026-27,Primeira Liga,Benfica,Alexander Bah,DF,13,13,1066,2,2,4,15,6,12,,,2,,2,0,espn
-2026-27,Primeira Liga,Famalicão,Sorriso,FW,15,12,993,2,2,4,21,8,10,,,2,,2,0,espn
+2026-27,Primeira Liga,Benfica,Andreas Schjelderup,FW,16,9,843,2,5,7,25,8,31,,,2,,0,0,espn
+2026-27,Primeira Liga,Sporting CP,Geny Catamo,MF,16,10,839,2,4,6,23,10,13,,,2,,3,0,espn
+2026-27,Primeira Liga,Sporting CP,Maxi Araújo,MF,14,13,1178,2,3,5,18,8,22,,,2,,6,0,espn
+2026-27,Primeira Liga,Benfica,Alexander Bah,DF,14,14,1139,2,3,5,16,7,14,,,2,,2,0,espn
+2026-27,Primeira Liga,Famalicão,Sorriso,FW,16,12,999,2,2,4,21,8,10,,,2,,2,0,espn
 2026-27,Primeira Liga,Porto,William Gomes,FW,12,10,681,2,2,4,23,9,12,,,2,,2,0,espn
+2026-27,Primeira Liga,Arouca,Alfonso Trezza,FW,16,16,1243,2,1,3,19,3,14,,,2,,1,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Samu,MF,15,14,1200,2,1,3,29,8,38,,,2,,5,0,espn
+2026-27,Primeira Liga,Nacional,Miguel Baeza,MF,15,14,1097,2,1,3,18,7,16,,,2,,2,0,espn
 2026-27,Primeira Liga,Santa Clara,Vinícius Lopes,FW,15,14,1051,2,1,3,24,6,21,,,2,,3,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Gonçalo Nogueira,MF,15,13,1050,2,1,3,9,3,9,,,2,,3,0,espn
-2026-27,Primeira Liga,Nacional,Miguel Baeza,MF,14,13,1030,2,1,3,18,7,15,,,2,,2,0,espn
 2026-27,Primeira Liga,Moreirense,Manuel Mendonça,MF,13,12,901,2,1,3,15,6,10,,,2,,1,0,espn
+2026-27,Primeira Liga,Casa Pia,Mohamed Salah El Boukammiri,FW,12,10,753,2,1,3,19,6,10,,,2,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Arnel Jakupovic,FW,11,7,655,2,1,3,24,7,7,,,2,,2,0,espn
-2026-27,Primeira Liga,Braga,Gabriel Silva,FW,11,7,581,2,1,3,16,7,10,,,2,,1,0,espn
 2026-27,Primeira Liga,Benfica,Leandro Barreiro,MF,8,7,547,2,1,3,11,5,4,,,2,,1,0,espn
-2026-27,Primeira Liga,Arouca,José Fontán,DF,15,15,1327,2,0,2,6,4,8,,,1,,4,0,espn
-2026-27,Primeira Liga,Sporting CP,Gonçalo Inácio,DF,14,14,1260,2,0,2,7,3,6,,,2,,3,0,espn
-2026-27,Primeira Liga,Casa Pia,Silvi Clua,MF,14,11,986,2,0,2,14,5,3,,,2,,1,0,espn
-2026-27,Primeira Liga,Famalicão,Víctor Rofino,DF,10,10,900,2,0,2,5,2,2,,,2,,3,0,espn
-2026-27,Primeira Liga,Nacional,Markus Jensen,MF,13,12,898,2,0,2,12,4,7,,,2,,1,0,espn
-2026-27,Primeira Liga,Benfica,Rafa Silva,MF,14,10,758,2,0,2,20,6,14,,,2,,0,0,espn
-2026-27,Primeira Liga,Benfica,Georgiy Sudakov,MF,13,9,661,2,0,2,15,4,22,,,2,,2,0,espn
-2026-27,Primeira Liga,Nacional,Njoya Kader,FW,8,8,612,2,0,2,8,3,1,,,2,,1,0,espn
+2026-27,Primeira Liga,Arouca,José Fontán,DF,16,16,1417,2,0,2,7,4,8,,,1,,4,0,espn
+2026-27,Primeira Liga,Porto,Jan Bednarek,DF,16,16,1353,2,0,2,12,4,7,,,2,,4,0,espn
+2026-27,Primeira Liga,Sporting CP,Gonçalo Inácio,DF,15,15,1350,2,0,2,8,3,7,,,2,,3,0,espn
+2026-27,Primeira Liga,Casa Pia,Silvi Clua,MF,15,12,1076,2,0,2,17,5,3,,,2,,1,0,espn
+2026-27,Primeira Liga,Famalicão,Víctor Rofino,DF,11,11,990,2,0,2,5,2,2,,,2,,3,0,espn
+2026-27,Primeira Liga,Gil Vicente,Andreas Lausen,MF,15,12,958,2,0,2,16,5,13,,,2,,1,0,espn
+2026-27,Primeira Liga,Nacional,Markus Jensen,MF,14,13,955,2,0,2,12,4,7,,,2,,1,0,espn
+2026-27,Primeira Liga,Benfica,Rafa Silva,MF,15,10,783,2,0,2,21,6,14,,,2,,0,0,espn
+2026-27,Primeira Liga,Benfica,Georgiy Sudakov,MF,14,9,671,2,0,2,15,4,22,,,2,,2,0,espn
+2026-27,Primeira Liga,Marítimo,Simo,FW,12,7,615,2,0,2,9,2,12,,,2,,2,0,espn
 2026-27,Primeira Liga,Santa Clara,Tiago Ribeiro,MF,12,7,612,2,0,2,17,6,12,,,2,,3,0,espn
-2026-27,Primeira Liga,Marítimo,Simo,FW,11,6,531,2,0,2,7,2,9,,,2,,2,0,espn
+2026-27,Primeira Liga,Casa Pia,Benjamin Pauwels,FW,12,6,554,2,0,2,10,5,7,,,2,,0,0,espn
+2026-27,Primeira Liga,Marítimo,Samuel Bamba,FW,13,4,474,2,0,2,18,6,3,,,2,,1,0,espn
 2026-27,Primeira Liga,Nacional,Matchoi Djoló,MF,12,3,449,2,0,2,9,4,9,,,2,,2,0,espn
 2026-27,Primeira Liga,Alverca,André Vidigal,FW,11,3,415,2,0,2,15,4,6,,,1,,1,1,espn
-2026-27,Primeira Liga,Marítimo,Samuel Bamba,FW,12,3,402,2,0,2,14,6,2,,,2,,1,0,espn
-2026-27,Primeira Liga,Arouca,Dylan Nandín,FW,14,0,286,2,0,2,12,6,1,,,2,,3,0,espn
+2026-27,Primeira Liga,Arouca,Dylan Nandín,FW,15,0,291,2,0,2,13,7,2,,,2,,3,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Paulinho,FW,5,0,28,2,0,2,4,3,1,,,2,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Cihan Kahraman,MF,15,15,1074,1,5,6,16,6,23,,,1,,4,0,espn
 2026-27,Primeira Liga,Santa Clara,Djé,MF,15,15,1199,1,3,4,17,1,17,,,1,,3,0,espn
 2026-27,Primeira Liga,Rio Ave,Diogo Bezerra,FW,15,15,1189,1,3,4,22,8,17,,,1,,1,0,espn
-2026-27,Primeira Liga,Marítimo,Vladan Danilovic,MF,11,11,864,1,3,4,8,2,5,,,0,,3,0,espn
-2026-27,Primeira Liga,Benfica,Clément Lenglet,DF,14,14,1160,1,2,3,13,3,9,,,1,,1,1,espn
-2026-27,Primeira Liga,Gil Vicente,Gil Martins,MF,14,13,1023,1,2,3,19,5,10,,,1,,1,0,espn
+2026-27,Primeira Liga,Marítimo,Vladan Danilovic,MF,12,12,954,1,3,4,11,3,7,,,0,,4,0,espn
+2026-27,Primeira Liga,Casa Pia,Jeremy Livolant,FW,8,6,547,1,3,4,8,4,20,,,0,,0,0,espn
+2026-27,Primeira Liga,Benfica,Clément Lenglet,DF,15,15,1250,1,2,3,13,3,10,,,1,,1,1,espn
+2026-27,Primeira Liga,Gil Vicente,Gil Martins,MF,15,13,1056,1,2,3,20,5,10,,,1,,1,0,espn
 2026-27,Primeira Liga,Rio Ave,Francisco Petrasso,DF,13,11,1020,1,2,3,3,1,3,,,1,,3,0,espn
-2026-27,Primeira Liga,Casa Pia,Henrique Araújo,FW,15,11,878,1,2,3,22,4,11,,,0,,1,0,espn
+2026-27,Primeira Liga,Casa Pia,Henrique Araújo,FW,16,11,884,1,2,3,23,4,11,,,0,,1,0,espn
 2026-27,Primeira Liga,Estoril,Jordan Holsgrove,MF,11,9,837,1,2,3,12,6,19,,,1,,2,0,espn
 2026-27,Primeira Liga,Moreirense,Alexandre Parsemain,FW,10,5,538,1,2,3,6,4,4,,,0,,1,0,espn
 2026-27,Primeira Liga,Estrela,Joan Jordán,MF,11,5,535,1,2,3,3,1,10,,,0,,3,0,espn
-2026-27,Primeira Liga,Casa Pia,Jeremy Livolant,FW,7,5,457,1,2,3,6,4,15,,,0,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Alan,MF,8,1,200,1,2,3,5,3,8,,,1,,1,0,espn
-2026-27,Primeira Liga,Porto,Jakub Kiwior,DF,15,15,1350,1,1,2,9,2,10,,,1,,2,0,espn
-2026-27,Primeira Liga,Sporting CP,Sergi Altimira,MF,15,15,1342,1,1,2,11,2,7,,,1,,2,0,espn
+2026-27,Primeira Liga,Porto,Jakub Kiwior,DF,16,16,1440,1,1,2,10,2,12,,,1,,2,0,espn
+2026-27,Primeira Liga,Sporting CP,Sergi Altimira,MF,16,16,1432,1,1,2,12,2,7,,,1,,3,0,espn
+2026-27,Primeira Liga,Marítimo,Martín Tejón,MF,15,15,1245,1,1,2,41,9,15,,,1,,2,0,espn
 2026-27,Primeira Liga,Santa Clara,Pedro Pacheco,DF,14,14,1232,1,1,2,9,4,6,,,1,,3,1,espn
-2026-27,Primeira Liga,Marítimo,Martín Tejón,MF,14,14,1181,1,1,2,39,9,15,,,1,,2,0,espn
-2026-27,Primeira Liga,Arouca,Alfonso Trezza,FW,15,15,1167,1,1,2,18,2,13,,,1,,1,0,espn
-2026-27,Primeira Liga,Porto,Pablo Rosario,MF,14,12,1107,1,1,2,14,5,9,,,1,,2,0,espn
-2026-27,Primeira Liga,Casa Pia,Lawrence Ofori,MF,14,11,971,1,1,2,7,2,11,,,1,,0,0,espn
+2026-27,Primeira Liga,Porto,Pablo Rosario,MF,15,13,1197,1,1,2,14,5,9,,,1,,2,0,espn
+2026-27,Primeira Liga,Casa Pia,Lawrence Ofori,MF,15,12,1041,1,1,2,7,2,11,,,1,,0,0,espn
 2026-27,Primeira Liga,Estrela,Max Scholze,DF,12,11,858,1,1,2,5,1,6,,,1,,3,0,espn
+2026-27,Primeira Liga,Nacional,Song Min-Kyu,FW,11,10,781,1,1,2,11,3,15,,,1,,1,0,espn
+2026-27,Primeira Liga,Famalicão,Pedro Santos,FW,14,9,760,1,1,2,6,2,7,,,1,,3,0,espn
 2026-27,Primeira Liga,Casa Pia,Sebastián Pérez,MF,11,9,756,1,1,2,8,2,6,,,1,,2,0,espn
-2026-27,Primeira Liga,Famalicão,Pedro Santos,FW,13,8,693,1,1,2,6,2,7,,,1,,3,0,espn
-2026-27,Primeira Liga,Nacional,Song Min-Kyu,FW,10,9,691,1,1,2,11,3,15,,,1,,0,0,espn
 2026-27,Primeira Liga,Nacional,Pablo Ruan,FW,13,8,677,1,1,2,12,4,5,,,1,,0,0,espn
-2026-27,Primeira Liga,Casa Pia,Mohamed Salah El Boukammiri,FW,11,9,669,1,1,2,14,4,8,,,1,,0,0,espn
 2026-27,Primeira Liga,Estrela,Kevin Höög Jansson,MF,11,7,665,1,1,2,11,2,4,,,1,,0,0,espn
+2026-27,Primeira Liga,Benfica,Fredrik Aursnes,MF,11,6,638,1,1,2,6,3,6,,,1,,1,0,espn
 2026-27,Primeira Liga,Rio Ave,Sebastian Clemmensen,FW,10,7,592,1,1,2,7,2,7,,,1,,0,0,espn
-2026-27,Primeira Liga,Benfica,Fredrik Aursnes,MF,10,5,558,1,1,2,6,3,5,,,1,,1,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Lorougnon Gohi,FW,13,5,517,1,1,2,10,4,7,,,1,,1,0,espn
 2026-27,Primeira Liga,Santa Clara,João Gonçalves,MF,11,4,434,1,1,2,6,1,15,,,1,,3,0,espn
 2026-27,Primeira Liga,Nacional,Léo Santos,DF,5,5,405,1,1,2,5,1,5,,,1,,0,0,espn
-2026-27,Primeira Liga,Nacional,Liziero,MF,6,4,381,1,1,2,3,2,3,,,0,,1,0,espn
-2026-27,Primeira Liga,Porto,Hwang In-Beom,MF,10,2,368,1,1,2,3,1,11,,,1,,3,0,espn
+2026-27,Primeira Liga,Nacional,Liziero,MF,7,4,404,1,1,2,3,2,3,,,0,,1,0,espn
+2026-27,Primeira Liga,Porto,Hwang In-Beom,MF,11,2,395,1,1,2,3,1,11,,,1,,3,0,espn
 2026-27,Primeira Liga,Estrela,Bénito,MF,13,0,323,1,1,2,8,3,5,,,1,,1,1,espn
 2026-27,Primeira Liga,Moreirense,João Veloso,MF,6,2,273,1,1,2,5,2,3,,,1,,1,0,espn
+2026-27,Primeira Liga,Marítimo,Maurice Boakye,FW,14,0,237,1,1,2,8,3,5,,,1,,1,0,espn
 2026-27,Primeira Liga,Santa Clara,Welinton Torrão,FW,13,0,212,1,1,2,4,1,4,,,1,,0,0,espn
-2026-27,Primeira Liga,Marítimo,Maurice Boakye,FW,13,0,211,1,1,2,8,3,4,,,1,,1,0,espn
-2026-27,Primeira Liga,Benfica,Samuel Dahl,DF,15,15,1327,1,0,1,8,2,9,,,1,,2,0,espn
-2026-27,Primeira Liga,Nacional,Zé Vitor,DF,15,15,1305,1,0,1,12,2,4,,,1,,4,0,espn
-2026-27,Primeira Liga,Arouca,Taichi Fukui,MF,15,15,1265,1,0,1,16,7,23,,,1,,1,0,espn
-2026-27,Primeira Liga,Porto,Jan Bednarek,DF,15,15,1263,1,0,1,10,3,7,,,1,,4,0,espn
+2026-27,Primeira Liga,Benfica,Samuel Dahl,DF,16,16,1417,1,0,1,8,2,11,,,1,,2,0,espn
+2026-27,Primeira Liga,Nacional,Zé Vitor,DF,16,16,1395,1,0,1,13,2,4,,,1,,4,0,espn
+2026-27,Primeira Liga,Arouca,Taichi Fukui,MF,16,16,1355,1,0,1,17,7,24,,,1,,1,0,espn
+2026-27,Primeira Liga,Casa Pia,David Sousa,DF,15,15,1307,1,0,1,14,5,7,,,1,,6,1,espn
+2026-27,Primeira Liga,Marítimo,Paulo Henrique,DF,15,15,1299,1,0,1,14,5,6,,,1,,2,0,espn
+2026-27,Primeira Liga,Arouca,Espen Van Ee,MF,16,16,1283,1,0,1,6,1,6,,,1,,3,0,espn
+2026-27,Primeira Liga,Marítimo,Romain Correia,DF,14,14,1259,1,0,1,13,1,2,,,1,,1,1,espn
 2026-27,Primeira Liga,Arouca,Tiago Esgaio,DF,14,14,1240,1,0,1,7,2,11,,,1,,1,0,espn
-2026-27,Primeira Liga,Casa Pia,David Sousa,DF,14,14,1217,1,0,1,11,4,7,,,1,,6,1,espn
-2026-27,Primeira Liga,Marítimo,Paulo Henrique,DF,14,14,1209,1,0,1,13,4,6,,,1,,2,0,espn
-2026-27,Primeira Liga,Arouca,Espen Van Ee,MF,15,15,1193,1,0,1,5,1,5,,,1,,3,0,espn
+2026-27,Primeira Liga,Marítimo,Adrián Butzke,FW,15,15,1204,1,0,1,23,7,15,,,0,,2,0,espn
 2026-27,Primeira Liga,Moreirense,Dinis Pinto,DF,14,13,1190,1,0,1,14,3,10,,,1,,3,0,espn
 2026-27,Primeira Liga,Santa Clara,Pedro Ferreira,MF,14,13,1187,1,0,1,10,2,10,,,1,,4,0,espn
-2026-27,Primeira Liga,Marítimo,Romain Correia,DF,13,13,1169,1,0,1,12,1,2,,,1,,0,1,espn
-2026-27,Primeira Liga,Marítimo,Adrián Butzke,FW,14,14,1114,1,0,1,21,6,14,,,0,,2,0,espn
-2026-27,Primeira Liga,Gil Vicente,Santi García,MF,13,12,1093,1,0,1,25,4,19,,,1,,2,0,espn
-2026-27,Primeira Liga,Casa Pia,João Rêgo,MF,12,12,1051,1,0,1,23,5,9,,,1,,1,0,espn
-2026-27,Primeira Liga,Benfica,João Palhinha,MF,13,11,1040,1,0,1,21,5,4,,,1,,3,0,espn
+2026-27,Primeira Liga,Gil Vicente,Santi García,MF,14,13,1183,1,0,1,26,5,20,,,1,,2,0,espn
+2026-27,Primeira Liga,Casa Pia,João Rêgo,MF,13,13,1141,1,0,1,23,5,12,,,1,,1,0,espn
+2026-27,Primeira Liga,Benfica,João Palhinha,MF,14,12,1130,1,0,1,21,5,4,,,1,,4,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Oumar Camara,FW,15,12,1020,1,0,1,30,9,12,,,1,,1,0,espn
+2026-27,Primeira Liga,Marítimo,Raphael Guzzo,MF,12,11,907,1,0,1,5,4,15,,,1,,5,0,espn
 2026-27,Primeira Liga,Estoril,Ricard Sánchez,DF,13,12,907,1,0,1,5,3,10,,,1,,2,0,espn
-2026-27,Primeira Liga,Gil Vicente,Andreas Lausen,MF,14,11,901,1,0,1,15,4,13,,,1,,1,0,espn
 2026-27,Primeira Liga,Famalicão,Finn van Breemen,DF,11,10,899,1,0,1,5,1,3,,,1,,3,0,espn
-2026-27,Primeira Liga,Marítimo,Raphael Guzzo,MF,11,11,881,1,0,1,5,4,15,,,1,,4,0,espn
 2026-27,Primeira Liga,Estoril,Rafik Guitane,MF,13,10,870,1,0,1,15,5,16,,,1,,0,0,espn
 2026-27,Primeira Liga,Moreirense,Kiko,DF,10,10,833,1,0,1,5,1,7,,,1,,2,0,espn
 2026-27,Primeira Liga,Braga,Gustaf Lagerbielke,DF,10,10,817,1,0,1,11,4,4,,,1,,2,0,espn
 2026-27,Primeira Liga,Moreirense,Landerson,FW,15,9,729,1,0,1,7,2,4,,,1,,1,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Toni Borevkovic,DF,9,8,725,1,0,1,6,3,0,,,1,,8,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Alioune Ndoye,FW,13,8,703,1,0,1,33,8,10,,,1,,1,1,espn
-2026-27,Primeira Liga,Braga,Fran Navarro,FW,13,7,632,1,0,1,15,4,7,,,1,,2,0,espn
+2026-27,Primeira Liga,Braga,Fran Navarro,FW,14,7,677,1,0,1,18,4,8,,,1,,2,0,espn
 2026-27,Primeira Liga,Alverca,Chissumba,DF,13,8,618,1,0,1,7,1,8,,,1,,1,0,espn
 2026-27,Primeira Liga,Marítimo,Gábor Szalai,DF,9,7,617,1,0,1,6,3,1,,,1,,3,0,espn
-2026-27,Primeira Liga,Nacional,Wesley Gasolina,DF,10,6,553,1,0,1,8,1,4,,,1,,1,0,espn
-2026-27,Primeira Liga,Casa Pia,Benjamin Pauwels,FW,11,6,541,1,0,1,9,4,6,,,1,,0,0,espn
-2026-27,Primeira Liga,Famalicão,Roméo Beney,FW,13,5,539,1,0,1,9,5,9,,,1,,1,1,espn
+2026-27,Primeira Liga,Nacional,Wesley Gasolina,DF,11,6,586,1,0,1,8,1,4,,,1,,1,0,espn
+2026-27,Primeira Liga,Famalicão,Roméo Beney,FW,14,5,552,1,0,1,9,5,9,,,1,,1,1,espn
 2026-27,Primeira Liga,Rio Ave,Miguel Patrício,MF,10,7,503,1,0,1,8,5,3,,,1,,1,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Nils Mortimer,FW,12,5,496,1,0,1,10,2,6,,,1,,2,0,espn
+2026-27,Primeira Liga,Porto,Martim Fernandes,DF,10,4,481,1,0,1,7,1,2,,,1,,1,0,espn
 2026-27,Primeira Liga,Rio Ave,Roland Galcik,FW,11,6,473,1,0,1,6,2,4,,,1,,1,0,espn
-2026-27,Primeira Liga,Porto,Martim Fernandes,DF,9,4,454,1,0,1,6,1,2,,,1,,1,0,espn
+2026-27,Primeira Liga,Famalicão,Tamás Szücs,MF,11,4,452,1,0,1,6,1,5,,,1,,1,0,espn
 2026-27,Primeira Liga,Famalicão,Paulo Moreira,MF,8,5,431,1,0,1,3,1,0,,,1,,1,0,espn
-2026-27,Primeira Liga,Famalicão,Tamás Szücs,MF,10,4,429,1,0,1,5,1,5,,,1,,1,0,espn
-2026-27,Primeira Liga,Nacional,Allen Obando,FW,11,1,292,1,0,1,8,5,2,,,1,,0,0,espn
+2026-27,Primeira Liga,Nacional,Allen Obando,FW,12,1,325,1,0,1,9,6,2,,,1,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Malik Sellouki,MF,8,1,250,1,0,1,6,3,3,,,1,,0,0,espn
 2026-27,Primeira Liga,Moreirense,Songa Chipyoka,FW,8,3,250,1,0,1,7,2,0,,,1,,0,0,espn
 2026-27,Primeira Liga,Alverca,Matheus França,FW,10,0,243,1,0,1,12,5,4,,,1,,0,0,espn
 2026-27,Primeira Liga,Estoril,Peixinho,FW,10,1,230,1,0,1,6,2,3,,,1,,0,0,espn
-2026-27,Primeira Liga,Braga,Diego Rodrigues,MF,7,2,201,1,0,1,8,3,3,,,1,,0,0,espn
+2026-27,Primeira Liga,Braga,Diego Rodrigues,MF,8,2,210,1,0,1,9,3,4,,,1,,0,0,espn
 2026-27,Primeira Liga,Estoril,Tiago Brito,MF,8,2,186,1,0,1,4,3,1,,,1,,1,0,espn
-2026-27,Primeira Liga,Porto,Oskar Pietuszewski,FW,7,2,168,1,0,1,7,3,1,,,1,,1,0,espn
+2026-27,Primeira Liga,Porto,Oskar Pietuszewski,FW,8,2,185,1,0,1,9,3,1,,,1,,1,0,espn
 2026-27,Primeira Liga,Porto,Nehuén Pérez,DF,7,1,159,1,0,1,1,1,2,,,1,,0,0,espn
+2026-27,Primeira Liga,Sporting CP,Pedro Lima,MF,6,1,149,1,0,1,11,5,7,,,1,,1,0,espn
 2026-27,Primeira Liga,Marítimo,Israel Ayuma,MF,9,0,145,1,0,1,2,1,3,,,1,,1,0,espn
-2026-27,Primeira Liga,Sporting CP,Pedro Lima,MF,5,1,127,1,0,1,10,4,5,,,1,,0,0,espn
-2026-27,Primeira Liga,Benfica,Jhon Durán,FW,11,0,121,1,0,1,10,2,1,,,1,,2,1,espn
+2026-27,Primeira Liga,Benfica,Jhon Durán,FW,12,0,131,1,0,1,10,2,1,,,1,,2,1,espn
 2026-27,Primeira Liga,Académico de Viseu,Rúben Pereira,DF,2,2,118,1,0,1,3,2,0,,,1,,1,0,espn
 2026-27,Primeira Liga,Porto,Santiago Gimenez,FW,5,0,102,1,0,1,4,3,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Braga,Jonas Wind,FW,5,1,101,1,0,1,4,3,1,,,1,,0,0,espn
 2026-27,Primeira Liga,Santa Clara,Leo Jacó,FW,6,0,80,1,0,1,3,2,1,,,1,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Mohamed Bouldini,FW,6,0,37,1,0,1,3,3,0,,,1,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Yeimar Mosquera,DF,1,0,12,1,0,1,1,1,0,,,1,,0,0,espn
-2026-27,Primeira Liga,Porto,Pepê,FW,15,15,1218,0,8,8,20,4,27,,,0,,3,0,espn
-2026-27,Primeira Liga,Arouca,Näis Djouahra,FW,15,14,1166,0,6,6,29,4,13,,,0,,1,0,espn
-2026-27,Primeira Liga,Sporting CP,Iván Fresneda,DF,15,13,1184,0,4,4,11,5,12,,,0,,1,0,espn
-2026-27,Primeira Liga,Famalicão,Mathias De Amorim,MF,13,13,1148,0,4,4,7,0,17,,,0,,3,0,espn
+2026-27,Primeira Liga,Porto,Pepê,FW,16,16,1308,0,8,8,21,4,27,,,0,,3,0,espn
+2026-27,Primeira Liga,Arouca,Näis Djouahra,FW,16,15,1242,0,6,6,31,4,14,,,0,,1,0,espn
+2026-27,Primeira Liga,Sporting CP,Iván Fresneda,DF,16,14,1274,0,4,4,12,5,12,,,0,,1,0,espn
+2026-27,Primeira Liga,Famalicão,Mathias De Amorim,MF,14,14,1232,0,4,4,7,0,17,,,0,,3,0,espn
 2026-27,Primeira Liga,Alverca,Isaac James,DF,15,15,1267,0,3,3,5,2,13,,,0,,1,0,espn
-2026-27,Primeira Liga,Porto,Alberto Costa,DF,14,12,1082,0,3,3,14,4,23,,,0,,1,0,espn
+2026-27,Primeira Liga,Porto,Alberto Costa,DF,15,13,1172,0,3,3,15,4,24,,,0,,1,0,espn
 2026-27,Primeira Liga,Alverca,Diogo Spencer,DF,11,9,896,0,3,3,8,2,12,,,0,,2,0,espn
+2026-27,Primeira Liga,Famalicão,Gil Dias,FW,15,10,804,0,3,3,10,1,13,,,0,,1,0,espn
 2026-27,Primeira Liga,Estrela,Eddy Doué,MF,12,9,756,0,3,3,6,2,10,,,0,,5,0,espn
-2026-27,Primeira Liga,Famalicão,Gil Dias,FW,14,9,727,0,3,3,8,1,13,,,0,,1,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Miguel Nogueira,FW,12,4,460,0,3,3,10,0,9,,,0,,2,0,espn
-2026-27,Primeira Liga,Famalicão,Rodrigo Pinheiro,DF,14,14,1233,0,2,2,2,0,9,,,0,,3,1,espn
+2026-27,Primeira Liga,Famalicão,Rodrigo Pinheiro,DF,15,15,1323,0,2,2,2,0,9,,,0,,3,1,espn
 2026-27,Primeira Liga,Académico de Viseu,Anthony Correia,DF,14,14,1211,0,2,2,4,0,7,,,0,,5,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Robinho,FW,15,13,1129,0,2,2,6,0,14,,,0,,2,0,espn
 2026-27,Primeira Liga,Estoril,João Carvalho,MF,13,13,1125,0,2,2,29,9,19,,,0,,2,0,espn
+2026-27,Primeira Liga,Sporting CP,Issa Doumbia,MF,15,12,1021,0,2,2,14,0,12,,,0,,1,0,espn
 2026-27,Primeira Liga,Estrela,Rafa Soares,DF,16,11,1005,0,2,2,3,1,20,,,0,,0,0,espn
-2026-27,Primeira Liga,Nacional,William Kokolo,DF,13,11,981,0,2,2,3,0,10,,,0,,4,0,espn
-2026-27,Primeira Liga,Sporting CP,Issa Doumbia,MF,14,11,953,0,2,2,13,0,12,,,0,,1,0,espn
-2026-27,Primeira Liga,Braga,Gorby,MF,12,10,852,0,2,2,6,1,9,,,0,,3,0,espn
-2026-27,Primeira Liga,Braga,Demir Ege Tiknaz,MF,9,5,465,0,2,2,3,2,6,,,0,,1,0,espn
+2026-27,Primeira Liga,Nacional,William Kokolo,DF,14,11,998,0,2,2,3,0,10,,,0,,4,0,espn
+2026-27,Primeira Liga,Braga,Gorby,MF,13,11,942,0,2,2,6,1,11,,,0,,3,0,espn
+2026-27,Primeira Liga,Braga,Demir Ege Tiknaz,MF,10,5,510,0,2,2,3,2,7,,,0,,2,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Alejandro Mestanza,MF,15,2,431,0,2,2,7,0,9,,,0,,4,0,espn
 2026-27,Primeira Liga,Alverca,Matheus Mendes,GK,15,15,1350,0,1,1,0,0,1,,,0,,1,0,espn
+2026-27,Primeira Liga,Arouca,Javi Sánchez,DF,15,15,1329,0,1,1,9,1,7,,,0,,4,0,espn
 2026-27,Primeira Liga,Santa Clara,Guilherme Romão,DF,15,15,1299,0,1,1,10,1,15,,,0,,3,0,espn
+2026-27,Primeira Liga,Benfica,Tomás Araújo,DF,15,15,1286,0,1,1,9,2,3,,,0,,5,0,espn
 2026-27,Primeira Liga,Santa Clara,Emanuel Moreira,DF,14,14,1247,0,1,1,4,0,6,,,0,,7,0,espn
-2026-27,Primeira Liga,Arouca,Javi Sánchez,DF,14,14,1239,0,1,1,8,1,7,,,0,,4,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Tony Strata,DF,15,13,1205,0,1,1,10,3,23,,,0,,2,0,espn
-2026-27,Primeira Liga,Benfica,Tomás Araújo,DF,14,14,1196,0,1,1,8,2,3,,,0,,5,0,espn
-2026-27,Primeira Liga,Braga,Víctor Gómez,DF,14,11,1110,0,1,1,14,1,10,,,0,,2,0,espn
-2026-27,Primeira Liga,Braga,João Moutinho,MF,15,13,1093,0,1,1,8,1,23,,,0,,2,0,espn
-2026-27,Primeira Liga,Famalicão,Pedro Bondo,DF,14,13,1078,0,1,1,4,0,2,,,0,,3,0,espn
-2026-27,Primeira Liga,Gil Vicente,David Moreira,DF,13,11,1019,0,1,1,6,2,9,,,0,,1,0,espn
+2026-27,Primeira Liga,Braga,Víctor Gómez,DF,15,12,1200,0,1,1,14,1,11,,,0,,2,0,espn
+2026-27,Primeira Liga,Famalicão,Pedro Bondo,DF,15,14,1168,0,1,1,4,0,3,,,0,,4,0,espn
+2026-27,Primeira Liga,Braga,João Moutinho,MF,16,14,1138,0,1,1,9,2,23,,,0,,2,0,espn
+2026-27,Primeira Liga,Gil Vicente,David Moreira,DF,14,12,1109,0,1,1,7,3,10,,,0,,1,0,espn
+2026-27,Primeira Liga,Nacional,Francisco Gonçalves,DF,12,12,1080,0,1,1,5,1,5,,,0,,2,0,espn
 2026-27,Primeira Liga,Alverca,Sergi Gómez,DF,12,11,998,0,1,1,2,0,4,,,0,,1,0,espn
-2026-27,Primeira Liga,Nacional,Francisco Gonçalves,DF,11,11,990,0,1,1,5,1,5,,,0,,2,0,espn
 2026-27,Primeira Liga,Rio Ave,Gustavo Mancha,DF,12,9,863,0,1,1,0,0,1,,,0,,0,0,espn
+2026-27,Primeira Liga,Nacional,Chiheb Labidi,MF,12,10,851,0,1,1,12,3,10,,,0,,1,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Thiago Balieiro,DF,10,9,820,0,1,1,9,1,3,,,0,,3,0,espn
-2026-27,Primeira Liga,Nacional,Chiheb Labidi,MF,11,9,784,0,1,1,12,3,8,,,0,,1,0,espn
 2026-27,Primeira Liga,Santa Clara,Lucas Soares,DF,10,9,742,0,1,1,6,3,2,,,0,,3,0,espn
+2026-27,Primeira Liga,Sporting CP,Silas Andersen,MF,14,8,738,0,1,1,4,0,8,,,0,,2,0,espn
 2026-27,Primeira Liga,Braga,Vítor Carvalho,MF,11,8,729,0,1,1,3,0,3,,,0,,2,0,espn
 2026-27,Primeira Liga,Estoril,André Lacximicant,FW,11,8,687,0,1,1,21,10,9,,,0,,1,0,espn
-2026-27,Primeira Liga,Sporting CP,Silas Andersen,MF,13,7,652,0,1,1,3,0,8,,,0,,2,0,espn
+2026-27,Primeira Liga,Braga,Mario Dorgeles,MF,12,6,615,0,1,1,13,1,16,,,0,,0,0,espn
 2026-27,Primeira Liga,Alverca,Rayan Lucas,MF,12,6,559,0,1,1,4,0,2,,,0,,1,0,espn
 2026-27,Primeira Liga,Santa Clara,Sorriso,FW,13,6,556,0,1,1,15,5,7,,,0,,2,1,espn
 2026-27,Primeira Liga,Nacional,Daniel Júnior,MF,11,6,524,0,1,1,4,0,8,,,0,,1,0,espn
 2026-27,Primeira Liga,Estoril,Fernando Medrano,DF,9,5,519,0,1,1,4,0,5,,,0,,1,0,espn
 2026-27,Primeira Liga,Braga,Adrian Leon Barisic,DF,7,7,513,0,1,1,5,0,3,,,0,,0,0,espn
+2026-27,Primeira Liga,Marítimo,Maxime Dominguez,MF,11,6,512,0,1,1,3,1,11,,,0,,3,0,espn
 2026-27,Primeira Liga,Rio Ave,João Tomé,DF,9,7,508,0,1,1,0,0,3,,,0,,0,1,espn
 2026-27,Primeira Liga,Moreirense,Álvaro Martínez,DF,7,5,498,0,1,1,2,0,7,,,0,,0,0,espn
-2026-27,Primeira Liga,Arouca,Pablo Gozálbez,MF,11,5,453,0,1,1,4,2,7,,,0,,3,0,espn
-2026-27,Primeira Liga,Marítimo,Maxime Dominguez,MF,10,5,448,0,1,1,3,1,9,,,0,,2,0,espn
-2026-27,Primeira Liga,Sporting CP,Nestory Irankunda,FW,11,5,448,0,1,1,13,4,20,,,0,,1,0,espn
-2026-27,Primeira Liga,Arouca,Lee Hyun-Ju,MF,11,5,432,0,1,1,8,2,4,,,0,,2,0,espn
-2026-27,Primeira Liga,Famalicão,Marcos Peña,MF,7,5,416,0,1,1,3,1,2,,,0,,1,0,espn
+2026-27,Primeira Liga,Arouca,Lee Hyun-Ju,MF,12,6,496,0,1,1,10,3,6,,,0,,3,0,espn
+2026-27,Primeira Liga,Arouca,Pablo Gozálbez,MF,12,5,479,0,1,1,4,2,7,,,0,,4,0,espn
+2026-27,Primeira Liga,Sporting CP,Nestory Irankunda,FW,12,5,470,0,1,1,13,4,20,,,0,,1,0,espn
+2026-27,Primeira Liga,Famalicão,Marcos Peña,MF,8,5,422,0,1,1,3,1,2,,,0,,1,0,espn
 2026-27,Primeira Liga,Estoril,Pedro Carvalho,DF,13,2,357,0,1,1,1,0,8,,,0,,1,0,espn
 2026-27,Primeira Liga,Moreirense,Kiko Bondoso,FW,8,4,356,0,1,1,1,0,3,,,0,,1,0,espn
 2026-27,Primeira Liga,Estrela,Alisson Souza,FW,11,3,297,0,1,1,5,1,1,,,0,,3,0,espn
-2026-27,Primeira Liga,Benfica,Enzo Barrenechea,MF,6,4,259,0,1,1,1,0,3,,,0,,1,0,espn
+2026-27,Primeira Liga,Sporting CP,Eduardo Felicíssimo,MF,3,3,270,0,1,1,1,1,3,,,0,,0,0,espn
+2026-27,Primeira Liga,Benfica,Enzo Barrenechea,MF,6,4,259,0,1,1,1,0,3,,,0,,2,0,espn
 2026-27,Primeira Liga,Rio Ave,Dario Spikic,FW,10,2,256,0,1,1,5,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Estrela,Robinho,MF,5,2,219,0,1,1,3,1,3,,,0,,1,0,espn
-2026-27,Primeira Liga,Sporting CP,Eduardo Felicíssimo,MF,2,2,180,0,1,1,1,1,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Sporting CP,João Simões,MF,6,2,154,0,1,1,4,2,4,,,0,,1,0,espn
 2026-27,Primeira Liga,Santa Clara,Edgar Antunes,DF,2,1,135,0,1,1,0,0,1,,,0,,0,0,espn
-2026-27,Primeira Liga,Famalicão,Umar Abubakar,FW,10,0,114,0,1,1,8,2,1,,,0,,0,0,espn
+2026-27,Primeira Liga,Famalicão,Umar Abubakar,FW,11,0,127,0,1,1,9,3,1,,,0,,1,0,espn
+2026-27,Primeira Liga,Braga,Flinto Augusto Patrão Da Costa,FW,4,0,72,0,1,1,1,1,4,,,0,,0,0,espn
 2026-27,Primeira Liga,Alverca,Vasco Moreira,MF,5,0,65,0,1,1,1,0,2,,,0,,0,0,espn
-2026-27,Primeira Liga,Braga,Flinto Augusto Patrão Da Costa,FW,3,0,58,0,1,1,1,1,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Benfica,Manu Silva,MF,4,0,53,0,1,1,2,0,2,,,0,,1,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Valery Fernández,DF,2,0,22,0,1,1,0,0,1,,,0,,0,0,espn
+2026-27,Primeira Liga,Braga,Bernardo,GK,16,16,1440,0,0,0,0,0,0,,,0,,1,0,espn
+2026-27,Primeira Liga,Gil Vicente,Buatu,DF,16,16,1440,0,0,0,4,0,0,,,0,,2,0,espn
+2026-27,Primeira Liga,Porto,Diogo Costa,GK,16,16,1440,0,0,0,0,0,3,,,0,,0,0,espn
+2026-27,Primeira Liga,Arouca,Ignacio De Arruabarrena,GK,16,16,1440,0,0,0,0,0,0,,,0,,1,0,espn
+2026-27,Primeira Liga,Famalicão,Lazar Carevic,GK,16,16,1440,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Estrela,Leo Linck,GK,16,16,1440,0,0,0,0,0,1,,,0,,0,0,espn
+2026-27,Primeira Liga,Gil Vicente,Lucão,GK,16,16,1440,0,0,0,0,0,0,,,0,,1,0,espn
+2026-27,Primeira Liga,Nacional,Renato Marin,GK,16,16,1440,0,0,0,0,0,1,,,0,,1,0,espn
+2026-27,Primeira Liga,Casa Pia,André Geraldes,DF,16,16,1425,0,0,0,1,0,4,,,0,,4,0,espn
 2026-27,Primeira Liga,Moreirense,André Ferreira,GK,15,15,1350,0,0,0,0,0,1,,,0,,0,0,espn
-2026-27,Primeira Liga,Braga,Bernardo,GK,15,15,1350,0,0,0,0,0,0,,,0,,1,0,espn
-2026-27,Primeira Liga,Gil Vicente,Buatu,DF,15,15,1350,0,0,0,4,0,0,,,0,,2,0,espn
-2026-27,Primeira Liga,Porto,Diogo Costa,GK,15,15,1350,0,0,0,0,0,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Ewerton,GK,15,15,1350,0,0,0,0,0,0,,,0,,1,0,espn
-2026-27,Primeira Liga,Arouca,Ignacio De Arruabarrena,GK,15,15,1350,0,0,0,0,0,0,,,0,,1,0,espn
-2026-27,Primeira Liga,Famalicão,Lazar Carevic,GK,15,15,1350,0,0,0,0,0,1,,,0,,0,0,espn
-2026-27,Primeira Liga,Gil Vicente,Lucão,GK,15,15,1350,0,0,0,0,0,0,,,0,,1,0,espn
-2026-27,Primeira Liga,Nacional,Renato Marin,GK,15,15,1350,0,0,0,0,0,1,,,0,,1,0,espn
+2026-27,Primeira Liga,Arouca,Orest Lebedenko,DF,16,15,1350,0,0,0,9,3,8,,,0,,2,0,espn
 2026-27,Primeira Liga,Estrela,Luan Patrick,DF,15,15,1349,0,0,0,4,1,3,,,0,,4,0,espn
-2026-27,Primeira Liga,Casa Pia,André Geraldes,DF,15,15,1341,0,0,0,1,0,4,,,0,,4,0,espn
-2026-27,Primeira Liga,Santa Clara,Lucas França,GK,14,14,1260,0,0,0,0,0,0,,,0,,1,0,espn
-2026-27,Primeira Liga,Arouca,Orest Lebedenko,DF,15,14,1260,0,0,0,9,3,6,,,0,,2,0,espn
-2026-27,Primeira Liga,Gil Vicente,Ricardo Esgaio,DF,14,14,1233,0,0,0,2,2,17,,,0,,5,0,espn
+2026-27,Primeira Liga,Gil Vicente,Ricardo Esgaio,DF,15,15,1323,0,0,0,2,2,17,,,0,,5,0,espn
+2026-27,Primeira Liga,Santa Clara,Lucas Oliveira,DF,14,14,1260,0,0,0,0,0,0,,,0,,1,0,espn
+2026-27,Primeira Liga,Nacional,Matheus Dias,MF,15,15,1244,0,0,0,7,2,3,,,0,,4,1,espn
 2026-27,Primeira Liga,Académico de Viseu,Niklaos Michelis,DF,14,13,1209,0,0,0,5,1,3,,,0,,2,0,espn
 2026-27,Primeira Liga,Estrela,Stefan Lekovic,DF,14,14,1170,0,0,0,7,2,2,,,0,,4,0,espn
-2026-27,Primeira Liga,Nacional,Matheus Dias,MF,14,14,1154,0,0,0,5,2,3,,,0,,4,1,espn
+2026-27,Primeira Liga,Marítimo,Igor Julião,DF,14,13,1154,0,0,0,6,3,14,,,0,,5,0,espn
+2026-27,Primeira Liga,Casa Pia,Pedro Rosas,DF,16,13,1153,0,0,0,11,2,17,,,0,,4,0,espn
 2026-27,Primeira Liga,Moreirense,Guilherme Liberato,MF,13,13,1107,0,0,0,5,2,4,,,0,,4,1,espn
-2026-27,Primeira Liga,Marítimo,Igor Julião,DF,13,12,1082,0,0,0,5,3,13,,,0,,5,0,espn
 2026-27,Primeira Liga,Rio Ave,Ennio van der Gouw,GK,12,12,1080,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Moreirense,Gilberto Batista,DF,12,12,1080,0,0,0,2,0,3,,,0,,5,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Oliwier Zych,GK,12,12,1080,0,0,0,0,0,0,,,0,,1,0,espn
-2026-27,Primeira Liga,Casa Pia,Pedro Rosas,DF,15,12,1076,0,0,0,9,2,17,,,0,,4,0,espn
 2026-27,Primeira Liga,Rio Ave,Andreas Ntoi,DF,13,12,1062,0,0,0,3,0,5,,,0,,1,2,espn
 2026-27,Primeira Liga,Rio Ave,Georgios Liavas,MF,12,12,1058,0,0,0,6,1,5,,,0,,3,1,espn
 2026-27,Primeira Liga,Alverca,Davy Gui,MF,14,13,1048,0,0,0,17,4,7,,,0,,5,0,espn
 2026-27,Primeira Liga,Estoril,Ferro,DF,12,12,1008,0,0,0,3,1,4,,,0,,5,1,espn
+2026-27,Primeira Liga,Famalicão,Tom van de Looi,MF,13,12,1008,0,0,0,8,1,9,,,0,,1,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,João Mendes,DF,11,11,990,0,0,0,13,3,11,,,0,,1,0,espn
 2026-27,Primeira Liga,Benfica,Samuel Soares,GK,11,11,990,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Alverca,Steven Baseya,DF,12,12,984,0,0,0,5,1,5,,,0,,0,1,espn
+2026-27,Primeira Liga,Famalicão,Léo Realpe,DF,12,10,962,0,0,0,3,2,1,,,0,,2,0,espn
+2026-27,Primeira Liga,Casa Pia,Kaly,DF,13,11,958,0,0,0,3,1,0,,,0,,2,2,espn
 2026-27,Primeira Liga,Marítimo,Rodrigo Andrade,MF,13,12,943,0,0,0,4,2,4,,,0,,5,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Luís Silva,MF,12,11,926,0,0,0,8,1,4,,,0,,5,0,espn
-2026-27,Primeira Liga,Famalicão,Tom van de Looi,MF,12,11,918,0,0,0,8,1,9,,,0,,1,0,espn
+2026-27,Primeira Liga,Gil Vicente,Diogo Prioste,MF,14,11,910,0,0,0,10,2,9,,,0,,2,0,espn
 2026-27,Primeira Liga,Rio Ave,Diogo Nascimento,MF,11,10,900,0,0,0,3,1,10,,,0,,1,0,espn
-2026-27,Primeira Liga,Gil Vicente,Diogo Prioste,MF,13,11,890,0,0,0,9,2,9,,,0,,2,0,espn
 2026-27,Primeira Liga,Moreirense,Jóbson Maracás,DF,10,10,880,0,0,0,5,2,0,,,0,,3,0,espn
 2026-27,Primeira Liga,Alverca,Yahya Bojang,DF,12,9,879,0,0,0,3,1,0,,,0,,6,0,espn
-2026-27,Primeira Liga,Famalicão,Léo Realpe,DF,11,9,872,0,0,0,3,2,1,,,0,,2,0,espn
-2026-27,Primeira Liga,Casa Pia,Kaly,DF,12,10,868,0,0,0,2,1,0,,,0,,2,2,espn
+2026-27,Primeira Liga,Braga,Sergio Barcia,DF,11,8,864,0,0,0,7,1,2,,,0,,4,0,espn
 2026-27,Primeira Liga,Estoril,Antef Tsoungui,DF,12,11,848,0,0,0,7,1,7,,,0,,3,1,espn
+2026-27,Primeira Liga,Porto,Zaidu Sanusi,DF,12,11,813,0,0,0,2,0,2,,,0,,1,0,espn
 2026-27,Primeira Liga,Estoril,Joel Robles,GK,9,9,810,0,0,0,0,0,0,,,0,,0,0,espn
+2026-27,Primeira Liga,Marítimo,Rafael Fernandes,DF,9,9,807,0,0,0,2,0,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Gil Vicente,Marvin Elimbi,DF,9,9,802,0,0,0,2,0,0,,,0,,2,1,espn
-2026-27,Primeira Liga,Braga,Sergio Barcia,DF,10,7,774,0,0,0,7,1,2,,,0,,4,0,espn
+2026-27,Primeira Liga,Braga,Diogo Travassos,DF,11,10,801,0,0,0,14,4,5,,,0,,1,1,espn
 2026-27,Primeira Liga,Santa Clara,Daniel Borges,MF,12,9,765,0,0,0,6,2,5,,,0,,3,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Ahmed Sidibé,DF,9,9,763,0,0,0,5,1,1,,,0,,1,0,espn
-2026-27,Primeira Liga,Porto,Zaidu Sanusi,DF,11,10,750,0,0,0,2,0,2,,,0,,1,0,espn
 2026-27,Primeira Liga,Moreirense,Kevyn,DF,12,8,749,0,0,0,3,0,1,,,0,,4,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Lohann Doucet,MF,15,9,743,0,0,0,4,0,4,,,0,,2,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Beni Mukendi,MF,12,8,732,0,0,0,1,0,4,,,0,,0,0,espn
+2026-27,Primeira Liga,Sporting CP,Kaique,GK,8,8,720,0,0,0,0,0,0,,,0,,0,0,espn
+2026-27,Primeira Liga,Casa Pia,Patrick Sequeira,GK,8,8,720,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Sporting CP,Rui Silva,GK,8,8,720,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Marítimo,Rafael Fernandes,DF,8,8,717,0,0,0,2,0,3,,,0,,0,0,espn
-2026-27,Primeira Liga,Braga,Diogo Travassos,DF,10,9,711,0,0,0,13,4,5,,,0,,1,1,espn
 2026-27,Primeira Liga,Estrela,Bernardo Schappo,DF,9,8,676,0,0,0,2,0,3,,,0,,2,0,espn
 2026-27,Primeira Liga,Estrela,Santiago Serra,MF,11,8,661,0,0,0,7,2,4,,,0,,1,0,espn
 2026-27,Primeira Liga,Estoril,Isma Sierra,DF,7,7,630,0,0,0,9,1,1,,,0,,3,0,espn
-2026-27,Primeira Liga,Sporting CP,Kaique,GK,7,7,630,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Casa Pia,Patrick Sequeira,GK,7,7,630,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Gu Costa,DF,9,8,627,0,0,0,2,0,2,,,0,,2,0,espn
 2026-27,Primeira Liga,Moreirense,Rodri Alonso,MF,15,5,603,0,0,0,0,0,6,,,0,,1,0,espn
 2026-27,Primeira Liga,Casa Pia,Joao Goulart,DF,10,6,600,0,0,0,2,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Tamás Nikitscher,MF,8,7,592,0,0,0,3,1,2,,,0,,2,0,espn
+2026-27,Primeira Liga,Gil Vicente,Zé Carlos,MF,14,5,591,0,0,0,3,1,6,,,0,,1,0,espn
+2026-27,Primeira Liga,Braga,Adrian Bajrami,DF,10,6,590,0,0,0,2,0,0,,,0,,2,0,espn
 2026-27,Primeira Liga,Rio Ave,Marios Vrousai,FW,11,6,580,0,0,0,6,2,2,,,0,,0,0,espn
-2026-27,Primeira Liga,Braga,Mario Dorgeles,MF,11,6,570,0,0,0,11,1,15,,,0,,0,0,espn
 2026-27,Primeira Liga,Nacional,Stavros Gavriel,MF,14,5,550,0,0,0,10,5,5,,,0,,2,0,espn
 2026-27,Primeira Liga,Rio Ave,Nelson Abbey,DF,8,7,545,0,0,0,1,1,2,,,0,,4,0,espn
 2026-27,Primeira Liga,Sporting CP,Eduardo Quaresma,DF,8,6,543,0,0,0,2,0,1,,,0,,2,1,espn
 2026-27,Primeira Liga,Marítimo,Alfonso Pastor,GK,6,6,540,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Marítimo,Fran Vieites,GK,6,6,540,0,0,0,0,0,0,,,0,,1,0,espn
-2026-27,Primeira Liga,Gil Vicente,Zé Carlos,MF,13,4,521,0,0,0,2,1,5,,,0,,1,0,espn
-2026-27,Primeira Liga,Braga,Adrian Bajrami,DF,9,5,500,0,0,0,2,0,0,,,0,,2,0,espn
 2026-27,Primeira Liga,Estoril,Stelios Andreou,DF,6,6,494,0,0,0,1,0,0,,,0,,0,0,espn
+2026-27,Primeira Liga,Nacional,Deivison,MF,10,4,485,0,0,0,6,1,2,,,0,,1,0,espn
 2026-27,Primeira Liga,Arouca,Mateo Flores,MF,13,5,464,0,0,0,8,2,2,,,0,,0,0,espn
+2026-27,Primeira Liga,Benfica,Anatoliy Trubin,GK,5,5,450,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Estoril,Martin Turk,GK,5,5,450,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Estrela,Lucas Mincarelli,DF,8,5,435,0,0,0,2,1,1,,,0,,0,0,espn
+2026-27,Primeira Liga,Gil Vicente,Joelson Mendes,FW,12,5,431,0,0,0,13,2,9,,,0,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Miguel Ángel Brau,DF,6,4,421,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Álvaro Zamora,FW,11,5,413,0,0,0,3,1,2,,,0,,1,0,espn
-2026-27,Primeira Liga,Gil Vicente,Joelson Mendes,FW,11,5,411,0,0,0,13,2,8,,,0,,0,0,espn
 2026-27,Primeira Liga,Sporting CP,Zeno Debast,DF,5,5,399,0,0,0,1,1,2,,,0,,0,1,espn
 2026-27,Primeira Liga,Gil Vicente,Antonio Espigares,DF,7,5,397,0,0,0,2,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Alverca,Nabili Touaizi,FW,6,5,396,0,0,0,4,1,4,,,0,,1,0,espn
-2026-27,Primeira Liga,Nacional,Deivison,MF,9,3,395,0,0,0,5,1,1,,,0,,1,0,espn
 2026-27,Primeira Liga,Casa Pia,André Gomes,GK,5,5,389,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Estoril,Milan Robin,MF,7,5,387,0,0,0,5,2,2,,,0,,1,0,espn
+2026-27,Primeira Liga,Marítimo,Tomas Tavares,DF,8,5,381,0,0,0,1,0,3,,,0,,2,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Óscar Rivas,DF,5,4,379,0,0,0,3,0,2,,,0,,2,0,espn
 2026-27,Primeira Liga,Braga,Bright Arrey-Mbi,DF,6,5,373,0,0,0,0,0,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Estoril,Roko Jurišic,DF,5,4,373,0,0,0,2,0,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Braga,Jovan Milosevic,FW,10,4,369,0,0,0,17,4,5,,,0,,0,0,espn
-2026-27,Primeira Liga,Marítimo,Tomas Tavares,DF,7,5,363,0,0,0,1,0,3,,,0,,2,0,espn
-2026-27,Primeira Liga,Benfica,Anatoliy Trubin,GK,4,4,360,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Tomás Ferreira Rodrigues,DF,4,4,360,0,0,0,3,0,0,,,0,,2,0,espn
 2026-27,Primeira Liga,Estoril,Samuel Amissah,DF,6,3,354,0,0,0,1,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Gil Vicente,Weverson,DF,9,4,348,0,0,0,3,1,2,,,0,,2,0,espn
 2026-27,Primeira Liga,Casa Pia,Rochinha,FW,7,4,345,0,0,0,10,2,5,,,0,,0,0,espn
+2026-27,Primeira Liga,Casa Pia,Cassiano,FW,10,3,344,0,0,0,7,4,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Estoril,Axel Camblan,FW,7,5,340,0,0,0,0,0,8,,,0,,1,0,espn
 2026-27,Primeira Liga,Moreirense,Leandro Santos,DF,9,2,339,0,0,0,1,0,2,,,0,,1,0,espn
 2026-27,Primeira Liga,Benfica,Alessandro Circati,DF,7,2,338,0,0,0,4,1,2,,,0,,1,0,espn
+2026-27,Primeira Liga,Gil Vicente,José Silva,DF,7,3,337,0,0,0,3,0,4,,,0,,0,0,espn
 2026-27,Primeira Liga,Estoril,Xavier Sintes,DF,5,4,335,0,0,0,2,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Casa Pia,Ivan Mandic,GK,4,3,331,0,0,0,0,0,0,,,0,,2,0,espn
 2026-27,Primeira Liga,Porto,Alan Varela,MF,10,3,307,0,0,0,4,0,2,,,0,,2,0,espn
 2026-27,Primeira Liga,Gil Vicente,Mohamed Kaba,MF,10,2,306,0,0,0,7,1,1,,,0,,3,0,espn
 2026-27,Primeira Liga,Casa Pia,Alassana Jatta,FW,7,3,297,0,0,0,1,0,1,,,0,,2,0,espn
+2026-27,Primeira Liga,Benfica,Dodi Lukébakio,FW,13,1,297,0,0,0,10,4,5,,,0,,0,0,espn
 2026-27,Primeira Liga,Porto,Moura,DF,5,3,293,0,0,0,2,2,1,,,0,,1,0,espn
-2026-27,Primeira Liga,Benfica,Dodi Lukébakio,FW,12,1,280,0,0,0,9,4,5,,,0,,0,0,espn
 2026-27,Primeira Liga,Estoril,Nail Omerovic,FW,6,3,277,0,0,0,9,2,3,,,0,,1,0,espn
 2026-27,Primeira Liga,Moreirense,Mateja Stjepanovic,MF,9,2,276,0,0,0,1,0,1,,,0,,1,0,espn
+2026-27,Primeira Liga,Nacional,Filipe Soares,MF,5,3,272,0,0,0,4,0,5,,,0,,2,0,espn
 2026-27,Primeira Liga,Sporting CP,Ibrahima Ba,DF,4,3,271,0,0,0,3,0,0,,,0,,1,0,espn
+2026-27,Primeira Liga,Marítimo,Gonçalo Tabuaço,GK,3,3,270,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Lucas Furtado,GK,3,3,270,0,0,0,0,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Vitor Hugo,GK,3,3,270,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Casa Pia,Cassiano,FW,9,2,254,0,0,0,5,4,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,André Ceitil,MF,5,2,252,0,0,0,1,1,0,,,0,,2,0,espn
 2026-27,Primeira Liga,Arouca,Pedro Santos,MF,9,1,252,0,0,0,1,0,6,,,0,,3,0,espn
-2026-27,Primeira Liga,Nacional,Filipe Soares,MF,4,3,249,0,0,0,4,0,4,,,0,,2,0,espn
+2026-27,Primeira Liga,Casa Pia,Gabi Pereira,MF,9,2,251,0,0,0,4,1,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Famalicão,Gustavo Garcia,DF,4,3,249,0,0,0,2,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Sporting CP,Georgios Vagiannidis,DF,7,3,248,0,0,0,2,1,2,,,0,,1,0,espn
-2026-27,Primeira Liga,Gil Vicente,José Silva,DF,6,2,247,0,0,0,2,0,4,,,0,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Tomás Domingos,DF,5,2,247,0,0,0,2,0,1,,,0,,1,0,espn
 2026-27,Primeira Liga,Estrela,Jefferson Encada,DF,9,1,246,0,0,0,0,0,3,,,0,,1,0,espn
 2026-27,Primeira Liga,Rio Ave,Ryan Guilherme,MF,6,3,242,0,0,0,2,1,3,,,0,,1,0,espn
 2026-27,Primeira Liga,Santa Clara,Henrique Silva,DF,7,2,241,0,0,0,2,0,0,,,0,,1,0,espn
+2026-27,Primeira Liga,Arouca,Gabrijel Rukavina,FW,9,1,240,0,0,0,3,1,4,,,0,,1,0,espn
 2026-27,Primeira Liga,Rio Ave,Pedro Amaral,DF,6,2,235,0,0,0,1,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Casa Pia,Abdu Conté,DF,3,3,233,0,0,0,1,0,2,,,0,,0,0,espn
-2026-27,Primeira Liga,Casa Pia,Gabi Pereira,MF,8,2,231,0,0,0,3,1,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Santa Clara,Tiago Duarte,FW,4,2,229,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Arouca,Gabrijel Rukavina,FW,8,1,226,0,0,0,3,1,3,,,0,,1,0,espn
 2026-27,Primeira Liga,Alverca,Julián Martinez,DF,3,3,225,0,0,0,1,0,3,,,0,,1,0,espn
 2026-27,Primeira Liga,Marítimo,Nilton,DF,7,1,222,0,0,0,3,1,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Julien Lomboto,DF,4,3,219,0,0,0,1,1,0,,,0,,1,0,espn
+2026-27,Primeira Liga,Gil Vicente,Agustín Moreira,FW,6,3,216,0,0,0,1,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Estoril,Xeka,MF,5,3,209,0,0,0,6,2,2,,,0,,0,1,espn
+2026-27,Primeira Liga,Casa Pia,Kevin Prieto,FW,6,3,202,0,0,0,1,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Gil Vicente,Tidjany Touré,FW,9,1,202,0,0,0,12,3,4,,,0,,0,0,espn
-2026-27,Primeira Liga,Rio Ave,Simon Garcia,DF,4,2,199,0,0,0,1,0,1,,,0,,1,0,espn
-2026-27,Primeira Liga,Casa Pia,Kevin Prieto,FW,5,3,196,0,0,0,1,0,1,,,0,,0,0,espn
+2026-27,Primeira Liga,Rio Ave,Simón García,GK,4,2,199,0,0,0,1,0,1,,,0,,1,0,espn
+2026-27,Primeira Liga,Benfica,Daniel Banjaqui,DF,4,2,194,0,0,0,1,0,0,,,0,,0,0,espn
+2026-27,Primeira Liga,Nacional,José Gomes,DF,4,2,194,0,0,0,4,0,2,,,0,,0,0,espn
+2026-27,Primeira Liga,Arouca,Leo Shahar,DF,3,2,193,0,0,0,2,0,4,,,0,,1,0,espn
 2026-27,Primeira Liga,Marítimo,Bryan Limbombe,FW,5,3,189,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Moreirense,Yan Maranhão,FW,10,0,184,0,0,0,7,3,1,,,0,,1,0,espn
 2026-27,Primeira Liga,Estrela,Tom Moustier,MF,8,1,181,0,0,0,7,2,1,,,0,,1,0,espn
-2026-27,Primeira Liga,Marítimo,Gonçalo Tabuaço,GK,2,2,180,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Santa Clara,Neneca,GK,2,2,180,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Estoril,Jordan Arnolin,DF,5,1,179,0,0,0,4,2,0,,,0,,2,0,espn
-2026-27,Primeira Liga,Benfica,Daniel Banjaqui,DF,3,2,177,0,0,0,1,0,0,,,0,,0,0,espn
+2026-27,Primeira Liga,Arouca,Brian Mansilla,FW,13,0,178,0,0,0,5,1,6,,,0,,2,0,espn
 2026-27,Primeira Liga,Estoril,Fabrício Andrade,FW,6,2,175,0,0,0,1,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Alverca,Bastien Meupiyou,DF,2,2,173,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Braga,Denis Huseinbasic,MF,7,1,171,0,0,0,8,1,1,,,0,,0,0,espn
-2026-27,Primeira Liga,Arouca,Brian Mansilla,FW,12,0,164,0,0,0,5,1,6,,,0,,2,0,espn
-2026-27,Primeira Liga,Marítimo,Mons Bassouamina,FW,9,1,164,0,0,0,8,1,3,,,0,,0,0,espn
+2026-27,Primeira Liga,Marítimo,Mons Bassouamina,FW,10,1,170,0,0,0,9,2,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Braga,Tomás Marqués,MF,7,1,162,0,0,0,1,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Pedro Barcelos,DF,6,1,160,0,0,0,0,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Marítimo,Ibrahim Alani,MF,4,1,146,0,0,0,1,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Miguel Maga,DF,4,2,145,0,0,0,1,0,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Brandon Aguilera,MF,3,1,143,0,0,0,6,2,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Nacional,Daniel de La Cruz,DF,5,1,143,0,0,0,2,0,1,,,0,,0,0,espn
-2026-27,Primeira Liga,Gil Vicente,Agustín Moreira,FW,5,2,137,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Nacional,Danel Dongmo,MF,4,1,137,0,0,0,1,0,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Hugo Gambor,DF,3,1,137,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Académico de Viseu,Igor Milioransa,DF,2,2,135,0,0,0,0,0,1,,,0,,1,0,espn
 2026-27,Primeira Liga,Estoril,Tiago Parente,DF,3,1,127,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Casa Pia,JP,MF,3,1,126,0,0,0,1,0,2,,,0,,1,0,espn
-2026-27,Primeira Liga,Nacional,José Gomes,DF,3,1,121,0,0,0,3,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Telmo Arcanjo,FW,5,1,120,0,0,0,2,0,2,,,0,,0,0,espn
 2026-27,Primeira Liga,Moreirense,Afonso Vieira,FW,4,2,118,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Benfica,Jakub Kaminski,FW,6,0,117,0,0,0,2,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Arouca,Boris Popovic,DF,2,1,113,0,0,0,0,0,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Arouca,Leo Shahar,DF,2,1,108,0,0,0,1,0,3,,,0,,0,0,espn
 2026-27,Primeira Liga,Santa Clara,Kamika,DF,3,1,107,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Alverca,Toni Tamarit,FW,2,1,104,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Matija Mitrovic,MF,5,0,102,0,0,0,6,0,5,,,0,,1,1,espn
@@ -2738,9 +2740,9 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Primeira Liga,Gil Vicente,Guilherme Gomes,MF,4,0,52,0,0,0,1,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Alverca,Zakaria Kessary,MF,3,0,50,0,0,0,2,1,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Casa Pia,Aymen Zouin,FW,5,0,47,0,0,0,0,0,1,,,0,,1,0,espn
+2026-27,Primeira Liga,Porto,Seko Fofana,MF,5,0,47,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Nacional,Ivanildo Fernandes,DF,1,0,45,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Porto,Souza,DF,1,0,45,0,0,0,1,1,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Porto,Seko Fofana,MF,4,0,43,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Zé Carlos,DF,3,0,42,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Casa Pia,Felipe Florencio Da Silva,DF,1,0,36,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Vitória de Guimarães,Patrick Ouotro,FW,5,0,36,0,0,0,3,1,0,,,0,,0,0,espn
@@ -2748,12 +2750,13 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Primeira Liga,Académico de Viseu,Cristian Ferreira,MF,3,0,33,0,0,0,1,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Sporting CP,Jesse Derry,FW,4,0,32,0,0,0,1,1,1,,,0,,1,0,espn
 2026-27,Primeira Liga,Alverca,Cédric Nuozzi,FW,4,0,30,0,0,0,2,0,0,,,0,,0,0,espn
+2026-27,Primeira Liga,Gil Vicente,Mohamed Bamba,FW,2,0,30,0,0,0,2,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Santa Clara,Afonso Duarte,FW,1,0,27,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Caike,DF,2,0,25,0,0,0,0,0,0,,,0,,0,0,espn
+2026-27,Primeira Liga,Arouca,Diogo Monteiro,DF,2,0,22,0,0,0,0,0,0,,,0,,0,1,espn
 2026-27,Primeira Liga,Arouca,Fally Mayulu,FW,4,0,22,0,0,0,1,0,0,,,0,,1,0,espn
 2026-27,Primeira Liga,Famalicão,Matheus Mattara,DF,1,1,20,0,0,0,1,0,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Gil Vicente,Mohamed Bamba,FW,1,0,19,0,0,0,2,0,0,,,0,,0,0,espn
-2026-27,Primeira Liga,Arouca,Diogo Monteiro,DF,1,0,17,0,0,0,0,0,0,,,0,,0,1,espn
+2026-27,Primeira Liga,Marítimo,Nathanael Ogbeta,DF,1,0,18,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Benfica,Souffian El Karouani,DF,2,0,17,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Primeira Liga,Rio Ave,Antoine Wenck,MF,1,0,16,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Primeira Liga,Estrela,René Mitongo,FW,2,0,16,0,0,0,0,0,0,,,0,,0,0,espn
@@ -3538,6 +3541,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Süper Lig,Amedspor,Amadou Cissé,DF,10,3,450,0,0,0,3,0,,,,0,,0,1,espn
 2026-27,Süper Lig,Gaziantep FK,Mehmet Ataberk Dadadeniz,GK,5,5,450,0,0,0,0,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Çorum FK,Serdar Saatci,DF,6,6,440,0,0,0,1,0,,,,0,,1,0,espn
+2026-27,Süper Lig,Eyüpspor,Yiğit Demir,DF,5,5,433,0,0,0,1,0,,,,0,,1,0,espn
 2026-27,Süper Lig,Rizespor,Zafer Görgen,GK,5,5,432,0,0,0,0,0,,,,0,,1,0,espn
 2026-27,Süper Lig,Kocaelispor,Tanguy Zoukrou,DF,6,5,424,0,0,0,1,0,,,,0,,1,0,espn
 2026-27,Süper Lig,Alanyaspor,Yusuf Ozdemir,MF,10,4,417,0,0,0,2,0,,,,0,,1,0,espn
@@ -3612,7 +3616,6 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Süper Lig,Kocaelispor,Ege Bilim,MF,4,0,40,0,0,0,4,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Göztepe,Turaç Böke,FW,6,0,39,0,0,0,2,1,,,,0,,1,0,espn
 2026-27,Süper Lig,Galatasaray,Kazimcan Karatas,DF,4,0,38,0,0,0,3,1,,,,0,,0,0,espn
-2026-27,Süper Lig,Fenerbahçe,Mert Yandas,MF,3,0,38,0,0,0,0,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Galatasaray,El Chadaille Bitshiabu,DF,2,0,37,0,0,0,0,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Trabzonspor,Mehmet Umut Nayir,FW,3,0,36,0,0,0,2,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Kasımpaşa,Omer Bayram,DF,4,0,35,0,0,0,0,0,,,,0,,0,0,espn
@@ -3639,7 +3642,6 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Süper Lig,Kocaelispor,Bruno Petkovic,FW,2,0,6,0,0,0,0,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Amedspor,Dilhan Demir,FW,1,0,6,0,0,0,0,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Amedspor,Kahraman Demirtapa,DF,2,0,6,0,0,0,0,0,,,,0,,0,0,espn
-2026-27,Süper Lig,Fenerbahçe,Yigit Demir,DF,1,0,6,0,0,0,1,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Amedspor,İsmail Duyu,FW,1,0,6,0,0,0,0,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Eyüpspor,Musa Eren Karakaş,DF,1,0,5,0,0,0,0,0,,,,0,,0,0,espn
 2026-27,Süper Lig,Gençlerbirliği,Furkan Ayaz,FW,1,0,4,0,0,0,0,0,,,,0,,0,0,espn
@@ -3796,7 +3798,6 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Brasileirão Série A,Santos,Philippe Coutinho,MF,11,7,551,2,1,3,16,6,13,,,2,,1,0,espn
 2026-27,Brasileirão Série A,Coritiba,Paulo Roberto,MF,16,3,527,2,1,3,12,5,10,,,2,,2,0,espn
 2026-27,Brasileirão Série A,Santos,Moisés,FW,13,4,369,2,1,3,9,6,3,,,2,,0,0,espn
-2026-27,Brasileirão Série A,Red Bull Bragantino,Tiago Volpi,GK,30,30,2688,2,0,2,2,2,6,,,0,,3,0,espn
 2026-27,Brasileirão Série A,Santos,Luan Peres,DF,32,28,2586,2,0,2,10,4,3,,,2,,5,1,espn
 2026-27,Brasileirão Série A,Corinthians,Raniele,MF,29,26,2179,2,0,2,24,4,12,,,2,,8,0,espn
 2026-27,Brasileirão Série A,Atlético Mineiro,Ruan,DF,24,24,2105,2,0,2,12,5,5,,,2,,9,0,espn
@@ -3987,7 +3988,6 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Brasileirão Série A,Chapecoense,Kevin Ramírez,FW,8,2,281,0,1,1,9,3,2,,,0,,0,0,espn
 2026-27,Brasileirão Série A,São Paulo,Joao Victor,FW,10,2,264,0,1,1,2,1,6,,,0,,1,0,espn
 2026-27,Brasileirão Série A,Palmeiras,Jefté,DF,7,3,242,0,1,1,1,0,2,,,0,,1,0,espn
-2026-27,Brasileirão Série A,Vitória,Fabrício Santos,FW,13,1,229,0,1,1,7,3,1,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Red Bull Bragantino,Marcelinho Braz,MF,5,1,214,0,1,1,5,1,2,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Flamengo,Joaquin Freitas,FW,11,1,163,0,1,1,6,1,2,,,0,,1,0,espn
 2026-27,Brasileirão Série A,Fluminense,Wesley Natã,FW,7,1,157,0,1,1,2,0,3,,,0,,0,0,espn
@@ -3996,7 +3996,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Brasileirão Série A,Fluminense,Fábio,GK,37,37,3330,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Brasileirão Série A,Flamengo,Agustín Rossi,GK,37,37,3311,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Remo,Marcelo Rangel,GK,36,36,3240,0,0,0,0,0,0,,,0,,3,0,espn
-2026-27,Brasileirão Série A,Palmeiras,Carlos Eduardo,GK,35,35,3150,0,0,0,0,0,0,,,0,,4,0,espn
+2026-27,Brasileirão Série A,Palmeiras,Carlos Miguel,GK,35,35,3150,0,0,0,0,0,0,,,0,,4,0,espn
 2026-27,Brasileirão Série A,São Paulo,Rafael,GK,36,36,3150,0,0,0,0,0,0,,,0,,2,0,espn
 2026-27,Brasileirão Série A,Corinthians,Hugo Souza,GK,34,34,3060,0,0,0,0,0,0,,,0,,2,0,espn
 2026-27,Brasileirão Série A,Mirassol,Walter,GK,34,34,3015,0,0,0,0,0,2,,,0,,4,0,espn
@@ -4049,7 +4049,6 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Brasileirão Série A,Atlético Mineiro,Kauã Pascini,DF,13,9,822,0,0,0,9,2,12,,,0,,2,0,espn
 2026-27,Brasileirão Série A,Botafogo,Allan,MF,16,11,791,0,0,0,7,2,3,,,0,,4,0,espn
 2026-27,Brasileirão Série A,Fluminense,Julian Millan,DF,10,9,789,0,0,0,6,1,1,,,0,,1,0,espn
-2026-27,Brasileirão Série A,Grêmio,Wagner Leonardo,DF,11,9,777,0,0,0,3,0,2,,,0,,1,1,espn
 2026-27,Brasileirão Série A,Bahia,Léo,GK,9,9,764,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Grêmio,Filip Krovinovic,MF,13,7,749,0,0,0,18,3,12,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Red Bull Bragantino,Cleiton,GK,9,8,732,0,0,0,0,0,1,,,0,,1,0,espn
@@ -4190,12 +4189,12 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2026-27,Brasileirão Série A,Palmeiras,Kone Zie Mohamed,DF,1,1,45,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Flamengo,Anthony Valencia,FW,2,0,38,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Vasco da Gama,Riquelme Avellar,DF,2,0,37,0,0,0,2,1,0,,,0,,0,0,espn
-2026-27,Brasileirão Série A,Vitória,Ruben Ramos,FW,2,0,37,0,0,0,0,0,0,,,0,,0,0,espn
+2026-27,Brasileirão Série A,Vitória,Rúben Ismael,MF,2,0,37,0,0,0,0,0,0,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Red Bull Bragantino,Jhuan Nunes,FW,3,0,36,0,0,0,0,0,1,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Bahia,David Martins,MF,4,0,35,0,0,0,0,0,2,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Internacional,Niclas Eliasson,MF,6,0,35,0,0,0,1,0,1,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Vasco da Gama,João Vitor,FW,3,0,32,0,0,0,0,0,1,,,0,,0,0,espn
-2026-27,Brasileirão Série A,Grêmio,Roger,MF,2,0,31,0,0,0,1,1,1,,,0,,0,0,espn
+2026-27,Brasileirão Série A,Grêmio,Roger,FW,2,0,31,0,0,0,1,1,1,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Grêmio,Vitor Ramon,DF,1,0,31,0,0,0,0,0,0,,,0,,1,0,espn
 2026-27,Brasileirão Série A,Chapecoense,Rosivan Macedo Soares,MF,3,0,30,0,0,0,1,0,1,,,0,,0,0,espn
 2026-27,Brasileirão Série A,Palmeiras,Rafael Coutinho,MF,2,0,26,0,0,0,1,0,3,,,0,,0,0,espn
@@ -4519,7 +4518,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2025-26,La Liga,Alavés,Carles Aleñá,MF,34,23,1995,0,4,4,30,5,38,,,0,,5,0,espn
 2025-26,La Liga,Rayo Vallecano,Unai López,MF,28,19,1618,0,4,4,22,4,36,,,0,,5,1,espn
 2025-26,La Liga,Real Madrid,Trent Alexander-Arnold,DF,21,14,1163,0,4,4,10,2,28,,,0,,4,0,espn
-2025-26,La Liga,Real Oviedo,Thiago Fernandez,DF,16,9,822,0,4,4,13,5,10,,,0,,4,0,espn
+2025-26,La Liga,Real Oviedo,Thiago Fernández,FW,16,9,822,0,4,4,13,5,10,,,0,,4,0,espn
 2025-26,La Liga,Girona,Álex Moreno,DF,31,28,2558,0,3,3,16,5,16,,,0,,5,0,espn
 2025-26,La Liga,Alavés,Victor Parada,DF,30,25,2151,0,3,3,12,2,14,,,0,,7,1,espn
 2025-26,La Liga,Sevilla,Juanlu Sanchez,MF,32,23,1993,0,3,3,14,1,22,,,0,,5,1,espn
@@ -5007,7 +5006,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2025-26,Premier League,Fulham,Josh King,MF,32,15,1304,1,2,3,26,11,15,,,1,,4,0,espn
 2025-26,Premier League,Crystal Palace,Evann Guessand,FW,21,9,916,1,2,3,11,6,5,,,1,,0,0,espn
 2025-26,Premier League,Brentford,Michael Kayode,DF,37,37,3264,1,1,2,9,3,34,,,1,,8,0,espn
-2025-26,Premier League,Man United,Luke Shaw,MF,38,38,3231,1,1,2,10,3,16,,,1,,9,0,espn
+2025-26,Premier League,Man United,Luke Shaw,DF,38,38,3231,1,1,2,10,3,16,,,1,,9,0,espn
 2025-26,Premier League,Everton,Jake O'Brien,DF,37,35,3124,1,1,2,13,6,17,,,1,,6,1,espn
 2025-26,Premier League,Leeds,Ethan Ampadu,MF,35,35,3123,1,1,2,26,6,19,,,1,,10,0,espn
 2025-26,Premier League,Wolves,João Gomes,MF,35,32,2833,1,1,2,19,7,16,,,1,,10,0,espn
@@ -7120,7 +7119,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2025-26,Primeira Liga,AVS,Tiago Galletto,MF,16,3,562,0,0,0,2,0,2,,,0,,3,0,espn
 2025-26,Primeira Liga,Tondela,Sie Outtara,FW,16,7,557,0,0,0,6,0,9,,,0,,1,0,espn
 2025-26,Primeira Liga,Arouca,Omar Fayed,DF,8,6,553,0,0,0,1,0,0,,,0,,4,0,espn
-2025-26,Primeira Liga,Nacional,Lucas França,GK,6,6,540,0,0,0,0,0,0,,,0,,1,0,espn
+2025-26,Primeira Liga,Nacional,Lucas Oliveira,DF,6,6,540,0,0,0,0,0,0,,,0,,1,0,espn
 2025-26,Primeira Liga,Tondela,Benjamin Mgunga-Kimpioka,FW,10,5,525,0,0,0,7,2,2,,,0,,3,0,espn
 2025-26,Primeira Liga,Alverca,Steven Baseya,DF,12,5,514,0,0,0,3,0,0,,,0,,1,0,espn
 2025-26,Primeira Liga,Gil Vicente,Tidjany Touré,FW,11,6,504,0,0,0,18,6,5,,,0,,0,0,espn
@@ -7547,7 +7546,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2025-26,Eredivisie,Groningen,Tyrique Mercera,DF,22,7,854,0,1,1,3,0,5,,,0,,3,0,espn
 2025-26,Eredivisie,Go Ahead Eagles,Jaden Slory,FW,19,9,837,0,1,1,12,2,12,,,0,,1,0,espn
 2025-26,Eredivisie,PEC Zwolle,Nick Fichtinger,MF,20,5,756,0,1,1,7,2,3,,,0,,3,1,espn
-2025-26,Eredivisie,NAC Breda,Fredrik Oldrup Jensen,MF,11,9,755,0,1,1,7,4,3,,,0,,0,1,espn
+2025-26,Eredivisie,NAC Breda,Fredrik Jensen,MF,11,9,755,0,1,1,7,4,3,,,0,,0,1,espn
 2025-26,Eredivisie,Heracles,Erik Ahlstrand,MF,14,7,748,0,1,1,8,2,12,,,0,,0,0,espn
 2025-26,Eredivisie,Ajax,Oliver Edvardsen,FW,18,6,635,0,1,1,4,1,9,,,0,,3,0,espn
 2025-26,Eredivisie,Excelsior,Simon Janssen,DF,13,5,507,0,1,1,6,5,5,,,0,,0,0,espn
@@ -8071,7 +8070,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2025-26,Süper Lig,Galatasaray,Günay Güvenc,GK,9,9,738,0,0,0,0,0,,,,0,,2,1,espn
 2025-26,Süper Lig,Kasımpaşa,Ali Yavuz Kol,FW,24,5,706,0,0,0,26,3,,,,0,,4,0,espn
 2025-26,Süper Lig,İstanbul Başakşehir,Festy Ebosele,DF,14,9,689,0,0,0,1,0,,,,0,,2,2,espn
-2025-26,Süper Lig,Fenerbahçe,Yigit Demir,DF,14,6,672,0,0,0,8,0,,,,0,,3,0,espn
+2025-26,Süper Lig,Fenerbahçe,Yiğit Demir,DF,14,6,672,0,0,0,8,0,,,,0,,3,0,espn
 2025-26,Süper Lig,Kayserispor,Denis Makarov,MF,13,7,647,0,0,0,26,12,,,,0,,3,0,espn
 2025-26,Süper Lig,Kayserispor,Jadel Katongo,DF,10,7,636,0,0,0,4,1,,,,0,,1,0,espn
 2025-26,Süper Lig,Rizespor,Erdem Canpolat,GK,7,7,630,0,0,0,0,0,,,,0,,3,0,espn
@@ -8306,7 +8305,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2025-26,Brasileirão Série A,Bahia,Ademir,FW,30,26,1988,2,6,8,53,17,35,,,2,,7,0,espn
 2025-26,Brasileirão Série A,Ceará,Lucas Mugni,MF,33,22,1727,2,6,8,20,4,42,,,2,,5,0,espn
 2025-26,Brasileirão Série A,Juventude,Marcelo Hermes,DF,22,20,1859,2,5,7,20,7,29,,,2,,3,0,espn
-2025-26,Brasileirão Série A,Botafogo,Santiago Rodríguez,MF,26,14,1330,2,5,7,28,10,36,,,2,,6,0,espn
+2025-26,Brasileirão Série A,Botafogo,Santiago Rodríguez,FW,26,14,1330,2,5,7,28,10,36,,,2,,6,0,espn
 2025-26,Brasileirão Série A,Flamengo,Jorge Carrascal,MF,16,11,825,2,5,7,19,3,19,,,2,,4,0,espn
 2025-26,Brasileirão Série A,Mirassol,Carlos Eduardo,FW,26,5,763,2,5,7,19,9,12,,,1,,2,0,espn
 2025-26,Brasileirão Série A,Bahia,Éverton Ribeiro,MF,31,25,1984,2,4,6,26,6,55,,,1,,4,1,espn
@@ -8646,7 +8645,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2025-26,Brasileirão Série A,Fortaleza,Pierre,MF,13,10,844,0,0,0,3,1,14,,,0,,2,0,espn
 2025-26,Brasileirão Série A,Cruzeiro,Fagner,DF,10,9,830,0,0,0,2,0,9,,,0,,1,0,espn
 2025-26,Brasileirão Série A,Fluminense,Gabriel Fuentes,DF,11,8,825,0,0,0,7,3,11,,,0,,3,0,espn
-2025-26,Brasileirão Série A,Palmeiras,Carlos Eduardo,GK,9,9,810,0,0,0,0,0,1,,,0,,1,0,espn
+2025-26,Brasileirão Série A,Palmeiras,Carlos Miguel,GK,9,9,810,0,0,0,0,0,1,,,0,,1,0,espn
 2025-26,Brasileirão Série A,Ceará,Richardson,MF,16,10,794,0,0,0,3,2,4,,,0,,4,0,espn
 2025-26,Brasileirão Série A,Vitória,Thiago Couto,GK,9,8,784,0,0,0,0,0,0,,,0,,0,0,espn
 2025-26,Brasileirão Série A,Santos,Willian Arão,MF,13,9,781,0,0,0,8,1,1,,,0,,0,0,espn
@@ -8827,7 +8826,7 @@ season,league,club,player,position,games,starts,minutes,goals,assists,goals_assi
 2025-26,Brasileirão Série A,Santos,Bilal Brahimi,FW,1,0,20,0,0,0,1,1,1,,,0,,0,0,espn
 2025-26,Brasileirão Série A,Vasco da Gama,Guilherme Estrella,MF,1,0,18,0,0,0,0,0,0,,,0,,0,0,espn
 2025-26,Brasileirão Série A,Internacional,Pablo,DF,1,0,18,0,0,0,0,0,0,,,0,,0,0,espn
-2025-26,Brasileirão Série A,Vitória,Ruben Ramos,FW,1,0,18,0,0,0,1,0,0,,,0,,0,0,espn
+2025-26,Brasileirão Série A,Vitória,Rúben Ismael,MF,1,0,18,0,0,0,1,0,0,,,0,,0,0,espn
 2025-26,Brasileirão Série A,Flamengo,João,FW,1,0,17,0,0,0,0,0,0,,,0,,0,0,espn
 2025-26,Brasileirão Série A,Santos,Hyan,MF,2,0,16,0,0,0,0,0,1,,,0,,0,0,espn
 2025-26,Brasileirão Série A,Vasco da Gama,Leo Jacó,FW,2,0,16,0,0,0,0,0,0,,,0,,0,0,espn
